@@ -20,6 +20,30 @@ REQUEST_TIMEOUT = 20
 USER_AGENT = "ai-engineering-radar/1.0 (+https://github.com/)"
 MAX_ITEMS_PER_SOURCE = 25
 MAX_REMOTEOK_ITEMS = 100  # RemoteOK returns its full feed in one call; widen the pool for matching
+HTTP_RETRIES = 2          # extra attempts on transient (5xx / timeout) feed errors
+HTTP_BACKOFF = 1.5        # seconds, multiplied by attempt number
+
+
+def _http_get(url: str) -> requests.Response:
+    """GET with a short retry on transient errors (5xx, timeouts, connection
+    resets). 4xx responses raise immediately - retrying won't help."""
+    last_exc: Exception | None = None
+    for attempt in range(HTTP_RETRIES + 1):
+        try:
+            resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
+            if 500 <= resp.status_code < 600 and attempt < HTTP_RETRIES:
+                time.sleep(HTTP_BACKOFF * (attempt + 1))
+                continue
+            resp.raise_for_status()
+            return resp
+        except requests.RequestException as exc:
+            last_exc = exc
+            if attempt < HTTP_RETRIES:
+                time.sleep(HTTP_BACKOFF * (attempt + 1))
+                continue
+            raise
+    assert last_exc is not None  # unreachable: loop either returns or raises
+    raise last_exc
 
 
 def _entry_published(entry) -> str | None:
@@ -66,8 +90,7 @@ def fetch_remoteok(source: dict) -> list[dict]:
     """RemoteOK exposes a JSON API rather than RSS/Atom."""
     url = source["url"]
     try:
-        resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
+        resp = _http_get(url)
         data = resp.json()
     except Exception as exc:  # noqa: BLE001 - keep pipeline alive on any source failure
         print(f"  [warn] failed to fetch {source['id']} ({url}): {exc}", file=sys.stderr)
@@ -107,8 +130,7 @@ def fetch_source(source: dict) -> list[dict]:
 
     url = source["url"]
     try:
-        resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
+        resp = _http_get(url)
         feed = feedparser.parse(resp.content)
     except Exception as exc:  # noqa: BLE001 - keep pipeline alive on any source failure
         print(f"  [warn] failed to fetch {source['id']} ({url}): {exc}", file=sys.stderr)

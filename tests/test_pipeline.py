@@ -209,5 +209,26 @@ class TestPeopleSelection(unittest.TestCase):
         self.assertIn(build_people._person_id({"name": "New Person"}), updated)
 
 
+class TestSemanticScholarBackoff(unittest.TestCase):
+    def setUp(self):
+        try:
+            import fetch_people  # noqa: F401 - needs requests/feedparser installed
+        except ImportError as exc:  # pragma: no cover
+            self.skipTest(f"fetch_people deps missing: {exc}")
+        self.fp = fetch_people
+
+    def test_retry_wait_honors_retry_after_header(self):
+        self.assertEqual(self.fp._retry_wait({"Retry-After": "5"}, attempt=0), 5.0)
+
+    def test_retry_wait_falls_back_to_exponential_backoff(self):
+        # base * 2**attempt, capped at S2_WAIT_CAP
+        self.assertEqual(self.fp._retry_wait(None, attempt=0, base=2.0), 2.0)
+        self.assertEqual(self.fp._retry_wait(None, attempt=2, base=2.0), 8.0)
+        self.assertEqual(self.fp._retry_wait(None, attempt=10, base=2.0, cap=30.0), 30.0)
+
+    def test_retry_wait_ignores_bad_retry_after(self):
+        self.assertEqual(self.fp._retry_wait({"Retry-After": "soon"}, attempt=0, base=2.0), 2.0)
+
+
 if __name__ == "__main__":
     unittest.main()

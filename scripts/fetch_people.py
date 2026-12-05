@@ -45,6 +45,15 @@ HF_MODELS_API = "https://huggingface.co/api/models"
 S2_PAPER_SEARCH = "https://api.semanticscholar.org/graph/v1/paper/search"
 S2_AUTHOR_API = "https://api.semanticscholar.org/graph/v1/author/"
 
+# Semantic Scholar throttles anonymous callers hard (shared pool -> frequent
+# 429s). An API key (free, from semanticscholar.org/product/api) raises the
+# limit; without one we fall back to retry-with-backoff so a transient 429
+# doesn't silently drop the whole citation/h-index signal.
+S2_API_KEY = os.environ.get("SEMANTIC_SCHOLAR_API_KEY") or os.environ.get("S2_API_KEY")
+S2_MAX_RETRIES = 4
+S2_BASE_DELAY = 2.0
+S2_WAIT_CAP = 30.0
+
 
 def _now() -> datetime:
     return datetime.now(timezone.utc)
@@ -384,10 +393,62 @@ def fetch_huggingface(cfg: dict) -> list[dict]:
 # --------------------------------------------------------------------------- #
 # Semantic Scholar
 # --------------------------------------------------------------------------- #
+def _retry_wait(headers, attempt: int, base: float = S2_BASE_DELAY, cap: float = S2_WAIT_CAP) -> float:
+    """Seconds to wait before a retry: honor Retry-After if present, else
+    exponential backoff (base * 2**attempt), both capped."""
+    retry_after = headers.get("Retry-After") if headers else None
+    if retry_after:
+        try:
+            return min(float(retry_after), cap)
+        except (TypeError, ValueError):
+            pass
+    return min(base * (2 ** attempt), cap)
+
+
+def _s2_headers() -> dict:
+    headers = {"User-Agent": USER_AGENT}
+    if S2_API_KEY:
+        headers["x-api-key"] = S2_API_KEY
+    return headers
+
+
+def _s2_get(url: str, label: str):
+    """GET a Semantic Scholar endpoint, retrying on 429 / transient errors.
+    Returns parsed JSON, or None once retries are exhausted (never raises)."""
+    for attempt in range(S2_MAX_RETRIES):
+        last = attempt == S2_MAX_RETRIES - 1
+        try:
+            resp = requests.get(url, headers=_s2_headers(), timeout=REQUEST_TIMEOUT)
+        except Exception as exc:  # noqa: BLE001 - connection/timeout
+            if last:
+                print(f"  [warn] Semantic Scholar {label} failed: {exc}", file=sys.stderr)
+                return None
+            time.sleep(_retry_wait(None, attempt))
+            continue
+        if resp.status_code == 429:
+            if last:
+                print(f"  [warn] Semantic Scholar {label} rate-limited (429) after "
+                      f"{S2_MAX_RETRIES} attempts; skipping", file=sys.stderr)
+                return None
+            time.sleep(_retry_wait(resp.headers, attempt))
+            continue
+        try:
+            resp.raise_for_status()
+            return resp.json()
+        except Exception as exc:  # noqa: BLE001
+            print(f"  [warn] Semantic Scholar {label} failed: {exc}", file=sys.stderr)
+            return None
+    return None
+
+
 def fetch_semantic_scholar(cfg: dict) -> list[dict]:
     src = cfg["sources"]["semantic_scholar"]
     if not src.get("enabled", True):
         return []
+    if not S2_API_KEY:
+        print("  [info] no SEMANTIC_SCHOLAR_API_KEY set - using retry/backoff against "
+              "the shared anonymous rate limit (set a key to make this reliable).",
+              file=sys.stderr)
 
     author_ids: dict[str, str] = {}  # authorId -> name
     for term in cfg.get("search_terms", [])[: src.get("max_queries", 6)]:
@@ -396,13 +457,10 @@ def fetch_semantic_scholar(cfg: dict) -> list[dict]:
             f"&limit={src.get('per_query', 20)}"
             f"&fields=title,year,authors.authorId,authors.name"
         )
-        try:
-            resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
-            resp.raise_for_status()
-            papers = resp.json().get("data", []) or []
-        except Exception as exc:  # noqa: BLE001
-            print(f"  [warn] Semantic Scholar search '{term}' failed: {exc}", file=sys.stderr)
+        data = _s2_get(url, f"search '{term}'")
+        if not data:
             continue
+        papers = data.get("data", []) or []
         for paper in papers:
             for author in (paper.get("authors") or [])[:5]:
                 aid = author.get("authorId")
@@ -416,12 +474,8 @@ def fetch_semantic_scholar(cfg: dict) -> list[dict]:
             f"{S2_AUTHOR_API}{aid}"
             "?fields=name,affiliations,homepage,citationCount,hIndex,paperCount,url"
         )
-        try:
-            resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
-            resp.raise_for_status()
-            author = resp.json()
-        except Exception as exc:  # noqa: BLE001
-            print(f"  [warn] Semantic Scholar author '{aid}' failed: {exc}", file=sys.stderr)
+        author = _s2_get(url, f"author '{aid}'")
+        if not author:
             time.sleep(1.0)
             continue
         name = (author.get("name") or author_ids.get(aid) or "").strip()

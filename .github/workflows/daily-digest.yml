@@ -36,6 +36,10 @@ jobs:
         env:
           # Raises the GitHub Search API rate limit (60 -> 5000 req/hr) for People Radar.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: raises the Semantic Scholar rate limit (avoids 429s on the
+          # shared anonymous pool). If the secret is unset this is empty and the
+          # fetcher falls back to retry/backoff. Free key: semanticscholar.org/product/api
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
 
       - name: Commit and push updated digest
         run: |
