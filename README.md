@@ -9,7 +9,7 @@ distills it into a single, ranked daily digest. No sign-up, no inbox clutter, no
 hype-driven feed: every item is scored for relevance and engineering value before
 it's surfaced.
 
-**Live digest:** https://vatsalyabhadaurya.github.io/AI-Radar/
+**Live digest:** https://radar.vatsalyaaa.me/
 
 ## What you get
 
@@ -98,14 +98,44 @@ the live site. Preview locally with:
 python -m http.server 8000 --directory docs
 ```
 
+> **People Radar on a local run:** the GitHub and Semantic Scholar discovery APIs
+> are heavily rate-limited for anonymous callers, so a local run may surface few
+> people (the pipeline degrades gracefully and never fails on a throttled source).
+> Set a token to raise the GitHub limit (60 → 5000 req/hr) before running:
+>
+> ```bash
+> export GITHUB_TOKEN=ghp_your_personal_access_token   # Windows: $env:GITHUB_TOKEN="..."
+> ```
+>
+> In CI this is injected automatically from the built-in `GITHUB_TOKEN` secret.
+
+### Running the tests
+
+```bash
+python -m unittest discover -s tests
+```
+
 ## Deployment
 
 1. Fork or clone this repo.
 2. In **Settings → Pages**, set source to **Deploy from a branch**, branch `main`,
    folder `/docs`.
 3. The `.github/workflows/daily-digest.yml` workflow runs on a daily schedule
-   (06:00 UTC) and on manual dispatch, regenerating the digest and pushing the
-   update — Pages picks it up automatically.
+   and on manual dispatch, regenerating the digest and pushing the update — Pages
+   picks it up automatically.
+
+### Custom domain
+
+The site is served at **https://radar.vatsalyaaa.me/** via a GitHub Pages custom
+domain. Two things make this work:
+
+- `docs/CNAME` contains `radar.vatsalyaaa.me` (GitHub Pages reads this on every
+  deploy and keeps the **Settings → Pages → Custom domain** field in sync).
+- A DNS `CNAME` record at the domain registrar points
+  `radar` → `vatsalyabhadaurya.github.io`.
+
+All asset/page links in `docs/` are relative, so the same files work whether
+they're served from a subpath (`/AI-Radar/`) or the domain root.
 
 ## Roadmap
 
