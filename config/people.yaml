@@ -104,3 +104,13 @@ min_score: 0.30
 limits:
   people_radar: 12   # max people surfaced
   min_india: 3       # guarantee at least this many India-affiliated people if available
+
+# Rotation / anti-repetition. Without this the same high-influence people win
+# every run (their citations/stars don't change day to day). We keep a rolling
+# history of who was surfaced (docs/data/people_history.json) and demote anyone
+# shown recently: a person surfaced today gets the full penalty, which decays
+# linearly back to none over `surfacing_cooldown_days`, so fresh faces lead but
+# genuinely dominant people can return once the cooldown lapses.
+surfacing_cooldown_days: 10   # days a surfaced person stays demoted
+surfacing_penalty: 0.6        # max score multiplier removed (0.6 -> just-shown score x0.4)
+surfacing_history_keep_days: 30  # prune history entries older than this

@@ -72,7 +72,7 @@ def main() -> None:
     people_section, full_people = build_people.build_section(raw_people, people_cfg, profile, taxonomy)
     _insert_section(digest, people_section, after_id=PEOPLE_SECTION_AFTER)
     write_json(WORK_DIR / "digest.json", digest)
-    write_json(DATA_DIR / "people.json", {"generated_at": to_iso(now_utc()), "people": full_people})
+    build_people.write_people_json(full_people)
     print(f"  {len(people_section['items'])} people surfaced "
           f"({sum(1 for p in people_section['items'] if p['region'] == 'India')} India-affiliated)")
 

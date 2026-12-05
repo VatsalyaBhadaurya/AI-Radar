@@ -24,8 +24,10 @@ from urllib.parse import quote_plus
 
 from common import (
     DATA_DIR, WORK_DIR, ensure_dirs, load_people_config, load_profile,
-    load_taxonomy, read_json, write_json,
+    load_taxonomy, now_utc, read_json, write_json,
 )
+
+HISTORY_PATH = DATA_DIR / "people_history.json"
 
 # Log-scaling ceilings: the signal value that maps to ~full influence (1.0).
 INFLUENCE_SCALES = {
@@ -45,6 +47,11 @@ def _normalize_name(name: str) -> str:
     name = name.lower()
     name = re.sub(r"[^a-z0-9\s]", " ", name)
     return re.sub(r"\s+", " ", name).strip()
+
+
+def _person_id(person: dict) -> str:
+    """Stable id for a person, shared by the public record and surfacing history."""
+    return "person_" + _normalize_name(person.get("name", "")).replace(" ", "_")[:40]
 
 
 def _person_text(person: dict) -> str:
@@ -255,7 +262,7 @@ def _public_person(person: dict) -> dict:
     if person["personal_match"]:
         tags.append("for_you")
     return {
-        "id": "person_" + _normalize_name(person["name"]).replace(" ", "_")[:40],
+        "id": _person_id(person),
         "category": "people",
         "name": person["name"],
         "title": person["name"],
@@ -276,14 +283,75 @@ def _public_person(person: dict) -> dict:
     }
 
 
+def _today() -> str:
+    return now_utc().strftime("%Y-%m-%d")
+
+
+def _days_between(earlier: str, later: str) -> int | None:
+    for fmt in ("%Y-%m-%d",):
+        try:
+            a = datetime.strptime(earlier, fmt)
+            b = datetime.strptime(later, fmt)
+            return max(0, (b - a).days)
+        except ValueError:
+            continue
+    return None
+
+
+def _surfacing_factor(last_surfaced: str | None, today: str, cooldown_days: float, penalty: float) -> float:
+    """Multiplier in [1-penalty, 1.0] demoting people surfaced recently.
+
+    Just surfaced -> (1 - penalty); recovers linearly to 1.0 over cooldown_days;
+    never surfaced (or cooldown lapsed) -> 1.0.
+    """
+    if not last_surfaced or cooldown_days <= 0:
+        return 1.0
+    days = _days_between(last_surfaced, today)
+    if days is None or days >= cooldown_days:
+        return 1.0
+    return round((1.0 - penalty) + penalty * (days / cooldown_days), 4)
+
+
+def apply_surfacing_history(scored: list, cfg: dict, history: dict, today: str) -> None:
+    """Annotate each person with an `adjusted_score` that demotes recent faces."""
+    cooldown = cfg.get("surfacing_cooldown_days", 0)
+    penalty = cfg.get("surfacing_penalty", 0.0)
+    for person in scored:
+        last = history.get(_person_id(person))
+        factor = _surfacing_factor(last, today, cooldown, penalty)
+        person["surfacing_factor"] = factor
+        person["adjusted_score"] = round(person["score"] * factor, 4)
+
+
+def update_surfacing_history(history: dict, chosen: list, cfg: dict, today: str) -> dict:
+    """Record today's surfaced people and prune stale entries."""
+    keep_days = cfg.get("surfacing_history_keep_days", 30)
+    for person in chosen:
+        history[_person_id(person)] = today
+    pruned = {}
+    for pid, date in history.items():
+        days = _days_between(date, today)
+        if days is None or days <= keep_days:
+            pruned[pid] = date
+    return pruned
+
+
 def select_with_geography_mix(scored: list, cfg: dict) -> list:
-    """Top-N by score, but guarantee at least `min_india` India-affiliated people
-    (if that many are eligible) by reserving slots for the best India entries."""
+    """Top-N by adjusted score, but guarantee at least `min_india` India-affiliated
+    people (if that many are eligible) by reserving slots for the best India entries.
+
+    Eligibility uses the person's raw `score`; ranking uses `adjusted_score`
+    (raw score when surfacing history has not been applied) so recently-surfaced
+    people rotate out without being permanently excluded."""
     limit = cfg["limits"]["people_radar"]
     min_india = cfg["limits"].get("min_india", 0)
     min_score = cfg.get("min_score", 0.0)
 
-    eligible = [p for p in scored if p["score"] >= min_score]  # already sorted by score desc
+    def rank(p: dict) -> float:
+        return p.get("adjusted_score", p["score"])
+
+    eligible = [p for p in scored if p["score"] >= min_score]
+    eligible.sort(key=rank, reverse=True)
     india = [p for p in eligible if p["region"] == "India"]
 
     forced = india[: min(min_india, limit)]
@@ -291,16 +359,33 @@ def select_with_geography_mix(scored: list, cfg: dict) -> list:
     fill = [p for p in eligible if id(p) not in forced_ids]
 
     chosen = forced + fill[: max(0, limit - len(forced))]
-    chosen.sort(key=lambda p: p["score"], reverse=True)
+    chosen.sort(key=rank, reverse=True)
     return chosen
 
 
 def build_section(raw: list, cfg: dict, profile: dict, taxonomy: dict) -> tuple[dict, list]:
     scored = score_people(raw, cfg, profile, taxonomy)
+
+    today = _today()
+    history = read_json(HISTORY_PATH, default={}) or {}
+    apply_surfacing_history(scored, cfg, history, today)
+
     chosen = select_with_geography_mix(scored, cfg)
+
+    history = update_surfacing_history(history, chosen, cfg, today)
+    write_json(HISTORY_PATH, history)
+
     public = [_public_person(p) for p in chosen]
     section = {"id": "people_radar", "name": "People Radar", "items": public}
     return section, [_public_person(p) for p in scored]
+
+
+def write_people_json(full_list: list) -> None:
+    """Write the full ranked people list for the site (single source of truth)."""
+    write_json(DATA_DIR / "people.json", {
+        "generated_at": now_utc().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "people": full_list,
+    })
 
 
 def main() -> None:
@@ -312,10 +397,7 @@ def main() -> None:
 
     section, full_list = build_section(raw, cfg, profile, taxonomy)
     write_json(WORK_DIR / "people_section.json", section)
-    write_json(DATA_DIR / "people.json", {
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "people": full_list,
-    })
+    write_people_json(full_list)
     india = sum(1 for it in section["items"] if it["region"] == "India")
     print(f"People Radar: {len(section['items'])} surfaced "
           f"({india} India-affiliated) from {len(raw)} raw records")
