@@ -49,7 +49,9 @@ S2_AUTHOR_API = "https://api.semanticscholar.org/graph/v1/author/"
 # 429s). An API key (free, from semanticscholar.org/product/api) raises the
 # limit; without one we fall back to retry-with-backoff so a transient 429
 # doesn't silently drop the whole citation/h-index signal.
-S2_API_KEY = os.environ.get("SEMANTIC_SCHOLAR_API_KEY") or os.environ.get("S2_API_KEY")
+# .strip(): a key pasted into a CI secret often carries a trailing newline or
+# stray space, and requests rejects header values containing whitespace.
+S2_API_KEY = (os.environ.get("SEMANTIC_SCHOLAR_API_KEY") or os.environ.get("S2_API_KEY") or "").strip()
 S2_MAX_RETRIES = 4
 S2_BASE_DELAY = 2.0
 S2_WAIT_CAP = 30.0
@@ -127,7 +129,7 @@ def fetch_arxiv(cfg: dict) -> list[dict]:
 # --------------------------------------------------------------------------- #
 def _github_headers() -> dict:
     headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
     if token:
         headers["Authorization"] = f"Bearer {token}"
     return headers
