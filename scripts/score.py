@@ -78,8 +78,11 @@ def _compute_relevance(text: str, item_category: str, taxonomy: dict) -> tuple[f
             continue
         matches = _keyword_matches(text, cat_def.get("keywords", []))
         ratio = min(len(matches), RELEVANCE_KEYWORD_CAP) / RELEVANCE_KEYWORD_CAP
-        # Slight preference for the item's source-assigned category on ties.
-        if ratio > best_ratio or (ratio == best_ratio and cat_id == item_category and best_category != item_category):
+        if ratio == 0:
+            continue
+        # On a strictly better match, take it. On a tie, prefer the item's
+        # source-assigned category (keeps a well-categorized source authoritative).
+        if ratio > best_ratio or (ratio == best_ratio and cat_id == item_category):
             best_ratio = ratio
             best_category = cat_id
             best_matches = matches

@@ -154,6 +154,10 @@ def fetch_github(cfg: dict) -> list[dict]:
     if not src.get("enabled", True):
         return []
     headers = _github_headers()
+    if "Authorization" not in headers:
+        print("  [info] no GITHUB_TOKEN/GH_TOKEN set - GitHub Search is limited to "
+              "~10 req/min unauthenticated, so People Radar may surface few GitHub "
+              "people on a local run.", file=sys.stderr)
     min_stars = src.get("min_stars", 40)
     include_orgs = src.get("include_orgs", False)
     pushed_since = (_now() - timedelta(days=cfg.get("recency_half_life_days", 45) * 3)).strftime("%Y-%m-%d")

@@ -16,7 +16,7 @@ SECTION_DEFS = [
     ("hiring_for_you", "Hiring For You", "source_tag:jobs", "hiring_for_you"),
     ("recent_funding", "Recent Funding", "source_tag:funding", "recent_funding"),
     ("top_stories", "Top Stories", None, "top_stories"),
-    ("build_today", "Build Today: Project Picks", "source_tag:projects", "build_today"),
+    ("build_today", "Build Today: Project Picks", "src_cat:projects", "build_today"),
     ("model_tooling", "Model & Tooling Updates", {"model_releases", "infra_tooling"}, "model_tooling"),
     ("robotics_vla", "Robotics & Embodied AI", {"robotics_vla"}, "robotics_vla"),
     ("vlm_multimodal", "VLM & Multimodal", {"vlm_multimodal"}, "vlm_multimodal"),
@@ -39,6 +39,7 @@ def _public_item(item: dict) -> dict:
         "why_it_matters": item["why_it_matters"],
         "tags": item["tags"],
         "category": item["category"],
+        "source_category": item.get("source_category", item["category"]),
         "score": item["score"],
         "personal_match": item.get("personal_match", False),
         **({"also_reported_by": item["also_reported_by"]} if "also_reported_by" in item else {}),
@@ -102,6 +103,9 @@ def build_digest(scored_items: list[dict], scoring_cfg: dict, taxonomy: dict) ->
         elif isinstance(category_filter, str) and category_filter.startswith("source_tag:"):
             source_tag = category_filter.split(":", 1)[1]
             candidates = [it for it in candidates if source_tag in it.get("tags", [])]
+        elif isinstance(category_filter, str) and category_filter.startswith("src_cat:"):
+            src_cat = category_filter.split(":", 1)[1]
+            candidates = [it for it in candidates if it.get("source_category") == src_cat]
         else:
             candidates = [it for it in candidates if it["category"] in category_filter]
 

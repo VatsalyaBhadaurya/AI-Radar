@@ -36,6 +36,10 @@ def normalize_items(raw_items: list[dict]) -> list[dict]:
             "published_at": published_at,
             "summary": summary,
             "category": raw["category"],
+            # Stable record of the source-assigned category. `category` can be
+            # reassigned during scoring (best keyword match); this never changes,
+            # so section routing (e.g. Build Today -> projects) stays reliable.
+            "source_category": raw["category"],
             "source_trust": raw["source_trust"],
             "tags": [raw["category"]],
             "image_url": raw.get("image_url"),
