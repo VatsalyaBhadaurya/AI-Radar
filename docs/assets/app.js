@@ -5,6 +5,7 @@ const SECTION_ORDER = [
   "for_you",
   "hiring_for_you",
   "people_radar",
+  "open_source",
   "recent_funding",
   "top_stories",
   "build_today",
@@ -78,8 +79,36 @@ function renderPerson(item) {
   `;
 }
 
+function renderOpenSource(item) {
+  const personalBadge = item.personal_match
+    ? `<span class="tag tag-personal">★ strong match for your stack</span>`
+    : "";
+  const metaParts = [];
+  if (item.repo) metaParts.push(item.repo);
+  if (item.language) metaParts.push(item.language);
+  if (item.stars) metaParts.push(`${Number(item.stars).toLocaleString()}★`);
+  metaParts.push(item.comments ? `${item.comments} comments` : "unclaimed");
+  const metaLine = metaParts.filter(Boolean).map(escapeHTML).join(" · ");
+  const links = (item.links || [])
+    .map((l) => `<a class="tag tag-link" href="${escapeHTML(l.url)}" target="_blank" rel="noopener">${escapeHTML(l.label)}</a>`)
+    .join("");
+  const tags = (item.tags || []).map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join("");
+
+  return `
+    <article class="item open-source" data-tags="${escapeHTML((item.tags || []).join(" "))}" data-category="open_source">
+      ${personalBadge}
+      <h3><a href="${escapeHTML(item.url)}" target="_blank" rel="noopener">${escapeHTML(item.title)}</a></h3>
+      <p class="item-meta">${metaLine}</p>
+      <p class="item-summary">${escapeHTML(item.summary)}</p>
+      <p class="item-why"><strong>Why it's worth it:</strong> ${escapeHTML(item.why_it_matters)}</p>
+      <p class="item-tags">${links}${tags}</p>
+    </article>
+  `;
+}
+
 function renderItem(item) {
   if (item.category === "people") return renderPerson(item);
+  if (item.category === "open_source") return renderOpenSource(item);
   const tags = (item.tags || [])
     .map((t) => `<span class="tag">${escapeHTML(t)}</span>`)
     .join("");

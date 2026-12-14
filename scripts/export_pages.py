@@ -149,9 +149,57 @@ def _render_person(item: dict) -> str:
     )
 
 
+OPEN_SOURCE_TEMPLATE = """
+    <article class="item open-source" data-category="open_source">
+      {personal_badge}
+      <h3><a href="{url}" target="_blank" rel="noopener">{title}</a></h3>
+      <p class="item-meta">{meta_line}</p>
+      <p class="item-summary">{summary}</p>
+      <p class="item-why"><strong>Why it's worth it:</strong> {why_it_matters}</p>
+      <p class="item-tags">{links_html}{tags}</p>
+    </article>
+"""
+
+
+def _render_open_source(item: dict) -> str:
+    personal_badge = (
+        '<span class="tag tag-personal">★ strong match for your stack</span>'
+        if item.get("personal_match") else ""
+    )
+    meta_parts = []
+    if item.get("repo"):
+        meta_parts.append(item["repo"])
+    if item.get("language"):
+        meta_parts.append(item["language"])
+    if item.get("stars"):
+        meta_parts.append(f"{item['stars']:,}★")
+    comments = item.get("comments", 0)
+    meta_parts.append("unclaimed" if not comments else f"{comments} comments")
+    meta_line = " · ".join(html.escape(str(p)) for p in meta_parts if p)
+
+    links_html = "".join(
+        f'<a class="tag tag-link" href="{html.escape(link["url"])}" target="_blank" rel="noopener">'
+        f'{html.escape(link["label"])}</a>'
+        for link in item.get("links", []) if link.get("url")
+    )
+    tags = " ".join(f'<span class="tag">{html.escape(t)}</span>' for t in item.get("tags", []))
+    return OPEN_SOURCE_TEMPLATE.format(
+        personal_badge=personal_badge,
+        url=html.escape(item["url"]),
+        title=html.escape(item["title"]),
+        meta_line=meta_line,
+        summary=html.escape(item.get("summary", "")),
+        why_it_matters=html.escape(item["why_it_matters"]),
+        links_html=links_html,
+        tags=tags,
+    )
+
+
 def _render_item(item: dict) -> str:
     if item.get("category") == "people":
         return _render_person(item)
+    if item.get("category") == "open_source":
+        return _render_open_source(item)
     is_job = item.get("category") == "jobs"
     personal_badge_text = "★ strong match for you" if is_job else "★ matches your stack"
     personal_badge = (

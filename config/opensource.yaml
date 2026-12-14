@@ -1,0 +1,106 @@
+# Open-Source Radar configuration
+#
+# Surfaces fresh, unclaimed GitHub *issues* you can pick up and open a PR for.
+# Two discovery modes run together:
+#   - curated_repos : issues in repos aligned to your stack (high signal)
+#   - domain search : broad GitHub-wide search by your stack keywords (discovery)
+#
+# The guarantees you asked for - "latest" and "majorly unseen / unsolved" - come
+# mostly from the GitHub query itself: state:open, no:assignee, -linked:pr
+# (no PR references it yet) and a recency window. The scorer then ranks what's
+# left, and a rolling surfacing history (docs/data/opensource_history.json)
+# demotes anything shown recently so the list keeps turning over.
+
+# Broad GitHub-wide search terms. Keep tight to your domain.
+search_terms:
+  - "robot manipulation"
+  - "vision language action"
+  - "vision language model"
+  - "on-device inference"
+  - "edge inference"
+  - "tensorrt"
+  - "cuda kernel"
+  - "ros2"
+  - "object detection"
+  - "model quantization"
+
+# Hand-picked repos aligned to your stack (owner/name). Derived from the repos
+# already tracked in sources.yaml.
+curated_repos:
+  - "vllm-project/vllm"
+  - "ggml-org/llama.cpp"
+  - "huggingface/transformers"
+  - "huggingface/lerobot"
+  - "NVIDIA/TensorRT-LLM"
+  - "ultralytics/ultralytics"
+  - "openai/whisper"
+  - "sgl-project/sglang"
+  - "unslothai/unsloth"
+  - "ollama/ollama"
+  - "comfyanonymous/ComfyUI"
+  - "triton-lang/triton"
+
+# Languages that count as "your" languages (soft bonus when a repo's primary
+# language is one of these).
+languages: ["Python", "C++", "C", "Cuda", "Rust"]
+
+# Labels that mark a contribution-friendly issue -> score bump (NOT a filter;
+# you're an engineer, not a beginner, so real domain issues still surface).
+friendly_labels:
+  - "good first issue"
+  - "good-first-issue"
+  - "help wanted"
+  - "help-wanted"
+  - "contributions welcome"
+  - "good first pr"
+
+# Labels that mark heavy / low-approachability issues -> score penalty.
+unfriendly_labels:
+  - "rfc"
+  - "discussion"
+  - "epic"
+  - "design"
+  - "question"
+  - "wontfix"
+  - "blocked"
+  - "needs triage"
+  - "needs-triage"
+
+# ---- Hard filters (applied in the query AND re-checked when building) ----
+max_age_days: 45          # issue must be created OR updated within this window
+require_unassigned: true  # no:assignee
+exclude_linked_pr: true   # -linked:pr  (drops issues a PR already references)
+max_comments: 6           # drop issues already heavily discussed (not "unseen")
+
+# ---- GitHub query budget (GraphQL search; needs GITHUB_TOKEN) ----
+curated:
+  enabled: true
+  per_repo: 8
+  max_repos: 12
+domain:
+  enabled: true
+  per_query: 12
+  max_queries: 6
+
+# ---- Scoring (components normalized to [0, 1], weights normalized internally) ----
+weights:
+  relevance: 0.35       # overlap with profile.yaml skills/domains + priority stack
+  freshness: 0.20       # how recently the issue was created
+  unseen: 0.20          # low comments / reactions (unassigned already guaranteed)
+  approachable: 0.15    # good-first / help-wanted bump; RFC/epic penalty
+  repo_health: 0.10     # repo pushed recently -> your PR is likely to get reviewed
+
+freshness_half_life_days: 14
+repo_active_half_life_days: 30
+
+# Domain-match ratio at/above which an issue is flagged a strong match (★).
+personal_match_threshold: 0.3
+
+# ---- Rotation / anti-repetition (same mechanism as People Radar) ----
+surfacing_cooldown_days: 7
+surfacing_penalty: 0.6
+surfacing_history_keep_days: 30
+
+min_score: 0.30
+limits:
+  open_source: 12   # max opportunities surfaced

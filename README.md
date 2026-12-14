@@ -27,6 +27,12 @@ it's surfaced.
   (citations / stars / likes / h-index), and recent activity — with a guaranteed
   India/international geography mix and direct links to each person's public
   profiles. (No LinkedIn scraping — see "How it works".)
+- **Open-Source Radar** — fresh, unclaimed GitHub issues you could pick up and open
+  a PR for, discovered from curated repos in your stack plus a domain-wide search,
+  and filtered hard for "latest and unseen": open, no assignee, no PR referencing
+  them yet, barely discussed, and recent. Ranked by stack relevance, freshness,
+  obscurity, approachability (a bump for *good first issue* / *help wanted*) and
+  repo health, with per-issue links to view the issue and fork to start a PR.
 - **Recent Funding** — fresh startup funding and acquisition news (TechCrunch
   Startups, Crunchbase News, MedCity News for medtech), ranked by relevance to your
   focus areas — AI, robotics, medtech, and industrial automation.
@@ -78,6 +84,9 @@ no code changes required:
 - **`config/people.yaml`** — the "People Radar" config: domain search terms,
   which discovery APIs to use, India-affiliation keywords for the geography mix,
   and the domain/influence/recency weighting used to rank people.
+- **`config/opensource.yaml`** — the "Open-Source Radar" config: curated repos,
+  domain search terms, label bumps/penalties, the freshness/unseen/approachability
+  filters, and the scoring weights used to rank contribution opportunities.
 
 See [`docs/method.html`](docs/method.html) for the full, published scoring
 methodology.

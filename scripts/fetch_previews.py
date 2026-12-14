@@ -84,8 +84,8 @@ def enrich_digest(digest: dict, cache: dict) -> tuple[dict, int]:
 
     for section in digest.get("sections", []):
         for item in section.get("items", []):
-            if item.get("category") == "people":
-                continue  # people cards use avatars (or none); don't scrape profile pages
+            if item.get("category") in ("people", "open_source"):
+                continue  # people/issue cards don't use scraped preview images
             if item.get("image_url"):
                 continue
 

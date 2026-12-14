@@ -96,6 +96,21 @@ score = 0.40 × relevance
     "Recent Funding" section.
   </p>
 
+  <h2>Open-Source Radar</h2>
+  <p class="lead">
+    Surfaces fresh, unclaimed GitHub issues you could pick up and open a PR for, discovered via the
+    GitHub GraphQL search API in two passes: a curated list of repos aligned to your stack
+    (vLLM, llama.cpp, LeRobot, transformers, TensorRT-LLM, …) and a broad domain-wide search by your
+    stack keywords. The query itself enforces the "latest and unseen" guarantee —
+    <code>is:open no:assignee -linked:pr</code> (no PR references it yet), a recency window, and a
+    comment ceiling — so only open, unclaimed, barely-discussed issues get through. Survivors are then
+    ranked on relevance (overlap with your profile stack), freshness, "unseen" (few comments/reactions),
+    approachability (a bump for <em>good first issue</em> / <em>help wanted</em>, a penalty for
+    RFC/epic/discussion) and repo health (recently pushed, so your PR is likely to get reviewed).
+    Domain-wide hits must match at least one stack keyword in their title or body, and a rolling
+    history demotes anything shown recently so the feed keeps turning over.
+  </p>
+
   <h2>Deduplication</h2>
   <p class="lead">
     Items are merged if their canonical URL matches exactly, or if their normalized titles are similar
