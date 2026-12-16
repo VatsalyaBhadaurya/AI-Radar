@@ -1,94 +1,101 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:09:35Z",
-  "headline": "Today's AI engineering radar — 2026-12-15",
-  "summary": "Today's lead story: \"BAIR at CDC 2026\" (Berkeley AI Research (BAIR)). Coverage spans infra_tooling, robotics_vla, model_releases with 293 items scanned and 5 surfaced across sections.",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:07:30Z",
+  "headline": "Today's AI engineering radar — 2026-12-16",
+  "summary": "Today's lead story: \"Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands\" (arXiv cs.RO). Coverage spans papers_benchmarks, robotics_vla, jobs with 420 items scanned and 5 surfaced across sections.",
   "sections": [
     {
       "id": "for_you",
       "name": "Matches Your Stack",
       "items": [
         {
-          "id": "item_1baf47a062de",
-          "title": "BAIR at CDC 2026",
-          "source": "Berkeley AI Research (BAIR)",
-          "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-          "canonical_url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026",
-          "published_at": "2026-12-14T09:00:00Z",
-          "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15…",
-          "image_url": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png",
-          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: robot, robotics). Matches your stack: multi-agent.",
+          "id": "item_a3112c8b0e76",
+          "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19531",
+          "canonical_url": "https://arxiv.org/abs/2612.19531",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19531v1 Announce Type: new Abstract: Frontier LLMs can control robots directly through visual reasoning and tool use. Existing real-robot evaluations, however, largely focus on gripper-based tabletop tasks, where frontier models achieve comparable performance. Outside this setting, robots may need to move and adjust their viewpoint to see and reach objects. Humanoids must coordinate their steps and posture with reaching, while dexterous hands must establish and maintain appropriate f…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, benchmark, evaluation). Likely useful for builders (code, benchmarks, or tooling implications). Matches your stack: humanoid.",
           "tags": [
             "for_you",
+            "industry",
+            "model_releases",
             "papers_benchmarks",
-            "robotics_vla"
+            "repos",
+            "robotics_vla",
+            "vlm_multimodal"
+          ],
+          "category": "papers_benchmarks",
+          "source_category": "robotics_vla",
+          "score": 0.801,
+          "personal_match": true
+        },
+        {
+          "id": "item_0e83317ec9f0",
+          "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19314",
+          "canonical_url": "https://arxiv.org/abs/2612.19314",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19314v1 Announce Type: new Abstract: We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward training. Learned world models let Vision-Language-Action (VLA) policies improve by reinforcement learning in imagination, but the reward is still a classifier trained on labeled frames of each target task suite, and this classifier sto…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: robot, VLA, vision-language-action). Matches your stack: VLA, vision-language-action, world model.",
+          "tags": [
+            "for_you",
+            "model_releases",
+            "papers_benchmarks",
+            "robotics_vla",
+            "vlm_multimodal"
           ],
           "category": "robotics_vla",
-          "source_category": "papers_benchmarks",
-          "score": 0.6387,
+          "source_category": "robotics_vla",
+          "score": 0.784,
           "personal_match": true
         },
         {
-          "id": "item_9773a62e6d86",
-          "title": "nyosegawa/speech.cpp",
-          "source": "GitHub Trending (C++)",
-          "url": "https://github.com/nyosegawa/speech.cpp",
-          "canonical_url": "https://github.com/nyosegawa/speech.cpp",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription. Speech synthesis, speech recognition, voice activity detection and speaker diarization for voice conversation, in C++ on ggml Install · Quick start · Models · Documentation · C API English · 日本語 speech.cpp runs speech models on your…",
-          "image_url": "https://repository-images.githubusercontent.com/1394787558/1fb3f8e2-896f-4315-900d-5aabfff6780d",
-          "why_it_matters": "Relevant to Model Releases (matches: model). Matches your stack: VAD.",
+          "id": "item_f3575c40248a",
+          "title": "Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19612",
+          "canonical_url": "https://arxiv.org/abs/2612.19612",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19612v1 Announce Type: new Abstract: Existing vision-language-action (VLA) policies primarily rely on passive visual observations, which may lack the evidence required for manipulation when targets are occluded or outside the field of view. We propose Privileged Observation-Goal Distillation (POGD), a framework that equips pretrained VLA policies with active wrist-camera viewpoint adjustment. During training, a teacher uses privileged RGB-D and geometric information to predict observ…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: manipulation, VLA, vision-language-action). Matches your stack: VLA, vision-language-action, manipulation.",
           "tags": [
             "for_you",
             "infra_tooling",
-            "model_releases",
-            "projects",
+            "papers_benchmarks",
+            "robotics_vla",
             "vlm_multimodal"
           ],
-          "category": "model_releases",
-          "source_category": "projects",
-          "score": 0.627,
+          "category": "robotics_vla",
+          "source_category": "robotics_vla",
+          "score": 0.7375,
           "personal_match": true
         },
         {
-          "id": "item_165670d1e591",
-          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-          "source": "NVIDIA Developer Blog (AI)",
-          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-          "canonical_url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
-          "published_at": "2026-12-14T17:00:00Z",
-          "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-          "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/techblog_featured2_1520x855.webp",
-          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: TensorRT). Matches your stack: TensorRT.",
+          "id": "item_bea7b2e3720d",
+          "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+          "source": "arXiv cs.CV",
+          "url": "https://arxiv.org/abs/2612.19163",
+          "canonical_url": "https://arxiv.org/abs/2612.19163",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19163v1 Announce Type: new Abstract: JEPA-style latent world models offer efficient future prediction in representation space, but their action-conditioned predictors are typically trained on narrow embodied datasets and struggle to generalize beyond the training distribution. In contrast, large controllable video world models encode broad visual-dynamics priors through large-scale video pretraining, but are too computationally expensive for online rollout and lack a direct interface…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, dataset, training). Matches your stack: embodied, world model.",
           "tags": [
             "for_you",
-            "infra_tooling",
-            "papers_benchmarks"
-          ],
-          "category": "infra_tooling",
-          "source_category": "infra_tooling",
-          "score": 0.5912,
-          "personal_match": true
-        },
-        {
-          "id": "item_588745b4e764",
-          "title": "v8.4.234 - ultralytics 8.4.234 Track exported models with detector appearance features through embed=n (#27625)",
-          "source": "Ultralytics (YOLO)",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.234",
-          "canonical_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.234",
-          "published_at": "2026-12-11T13:45:49Z",
-          "summary": "🌟 Summary v8.4.234 brings appearance-based tracking to exported YOLO models and improves OCR, tuning, deployment, and CPU performance. 📊 Key Changes Track exported models with appearance features: The headline change lets the Ultralytics Tracker use detector features from supported exported models, not just PyTorch .pt models. Export with embed=1 , then track as usual: yolo export model=yolo26n.pt format=onnx embed=1 yolo track model=yolo26n.onnx The exported model adds feature maps after its u…",
-          "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: deployment, ONNX). Matches your stack: ONNX.",
-          "tags": [
-            "for_you",
-            "infra_tooling",
             "model_releases",
+            "papers_benchmarks",
+            "robotics_vla",
             "vlm_multimodal"
           ],
-          "category": "infra_tooling",
+          "category": "papers_benchmarks",
           "source_category": "vlm_multimodal",
-          "score": 0.5268,
+          "score": 0.728,
           "personal_match": true
         }
       ]
@@ -97,6 +104,28 @@
       "id": "hiring_for_you",
       "name": "Hiring For You",
       "items": [
+        {
+          "id": "item_a287324f2959",
+          "title": "UV Cyber: Splunk SOAR Engineer II",
+          "source": "RemoteOK",
+          "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+          "canonical_url": "https://remoteok.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+          "published_at": "2026-12-15T00:20:23Z",
+          "summary": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams. By creating continuously…",
+          "image_url": "https://remoteok.com/url2og?url=https%3A%2F%2Fremoteok.com%2Fremote-jobs%2Fremote-splunk-soar-engineer-ii-uv-cyber-1138965&cachebuster=",
+          "why_it_matters": "This role matches your focus areas (real-time).",
+          "tags": [
+            "jobs"
+          ],
+          "category": "jobs",
+          "source_category": "jobs",
+          "score": 0.2799,
+          "personal_match": false,
+          "company": "UV Cyber",
+          "location": "US Only",
+          "experience_match": 0.15,
+          "matched_skills": []
+        },
         {
           "id": "item_fd43859a09c6",
           "title": "Lucidworks: Client Success Engineer",
@@ -126,432 +155,510 @@
       "name": "People Radar",
       "items": [
         {
-          "id": "person_yunpeng_wang",
+          "id": "person_haonan_zhang",
           "category": "people",
-          "name": "Yunpeng Wang",
-          "title": "Yunpeng Wang",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Yunpeng+Wang",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Yunpeng+Wang.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Yunpeng+Wang",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_zhuorui_yao",
-          "category": "people",
-          "name": "Zhuorui Yao",
-          "title": "Zhuorui Yao",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Zhuorui+Yao",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Zhuorui+Yao.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Zhuorui+Yao",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_zhongze_wu",
-          "category": "people",
-          "name": "Zhongze Wu",
-          "title": "Zhongze Wu",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Zhongze+Wu",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Zhongze+Wu.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Zhongze+Wu",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_hongyan_xu",
-          "category": "people",
-          "name": "Hongyan Xu",
-          "title": "Hongyan Xu",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Hongyan+Xu",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Hongyan+Xu.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Hongyan+Xu",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_yichao_cao",
-          "category": "people",
-          "name": "Yichao Cao",
-          "title": "Yichao Cao",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Yichao+Cao",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Yichao+Cao.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Yichao+Cao",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_keke_huang",
-          "category": "people",
-          "name": "Keke Huang",
-          "title": "Keke Huang",
-          "url": "https://arxiv.org/search/?searchtype=author&query=Keke+Huang",
-          "source": "arXiv",
-          "affiliation": "",
-          "region": "International",
-          "summary": "cs.RO",
-          "why_it_matters": "This person works on VLA, vision-language-action, vision-language. Recent: Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains.",
-          "score": 0.53,
-          "personal_match": true,
-          "tags": [
-            "International",
-            "arXiv",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "arXiv",
-              "url": "https://arxiv.org/a/Keke+Huang.html"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Keke+Huang",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
-              "url": "https://arxiv.org/abs/2612.21441v1",
-              "date": "2026-12-14T03:54:05Z"
-            }
-          ],
-          "matched_skills": [
-            "VLA",
-            "vision-language-action",
-            "vision-language",
-            "manipulation"
-          ],
-          "found_via": [
-            "arXiv"
-          ]
-        },
-        {
-          "id": "person_leo_fan",
-          "category": "people",
-          "name": "Leo Fan",
-          "title": "Leo Fan",
-          "url": "https://github.com/leofan90",
+          "name": "Haonan Zhang",
+          "title": "Haonan Zhang",
+          "url": "https://github.com/zchoi",
           "source": "GitHub",
-          "affiliation": "PKU",
+          "affiliation": "ATH Token Foundry | Tongji University",
           "region": "International",
-          "summary": "A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites.",
-          "why_it_matters": "This person works on world model, embodied AI, embodied (2,076★ on GitHub). Recent: leofan90/Awesome-World-Models.",
-          "score": 0.676,
+          "summary": "This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥 Ph.D. student. Research Interests: LLM-Agents, Vision-Language.",
+          "why_it_matters": "This person works on embodied AI, embodied, vision-language (1,938★ on GitHub). Recent: zchoi/Awesome-Embodied-Robotics-and-Agent.",
+          "score": 0.7568,
           "personal_match": true,
           "tags": [
             "GitHub",
             "International",
             "for_you"
           ],
-          "image_url": "https://avatars.githubusercontent.com/u/48375324?v=4",
+          "image_url": "https://avatars.githubusercontent.com/u/30498168?v=4",
           "profiles": [
             {
               "label": "GitHub",
-              "url": "https://github.com/leofan90"
+              "url": "https://github.com/zchoi"
             },
             {
               "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=Leo+Fan+PKU",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Haonan+Zhang+ATH+Token+Foundry+%7C+Tongji+University",
               "verified": false
             }
           ],
           "recent_work": [
             {
-              "title": "leofan90/Awesome-World-Models",
-              "url": "https://github.com/leofan90/Awesome-World-Models",
-              "date": "2026-12-13T11:12:50Z"
+              "title": "zchoi/Awesome-Embodied-Robotics-and-Agent",
+              "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
+              "date": "2026-12-14T06:00:55Z"
             }
           ],
           "matched_skills": [
-            "world model",
             "embodied AI",
-            "embodied"
+            "embodied",
+            "vision-language",
+            "robotics"
           ],
           "found_via": [
             "GitHub"
           ]
         },
         {
-          "id": "person_nu_world_model_embodied_ai",
+          "id": "person_jiaqi_liu",
           "category": "people",
-          "name": "NU-World-Model-Embodied-AI",
-          "title": "NU-World-Model-Embodied-AI",
-          "url": "https://huggingface.co/NU-World-Model-Embodied-AI",
-          "source": "Hugging Face",
-          "affiliation": "",
-          "region": "International",
-          "summary": "actquant, arxiv:2605.10806, arxiv:2605.19242, arxiv:2605.24011, arxiv:2606.05254, base_model:Qwen/Qwen3.5-9B",
-          "why_it_matters": "This person works on embodied, robotics, vision-language-action (45 HF likes). Recent: NU-World-Model-Embodied-AI/ActQuant-Pi05-LIBERO-3bpw.",
-          "score": 0.6678,
-          "personal_match": true,
-          "tags": [
-            "Hugging Face",
-            "International",
-            "for_you"
-          ],
-          "image_url": null,
-          "profiles": [
-            {
-              "label": "Hugging Face",
-              "url": "https://huggingface.co/NU-World-Model-Embodied-AI"
-            },
-            {
-              "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=NU-World-Model-Embodied-AI",
-              "verified": false
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "NU-World-Model-Embodied-AI/ActQuant-Pi05-LIBERO-3bpw",
-              "url": "https://huggingface.co/NU-World-Model-Embodied-AI/ActQuant-Pi05-LIBERO-3bpw",
-              "date": null
-            },
-            {
-              "title": "NU-World-Model-Embodied-AI/phyworld",
-              "url": "https://huggingface.co/NU-World-Model-Embodied-AI/phyworld",
-              "date": null
-            },
-            {
-              "title": "NU-World-Model-Embodied-AI/phyjudge-9B",
-              "url": "https://huggingface.co/NU-World-Model-Embodied-AI/phyjudge-9B",
-              "date": null
-            }
-          ],
-          "matched_skills": [
-            "embodied",
-            "robotics",
-            "vision-language-action",
-            "vision-language",
-            "VLA"
-          ],
-          "found_via": [
-            "Hugging Face"
-          ]
-        },
-        {
-          "id": "person_hcp_lab",
-          "category": "people",
-          "name": "HCP Lab",
-          "title": "HCP Lab",
-          "url": "https://github.com/HCPLab-SYSU",
+          "name": "Jiaqi Liu",
+          "title": "Jiaqi Liu",
+          "url": "https://github.com/Jiaaqiliu",
           "source": "GitHub",
-          "affiliation": "",
+          "affiliation": "UNC",
           "region": "International",
-          "summary": "[Embodied-AI-Survey-2025] Paper List and Resource Repository for Embodied AI Human Cyber Physical (HCP) Intelligence Integration Lab\r\n\r\n中山大学人机物智能融合实验室",
-          "why_it_matters": "This person works on embodied, embodied AI, manipulation (2,202★ on GitHub). Recent: HCPLab-SYSU/Embodied_AI_Paper_List.",
-          "score": 0.652,
+          "summary": "A comprehensive list of excellent research papers, models, datasets, and other resources on Vision-Language-Action (VLA) models in robotics. CS PhD student at UNC-Chapel Hill.",
+          "why_it_matters": "This person works on vision-language, vision-language-action, VLA (506★ on GitHub). Recent: Jiaaqiliu/Awesome-VLA-Robotics.",
+          "score": 0.7157,
           "personal_match": true,
           "tags": [
             "GitHub",
             "International",
             "for_you"
           ],
-          "image_url": "https://avatars.githubusercontent.com/u/38847349?v=4",
+          "image_url": "https://avatars.githubusercontent.com/u/109644579?v=4",
           "profiles": [
             {
               "label": "GitHub",
-              "url": "https://github.com/HCPLab-SYSU"
+              "url": "https://github.com/Jiaaqiliu"
             },
             {
               "label": "Find on LinkedIn",
-              "url": "https://www.linkedin.com/search/results/people/?keywords=HCP+Lab",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Jiaqi+Liu+UNC",
               "verified": false
             }
           ],
           "recent_work": [
             {
-              "title": "HCPLab-SYSU/Embodied_AI_Paper_List",
-              "url": "https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List",
-              "date": "2026-10-21T02:03:24Z"
+              "title": "Jiaaqiliu/Awesome-VLA-Robotics",
+              "url": "https://github.com/Jiaaqiliu/Awesome-VLA-Robotics",
+              "date": "2026-12-14T01:56:51Z"
+            }
+          ],
+          "matched_skills": [
+            "vision-language",
+            "vision-language-action",
+            "VLA",
+            "robotics"
+          ],
+          "found_via": [
+            "GitHub"
+          ]
+        },
+        {
+          "id": "person_cheng_yin",
+          "category": "people",
+          "name": "Cheng Yin",
+          "title": "Cheng Yin",
+          "url": "https://github.com/wadeKeith",
+          "source": "GitHub",
+          "affiliation": "THUNLP",
+          "region": "International",
+          "summary": "Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot learning, and safety resources. I am a Ph.D student at HUST, China. Joint training with Tsinghua University @thunlp . Embodied intelligence field, RL field. Worked @OpenBMB(ModelBest).",
+          "why_it_matters": "This person works on embodied, embodied AI, VLA (260★ on GitHub). Recent: wadeKeith/Awesome-Embodied-AI.",
+          "score": 0.8662,
+          "personal_match": true,
+          "tags": [
+            "GitHub",
+            "International",
+            "for_you"
+          ],
+          "image_url": "https://avatars.githubusercontent.com/u/34277382?v=4",
+          "profiles": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/wadeKeith"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Cheng+Yin+THUNLP",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "wadeKeith/Awesome-Embodied-AI",
+              "url": "https://github.com/wadeKeith/Awesome-Embodied-AI",
+              "date": "2026-12-15T09:21:50Z"
             }
           ],
           "matched_skills": [
             "embodied",
             "embodied AI",
-            "manipulation",
+            "VLA",
+            "humanoid",
+            "robotics",
+            "manipulation"
+          ],
+          "found_via": [
+            "GitHub"
+          ]
+        },
+        {
+          "id": "person_woo_jin_wang",
+          "category": "people",
+          "name": "Woo-Jin Wang",
+          "title": "Woo-Jin Wang",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Woo-Jin+Wang",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on VLA, vision-language, vision-language-action. Recent: SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference.",
+          "score": 0.4473,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Woo-Jin+Wang.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Woo-Jin+Wang",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+              "url": "https://arxiv.org/abs/2612.23894v1",
+              "date": "2026-12-15T07:13:07Z"
+            }
+          ],
+          "matched_skills": [
+            "VLA",
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_eun_sol_park",
+          "category": "people",
+          "name": "Eun-Sol Park",
+          "title": "Eun-Sol Park",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Eun-Sol+Park",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on VLA, vision-language, vision-language-action. Recent: SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference.",
+          "score": 0.4473,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Eun-Sol+Park.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Eun-Sol+Park",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+              "url": "https://arxiv.org/abs/2612.23894v1",
+              "date": "2026-12-15T07:13:07Z"
+            }
+          ],
+          "matched_skills": [
+            "VLA",
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_seong_jun_kim",
+          "category": "people",
+          "name": "Seong-Jun Kim",
+          "title": "Seong-Jun Kim",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Seong-Jun+Kim",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on VLA, vision-language, vision-language-action. Recent: SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference.",
+          "score": 0.4473,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Seong-Jun+Kim.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Seong-Jun+Kim",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+              "url": "https://arxiv.org/abs/2612.23894v1",
+              "date": "2026-12-15T07:13:07Z"
+            }
+          ],
+          "matched_skills": [
+            "VLA",
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_su_min_kim",
+          "category": "people",
+          "name": "Su-Min Kim",
+          "title": "Su-Min Kim",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Su-Min+Kim",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on VLA, vision-language, vision-language-action. Recent: SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference.",
+          "score": 0.4473,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Su-Min+Kim.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Su-Min+Kim",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+              "url": "https://arxiv.org/abs/2612.23894v1",
+              "date": "2026-12-15T07:13:07Z"
+            }
+          ],
+          "matched_skills": [
+            "VLA",
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_yong_goo_shin",
+          "category": "people",
+          "name": "Yong-Goo Shin",
+          "title": "Yong-Goo Shin",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Yong-Goo+Shin",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on VLA, vision-language, vision-language-action. Recent: SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference.",
+          "score": 0.4473,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Yong-Goo+Shin.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Yong-Goo+Shin",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+              "url": "https://arxiv.org/abs/2612.23894v1",
+              "date": "2026-12-15T07:13:07Z"
+            }
+          ],
+          "matched_skills": [
+            "VLA",
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_penglin_li",
+          "category": "people",
+          "name": "Penglin Li",
+          "title": "Penglin Li",
+          "url": "https://arxiv.org/search/?searchtype=author&query=Penglin+Li",
+          "source": "arXiv",
+          "affiliation": "",
+          "region": "International",
+          "summary": "cs.RO",
+          "why_it_matters": "This person works on world model, real-time, manipulation. Recent: RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation.",
+          "score": 0.4458,
+          "personal_match": true,
+          "tags": [
+            "International",
+            "arXiv",
+            "for_you"
+          ],
+          "image_url": null,
+          "profiles": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/a/Penglin+Li.html"
+            },
+            {
+              "label": "Find on LinkedIn",
+              "url": "https://www.linkedin.com/search/results/people/?keywords=Penglin+Li",
+              "verified": false
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+              "url": "https://arxiv.org/abs/2612.23210v1",
+              "date": "2026-12-14T19:17:33Z"
+            }
+          ],
+          "matched_skills": [
+            "world model",
+            "real-time",
+            "manipulation"
+          ],
+          "found_via": [
+            "arXiv"
+          ]
+        },
+        {
+          "id": "person_lakshay_pal",
+          "category": "people",
+          "name": "Lakshay Pal",
+          "title": "Lakshay Pal",
+          "url": "https://github.com/Lakshaypal",
+          "source": "GitHub",
+          "affiliation": "Delhi Technological University",
+          "region": "India",
+          "summary": "DTU EE '28 | ML for IoT Systems | Robot learning, reinforcement learning & navigation | Exploring vision-language-action models.",
+          "why_it_matters": "This person works on vision-language, vision-language-action (2 GitHub followers). India-based/affiliated. Recent: Lakshaypal on GitHub.",
+          "score": 0.4027,
+          "personal_match": false,
+          "tags": [
+            "GitHub",
+            "India"
+          ],
+          "image_url": "https://avatars.githubusercontent.com/u/76849403?v=4",
+          "profiles": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Lakshaypal"
+            },
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/lakshaypal01/",
+              "verified": true
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "Lakshaypal on GitHub",
+              "url": "https://github.com/Lakshaypal",
+              "date": "2026-12-15T07:12:51Z"
+            }
+          ],
+          "matched_skills": [
+            "vision-language",
+            "vision-language-action"
+          ],
+          "found_via": [
+            "GitHub"
+          ]
+        },
+        {
+          "id": "person_saloni_mohapatra",
+          "category": "people",
+          "name": "Saloni Mohapatra",
+          "title": "Saloni Mohapatra",
+          "url": "https://github.com/MohapatraSaloni",
+          "source": "GitHub",
+          "affiliation": "",
+          "region": "India",
+          "summary": "Computer Science Undergraduate | Machine Learning & Computer Vision | Embodied AI | Robotics | Research",
+          "why_it_matters": "This person works on machine learning, computer vision, embodied (1 GitHub followers). India-based/affiliated. Recent: MohapatraSaloni on GitHub.",
+          "score": 0.4834,
+          "personal_match": true,
+          "tags": [
+            "GitHub",
+            "India",
+            "for_you"
+          ],
+          "image_url": "https://avatars.githubusercontent.com/u/161278869?v=4",
+          "profiles": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/MohapatraSaloni"
+            },
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/saloni-mohapatra-0b4095284/",
+              "verified": true
+            }
+          ],
+          "recent_work": [
+            {
+              "title": "MohapatraSaloni on GitHub",
+              "url": "https://github.com/MohapatraSaloni",
+              "date": "2026-09-06T08:24:36Z"
+            }
+          ],
+          "matched_skills": [
+            "machine learning",
+            "computer vision",
+            "embodied",
+            "embodied AI",
             "robotics"
           ],
           "found_via": [
@@ -569,7 +676,7 @@
           "region": "India",
           "summary": "Robotics & AI Engineer | ROS 2 | SLAM | Embodied AI | BIT Bangalore | CGPA 9.0",
           "why_it_matters": "This person works on robotics, AI engineer, ROS 2 (2 GitHub followers). India-based/affiliated. Recent: lasyasuresh on GitHub.",
-          "score": 0.5646,
+          "score": 0.5643,
           "personal_match": true,
           "tags": [
             "GitHub",
@@ -606,97 +713,6 @@
           "found_via": [
             "GitHub"
           ]
-        },
-        {
-          "id": "person_swastik_mitra",
-          "category": "people",
-          "name": "Swastik mitra",
-          "title": "Swastik mitra",
-          "url": "https://github.com/Swastikmitra34",
-          "source": "GitHub",
-          "affiliation": "Indian institute of technology",
-          "region": "India",
-          "summary": "Interested in dynamical systems and Embodied AI",
-          "why_it_matters": "This person works on embodied AI, embodied (11 GitHub followers). India-based/affiliated. Recent: Swastikmitra34 on GitHub.",
-          "score": 0.4426,
-          "personal_match": false,
-          "tags": [
-            "GitHub",
-            "India"
-          ],
-          "image_url": "https://avatars.githubusercontent.com/u/145609561?v=4",
-          "profiles": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/Swastikmitra34"
-            },
-            {
-              "label": "LinkedIn",
-              "url": "https://www.linkedin.com/in/swastik-mitra",
-              "verified": true
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "Swastikmitra34 on GitHub",
-              "url": "https://github.com/Swastikmitra34",
-              "date": "2026-12-11T09:35:33Z"
-            }
-          ],
-          "matched_skills": [
-            "embodied AI",
-            "embodied"
-          ],
-          "found_via": [
-            "GitHub"
-          ]
-        },
-        {
-          "id": "person_john_nikhil",
-          "category": "people",
-          "name": "John Nikhil ",
-          "title": "John Nikhil ",
-          "url": "https://github.com/johnnikhil77",
-          "source": "GitHub",
-          "affiliation": "Student",
-          "region": "India",
-          "summary": "Agentic AI Systems & Embodied AI Engineer.!!",
-          "why_it_matters": "This person works on agentic, embodied AI, embodied (2 GitHub followers). India-based/affiliated. Recent: johnnikhil77 on GitHub.",
-          "score": 0.5524,
-          "personal_match": true,
-          "tags": [
-            "GitHub",
-            "India",
-            "for_you"
-          ],
-          "image_url": "https://avatars.githubusercontent.com/u/191502657?v=4",
-          "profiles": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/johnnikhil77"
-            },
-            {
-              "label": "LinkedIn",
-              "url": "https://linkedin.com/in/john-nikhil-manchala",
-              "verified": true
-            }
-          ],
-          "recent_work": [
-            {
-              "title": "johnnikhil77 on GitHub",
-              "url": "https://github.com/johnnikhil77",
-              "date": "2026-12-08T13:09:57Z"
-            }
-          ],
-          "matched_skills": [
-            "agentic",
-            "embodied AI",
-            "embodied",
-            "AI engineer"
-          ],
-          "found_via": [
-            "GitHub"
-          ]
         }
       ]
     },
@@ -705,62 +721,134 @@
       "name": "Open-Source Radar",
       "items": [
         {
-          "id": "issue_m_yzy1851169_arxiv_issue_bot_issues_1145",
+          "id": "issue_om_ailing_cao_chatdailypapers_issues_117",
           "category": "open_source",
-          "title": "[2609.12075v2] Efficient Vision-Language-Action Management and Serving for Robot Factories",
-          "url": "https://github.com/yzy1851169/arxiv-issue-bot/issues/1145",
-          "repo": "yzy1851169/arxiv-issue-bot",
-          "repo_url": "https://github.com/yzy1851169/arxiv-issue-bot",
+          "title": "2026-12-16-06 (2/2)",
+          "url": "https://github.com/Ailing-cao/ChatDailyPapers/issues/117",
+          "repo": "Ailing-cao/ChatDailyPapers",
+          "repo_url": "https://github.com/Ailing-cao/ChatDailyPapers",
           "language": "Python",
           "stars": 0,
           "comments": 0,
           "labels": [
-            "arxiv:cs.AR",
-            "arxiv:cs.DC",
-            "arxiv:cs.LG",
-            "arxiv:cs.PF",
-            "arxiv:cs.RO"
+            "visual navigation",
+            "vision-based navigation",
+            "visual slam",
+            "vslam",
+            "visual odometry",
+            "simultaneous localization and mapping",
+            "embodied ai",
+            "robot navigation",
+            "autonomous navigation",
+            "obstacle avoidance",
+            "path planning"
           ],
-          "summary": "arxiv:cs.AR, arxiv:cs.DC, arxiv:cs.LG, arxiv:cs.PF, arxiv:cs.RO",
-          "why_it_matters": "This issue matches your stack (VLA, vision-language-action, vision-language); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.984,
+          "summary": "visual navigation, vision-based navigation, visual slam, vslam, visual odometry, simultaneous localization and mapping",
+          "why_it_matters": "This issue matches your stack (humanoid, embodied, embodied AI); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 1.0,
           "personal_match": true,
           "tags": [
             "Python",
-            "arxiv:cs.AR",
-            "arxiv:cs.DC",
-            "arxiv:cs.LG",
-            "arxiv:cs.PF",
-            "arxiv:cs.RO",
+            "autonomous navigation",
             "domain",
+            "embodied ai",
+            "obstacle avoidance",
+            "path planning",
+            "robot navigation",
+            "simultaneous localization and mapping",
+            "vision-based navigation",
+            "visual navigation",
+            "visual odometry",
+            "visual slam",
+            "vslam",
             "for_you"
           ],
           "image_url": null,
           "links": [
             {
               "label": "View issue",
-              "url": "https://github.com/yzy1851169/arxiv-issue-bot/issues/1145"
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers/issues/117"
             },
             {
               "label": "Repo",
-              "url": "https://github.com/yzy1851169/arxiv-issue-bot"
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers"
             },
             {
               "label": "Fork & start a PR",
-              "url": "https://github.com/yzy1851169/arxiv-issue-bot/fork"
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers/fork"
             }
           ],
           "found_via": "domain"
         },
         {
-          "id": "issue_github_com_serengil_deepface_issues_1805",
+          "id": "issue_om_ailing_cao_chatdailypapers_issues_116",
           "category": "open_source",
-          "title": "[FEATURE]: Call onnxruntime.preload_dlls() before creating CUDA/TensorRT ONNX sessions",
-          "url": "https://github.com/serengil/deepface/issues/1805",
-          "repo": "serengil/deepface",
-          "repo_url": "https://github.com/serengil/deepface",
+          "title": "2026-12-16-06 (1/2)",
+          "url": "https://github.com/Ailing-cao/ChatDailyPapers/issues/116",
+          "repo": "Ailing-cao/ChatDailyPapers",
+          "repo_url": "https://github.com/Ailing-cao/ChatDailyPapers",
           "language": "Python",
-          "stars": 23798,
+          "stars": 0,
+          "comments": 0,
+          "labels": [
+            "visual navigation",
+            "vision-based navigation",
+            "visual slam",
+            "vslam",
+            "visual odometry",
+            "simultaneous localization and mapping",
+            "embodied ai",
+            "robot navigation",
+            "autonomous navigation",
+            "obstacle avoidance",
+            "path planning"
+          ],
+          "summary": "visual navigation, vision-based navigation, visual slam, vslam, visual odometry, simultaneous localization and mapping",
+          "why_it_matters": "This issue matches your stack (embodied, embodied AI, multimodal); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 1.0,
+          "personal_match": true,
+          "tags": [
+            "Python",
+            "autonomous navigation",
+            "domain",
+            "embodied ai",
+            "obstacle avoidance",
+            "path planning",
+            "robot navigation",
+            "simultaneous localization and mapping",
+            "vision-based navigation",
+            "visual navigation",
+            "visual odometry",
+            "visual slam",
+            "vslam",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers/issues/116"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/Ailing-cao/ChatDailyPapers/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_e_technical_group_ocio_codegen_issues_46",
+          "category": "open_source",
+          "title": "Live parameters run at their stored defaults under TensorRT and TensorRT RTX",
+          "url": "https://github.com/Fuse-Technical-Group/ocio-codegen/issues/46",
+          "repo": "Fuse-Technical-Group/ocio-codegen",
+          "repo_url": "https://github.com/Fuse-Technical-Group/ocio-codegen",
+          "language": "Python",
+          "stars": 0,
           "comments": 0,
           "labels": [],
           "summary": "Python",
@@ -776,434 +864,389 @@
           "links": [
             {
               "label": "View issue",
-              "url": "https://github.com/serengil/deepface/issues/1805"
+              "url": "https://github.com/Fuse-Technical-Group/ocio-codegen/issues/46"
             },
             {
               "label": "Repo",
-              "url": "https://github.com/serengil/deepface"
+              "url": "https://github.com/Fuse-Technical-Group/ocio-codegen"
             },
             {
               "label": "Fork & start a PR",
-              "url": "https://github.com/serengil/deepface/fork"
+              "url": "https://github.com/Fuse-Technical-Group/ocio-codegen/fork"
             }
           ],
           "found_via": "domain"
         },
         {
-          "id": "issue_ithub_com_unslothai_unsloth_issues_23603",
+          "id": "issue_thub_com_ep11phany_dailyarxiv_issues_423",
           "category": "open_source",
-          "title": "[Bug] unsloth start claude rejects a loaded GGUF model by strata engine",
-          "url": "https://github.com/unslothai/unsloth/issues/23603",
-          "repo": "unslothai/unsloth",
-          "repo_url": "https://github.com/unslothai/unsloth",
+          "title": "Latest 15 Papers - December 16, 2026",
+          "url": "https://github.com/Ep11phany/DailyArXiv/issues/423",
+          "repo": "Ep11phany/DailyArXiv",
+          "repo_url": "https://github.com/Ep11phany/DailyArXiv",
           "language": "Python",
-          "stars": 84072,
+          "stars": 2,
+          "comments": 0,
+          "labels": [
+            "documentation"
+          ],
+          "summary": "documentation",
+          "why_it_matters": "This issue matches your stack (VLA, multimodal, manipulation); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.919,
+          "personal_match": true,
+          "tags": [
+            "Python",
+            "documentation",
+            "domain",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/Ep11phany/DailyArXiv/issues/423"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/Ep11phany/DailyArXiv"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/Ep11phany/DailyArXiv/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_m_somewordstoolate_dailyarxiv_issues_375",
+          "category": "open_source",
+          "title": "Latest 15 Papers - December 16, 2026",
+          "url": "https://github.com/somewordstoolate/DailyArXiv/issues/375",
+          "repo": "somewordstoolate/DailyArXiv",
+          "repo_url": "https://github.com/somewordstoolate/DailyArXiv",
+          "language": "Python",
+          "stars": 1,
+          "comments": 0,
+          "labels": [
+            "documentation"
+          ],
+          "summary": "documentation",
+          "why_it_matters": "This issue matches your stack (humanoid, agentic, world model); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.9184,
+          "personal_match": true,
+          "tags": [
+            "Python",
+            "documentation",
+            "domain",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/somewordstoolate/DailyArXiv/issues/375"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/somewordstoolate/DailyArXiv"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/somewordstoolate/DailyArXiv/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_hitoda1_embodied_industry_db_issues_1000",
+          "category": "open_source",
+          "title": "[事件] 地平线：地平线批量发布 7 个模型（2026-12-03～2026-12-15）",
+          "url": "https://github.com/MasashiToda1/embodied-industry-db/issues/1000",
+          "repo": "MasashiToda1/embodied-industry-db",
+          "repo_url": "https://github.com/MasashiToda1/embodied-industry-db",
+          "language": "HTML",
+          "stars": 6,
+          "comments": 0,
+          "labels": [
+            "intake",
+            "手工事件"
+          ],
+          "summary": "intake, 手工事件",
+          "why_it_matters": "This issue matches your stack (robotics, embodied, vision-language-action); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.9059,
+          "personal_match": true,
+          "tags": [
+            "HTML",
+            "domain",
+            "intake",
+            "手工事件",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/MasashiToda1/embodied-industry-db/issues/1000"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/MasashiToda1/embodied-industry-db"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/MasashiToda1/embodied-industry-db/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_hub_com_nvidia_tensorrt_llm_issues_24113",
+          "category": "open_source",
+          "title": "[Performance]: Full-warp fast path for cvt_sf_group_shfl_mask in FP4/MXFP8 quantization kernels",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24113",
+          "repo": "NVIDIA/TensorRT-LLM",
+          "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
+          "language": "Python",
+          "stars": 15275,
+          "comments": 0,
+          "labels": [
+            "Customized kernels"
+          ],
+          "summary": "Customized kernels",
+          "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8348,
+          "personal_match": true,
+          "tags": [
+            "Customized kernels",
+            "Python",
+            "curated+domain",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24113"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/NVIDIA/TensorRT-LLM"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
+            }
+          ],
+          "found_via": "curated+domain"
+        },
+        {
+          "id": "issue_ub_com_magnitudedev_magnitude_issues_634",
+          "category": "open_source",
+          "title": "RTX Spark N1X (Windows ARM64): GPU memory counted as only the WDDM shared budget; loads refused, then worker panics on first prompt",
+          "url": "https://github.com/magnitudedev/magnitude/issues/634",
+          "repo": "magnitudedev/magnitude",
+          "repo_url": "https://github.com/magnitudedev/magnitude",
+          "language": "Rust",
+          "stars": 20634,
+          "comments": 0,
+          "labels": [
+            "backend: cuda",
+            "os: windows",
+            "type: bug"
+          ],
+          "summary": "backend: cuda, os: windows, type: bug",
+          "why_it_matters": "This issue matches your stack (Blackwell, CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8344,
+          "personal_match": true,
+          "tags": [
+            "Rust",
+            "backend: cuda",
+            "domain",
+            "os: windows",
+            "type: bug",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/magnitudedev/magnitude/issues/634"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/magnitudedev/magnitude"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/magnitudedev/magnitude/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_ithub_com_vllm_project_vllm_issues_74789",
+          "category": "open_source",
+          "title": "[Bug]: CUDA illegal memory access (Xid 13 / 43) on all TP ranks with Qwen4-35B-A3B-FP8 + nvfp4 KV + MTP + SimpleCPUOffloadConnector",
+          "url": "https://github.com/vllm-project/vllm/issues/74789",
+          "repo": "vllm-project/vllm",
+          "repo_url": "https://github.com/vllm-project/vllm",
+          "language": "Python",
+          "stars": 98913,
+          "comments": 0,
+          "labels": [
+            "bug",
+            "qwen"
+          ],
+          "summary": "bug, qwen",
+          "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8343,
+          "personal_match": true,
+          "tags": [
+            "Python",
+            "bug",
+            "curated",
+            "qwen",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/vllm-project/vllm/issues/74789"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/vllm-project/vllm"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/vllm-project/vllm/fork"
+            }
+          ],
+          "found_via": "curated"
+        },
+        {
+          "id": "issue_github_com_ai_dynamo_dynamo_issues_20967",
+          "category": "open_source",
+          "title": "[FEATURE]: Reject media route features a worker does not support before generation",
+          "url": "https://github.com/ai-dynamo/dynamo/issues/20967",
+          "repo": "ai-dynamo/dynamo",
+          "repo_url": "https://github.com/ai-dynamo/dynamo",
+          "language": "Rust",
+          "stars": 8718,
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "language::python",
+            "multimodal"
+          ],
+          "summary": "enhancement, language::python, multimodal",
+          "why_it_matters": "This issue matches your stack (multimodal, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8332,
+          "personal_match": true,
+          "tags": [
+            "Rust",
+            "domain",
+            "enhancement",
+            "language::python",
+            "multimodal",
+            "for_you"
+          ],
+          "image_url": null,
+          "links": [
+            {
+              "label": "View issue",
+              "url": "https://github.com/ai-dynamo/dynamo/issues/20967"
+            },
+            {
+              "label": "Repo",
+              "url": "https://github.com/ai-dynamo/dynamo"
+            },
+            {
+              "label": "Fork & start a PR",
+              "url": "https://github.com/ai-dynamo/dynamo/fork"
+            }
+          ],
+          "found_via": "domain"
+        },
+        {
+          "id": "issue_b_com_kaname_madoka18_mobilerua_issues_2",
+          "category": "open_source",
+          "title": "Picked for RoboDaily (Dec 11): a badge for the README, if you'd like one",
+          "url": "https://github.com/kaname-madoka18/MobileRUA/issues/2",
+          "repo": "kaname-madoka18/MobileRUA",
+          "repo_url": "https://github.com/kaname-madoka18/MobileRUA",
+          "language": "Python",
+          "stars": 54,
           "comments": 0,
           "labels": [],
           "summary": "Python",
-          "why_it_matters": "This issue matches your stack (CUDA, Whisper); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.8335,
+          "why_it_matters": "This issue matches your stack (embodied, manipulation); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8269,
           "personal_match": true,
           "tags": [
             "Python",
-            "curated",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/unslothai/unsloth/issues/23603"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/unslothai/unsloth"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/unslothai/unsloth/fork"
-            }
-          ],
-          "found_via": "curated"
-        },
-        {
-          "id": "issue__com_ycpss91255_lab_seggpt_ros_issues_12",
-          "category": "open_source",
-          "title": "build(docker): runtime 映像補 ONNX Runtime 與 seggpt 冒煙測試",
-          "url": "https://github.com/ycpss91255-lab/seggpt_ros/issues/12",
-          "repo": "ycpss91255-lab/seggpt_ros",
-          "repo_url": "https://github.com/ycpss91255-lab/seggpt_ros",
-          "language": "Shell",
-          "stars": 0,
-          "comments": 3,
-          "labels": [
-            "enhancement"
-          ],
-          "summary": "enhancement",
-          "why_it_matters": "This issue matches your stack (Jetson, CUDA, TensorRT); opened today; unclaimed, 3 comments; active repo (recently pushed).",
-          "score": 0.8295,
-          "personal_match": true,
-          "tags": [
-            "Shell",
             "domain",
-            "enhancement",
             "for_you"
           ],
           "image_url": null,
           "links": [
             {
               "label": "View issue",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros/issues/12"
+              "url": "https://github.com/kaname-madoka18/MobileRUA/issues/2"
             },
             {
               "label": "Repo",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros"
+              "url": "https://github.com/kaname-madoka18/MobileRUA"
             },
             {
               "label": "Fork & start a PR",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros/fork"
+              "url": "https://github.com/kaname-madoka18/MobileRUA/fork"
             }
           ],
           "found_via": "domain"
         },
         {
-          "id": "issue_com_ultralytics_ultralytics_issues_27738",
+          "id": "issue_hitoda1_embodied_industry_db_issues_1002",
           "category": "open_source",
-          "title": "Track upstream issues behind Ultralytics YOLO export workarounds (LiteRT, RKNN, AMD Quark)",
-          "url": "https://github.com/ultralytics/ultralytics/issues/27738",
-          "repo": "ultralytics/ultralytics",
-          "repo_url": "https://github.com/ultralytics/ultralytics",
-          "language": "Python",
-          "stars": 64266,
+          "title": "[事件] RLWRLD：RLWRLD批量发布 4 个模型（2026-12-13～2026-12-14）",
+          "url": "https://github.com/MasashiToda1/embodied-industry-db/issues/1002",
+          "repo": "MasashiToda1/embodied-industry-db",
+          "repo_url": "https://github.com/MasashiToda1/embodied-industry-db",
+          "language": "HTML",
+          "stars": 6,
           "comments": 0,
           "labels": [
-            "enhancement",
-            "exports"
+            "intake",
+            "手工事件"
           ],
-          "summary": "enhancement, exports",
-          "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.8291,
+          "summary": "intake, 手工事件",
+          "why_it_matters": "This issue matches your stack (robotics, embodied, manipulation); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+          "score": 0.8184,
           "personal_match": true,
           "tags": [
-            "Python",
-            "curated",
-            "enhancement",
-            "exports",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/ultralytics/ultralytics/issues/27738"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/ultralytics/ultralytics"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/ultralytics/ultralytics/fork"
-            }
-          ],
-          "found_via": "curated"
-        },
-        {
-          "id": "issue_thub_com_huggingface_lerobot_issues_5729",
-          "category": "open_source",
-          "title": "[RFC / Cameras & VLA] Native SpatialRTCamera Driver (Up to 1.55M FPS Pure-CUDA & Metal Virtual RGB-D) for Fast-WAM, LingBot-VA & Online Sim",
-          "url": "https://github.com/huggingface/lerobot/issues/5729",
-          "repo": "huggingface/lerobot",
-          "repo_url": "https://github.com/huggingface/lerobot",
-          "language": "Python",
-          "stars": 29473,
-          "comments": 0,
-          "labels": [
-            "policies",
-            "simulation",
-            "performance",
-            "visualization",
-            "sensors",
-            "training",
-            "evaluation"
-          ],
-          "summary": "policies, simulation, performance, visualization, sensors, training",
-          "why_it_matters": "This issue matches your stack (CUDA, VLA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.8276,
-          "personal_match": true,
-          "tags": [
-            "Python",
-            "curated",
-            "evaluation",
-            "performance",
-            "policies",
-            "sensors",
-            "simulation",
-            "training",
-            "visualization",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/huggingface/lerobot/issues/5729"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/huggingface/lerobot"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/huggingface/lerobot/fork"
-            }
-          ],
-          "found_via": "curated"
-        },
-        {
-          "id": "issue_b_com_ycpss91255_lab_seggpt_ros_issues_9",
-          "category": "open_source",
-          "title": "feat(ros): 模型目錄與 execution provider 參數",
-          "url": "https://github.com/ycpss91255-lab/seggpt_ros/issues/9",
-          "repo": "ycpss91255-lab/seggpt_ros",
-          "repo_url": "https://github.com/ycpss91255-lab/seggpt_ros",
-          "language": "Shell",
-          "stars": 0,
-          "comments": 0,
-          "labels": [
-            "enhancement",
-            "ready-for-agent"
-          ],
-          "summary": "enhancement, ready-for-agent",
-          "why_it_matters": "This issue matches your stack (CUDA, TensorRT, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.8196,
-          "personal_match": true,
-          "tags": [
-            "Shell",
+            "HTML",
             "domain",
-            "enhancement",
-            "ready-for-agent",
+            "intake",
+            "手工事件",
             "for_you"
           ],
           "image_url": null,
           "links": [
             {
               "label": "View issue",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros/issues/9"
+              "url": "https://github.com/MasashiToda1/embodied-industry-db/issues/1002"
             },
             {
               "label": "Repo",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros"
+              "url": "https://github.com/MasashiToda1/embodied-industry-db"
             },
             {
               "label": "Fork & start a PR",
-              "url": "https://github.com/ycpss91255-lab/seggpt_ros/fork"
+              "url": "https://github.com/MasashiToda1/embodied-industry-db/fork"
             }
           ],
           "found_via": "domain"
-        },
-        {
-          "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23774",
-          "category": "open_source",
-          "title": "Integrate opt-in B300 vision attention and FP8 block-scale inference optimizations",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23774",
-          "repo": "NVIDIA/TensorRT-LLM",
-          "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
-          "language": "Python",
-          "stars": 15271,
-          "comments": 0,
-          "labels": [
-            "Model optimization"
-          ],
-          "summary": "Model optimization",
-          "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened 4d ago; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.7985,
-          "personal_match": true,
-          "tags": [
-            "Model optimization",
-            "Python",
-            "curated",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23774"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
-            }
-          ],
-          "found_via": "curated"
-        },
-        {
-          "id": "issue_b_com_ycpss91255_lab_seggpt_rs_issues_38",
-          "category": "open_source",
-          "title": "chore(release): 發布 v0.1.0-rc1 供外部 crate 引用",
-          "url": "https://github.com/ycpss91255-lab/seggpt-rs/issues/38",
-          "repo": "ycpss91255-lab/seggpt-rs",
-          "repo_url": "https://github.com/ycpss91255-lab/seggpt-rs",
-          "language": "Python",
-          "stars": 0,
-          "comments": 1,
-          "labels": [
-            "enhancement",
-            "ready-for-agent"
-          ],
-          "summary": "enhancement, ready-for-agent",
-          "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, 1 comments; active repo (recently pushed).",
-          "score": 0.7969,
-          "personal_match": true,
-          "tags": [
-            "Python",
-            "domain",
-            "enhancement",
-            "ready-for-agent",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/ycpss91255-lab/seggpt-rs/issues/38"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/ycpss91255-lab/seggpt-rs"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/ycpss91255-lab/seggpt-rs/fork"
-            }
-          ],
-          "found_via": "domain"
-        },
-        {
-          "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23923",
-          "category": "open_source",
-          "title": "[Feature]: NVFP4 KV cache for Qwen4-35B-A3B (QSA) on SM120 / RTX PRO 6000",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23923",
-          "repo": "NVIDIA/TensorRT-LLM",
-          "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
-          "language": "Python",
-          "stars": 15271,
-          "comments": 1,
-          "labels": [
-            "Customized kernels",
-            "Model optimization"
-          ],
-          "summary": "Customized kernels, Model optimization",
-          "why_it_matters": "This issue matches your stack (Blackwell, TensorRT); opened today; unclaimed, 1 comments; active repo (recently pushed).",
-          "score": 0.7904,
-          "personal_match": true,
-          "tags": [
-            "Customized kernels",
-            "Model optimization",
-            "Python",
-            "curated",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23923"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
-            }
-          ],
-          "found_via": "curated"
-        },
-        {
-          "id": "issue_tps_github_com_fauzaanu_edzet_issues_117",
-          "category": "open_source",
-          "title": "Voice Input: built-in offline Whisper plugin and Plugin 3.0 Voice Provider API",
-          "url": "https://github.com/fauzaanu/edzet/issues/117",
-          "repo": "fauzaanu/edzet",
-          "repo_url": "https://github.com/fauzaanu/edzet",
-          "language": "Go",
-          "stars": 1,
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ],
-          "summary": "enhancement",
-          "why_it_matters": "This issue matches your stack (Whisper, on-device, ONNX); opened today; unclaimed, 1 comments; active repo (recently pushed).",
-          "score": 0.7854,
-          "personal_match": true,
-          "tags": [
-            "Go",
-            "domain",
-            "enhancement",
-            "for_you"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/fauzaanu/edzet/issues/117"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/fauzaanu/edzet"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/fauzaanu/edzet/fork"
-            }
-          ],
-          "found_via": "domain"
-        },
-        {
-          "id": "issue_thub_com_ggml_org_llama_cpp_issues_34767",
-          "category": "open_source",
-          "title": "Eval bug: CUDA: Limite-1B-Violetto F16 repeats G tokens, first non-finite output at block 1 FFN down projection",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/34767",
-          "repo": "ggml-org/llama.cpp",
-          "repo_url": "https://github.com/ggml-org/llama.cpp",
-          "language": "C++",
-          "stars": 139217,
-          "comments": 0,
-          "labels": [
-            "bug-unconfirmed"
-          ],
-          "summary": "bug-unconfirmed",
-          "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-          "score": 0.7467,
-          "personal_match": false,
-          "tags": [
-            "C++",
-            "bug-unconfirmed",
-            "curated"
-          ],
-          "image_url": null,
-          "links": [
-            {
-              "label": "View issue",
-              "url": "https://github.com/ggml-org/llama.cpp/issues/34767"
-            },
-            {
-              "label": "Repo",
-              "url": "https://github.com/ggml-org/llama.cpp"
-            },
-            {
-              "label": "Fork & start a PR",
-              "url": "https://github.com/ggml-org/llama.cpp/fork"
-            }
-          ],
-          "found_via": "curated"
         }
       ]
     },
@@ -1212,32 +1255,54 @@
       "name": "Recent Funding",
       "items": [
         {
-          "id": "item_dacb6311c2bb",
-          "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+          "id": "item_8d295b7ed0b6",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
           "source": "TechCrunch Startups",
-          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-          "canonical_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
-          "published_at": "2026-12-14T19:20:57Z",
-          "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "canonical_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "published_at": "2026-12-15T23:35:00Z",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
           "why_it_matters": "Startup funding news (raises, valuation).",
+          "tags": [
+            "funding",
+            "industry"
+          ],
+          "category": "funding",
+          "source_category": "funding",
+          "score": 0.5726,
+          "personal_match": false,
+          "also_reported_by": [
+            "TechCrunch AI"
+          ]
+        },
+        {
+          "id": "item_2ac38b9e0ebc",
+          "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+          "source": "Crunchbase News",
+          "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "canonical_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle",
+          "published_at": "2026-12-15T19:09:00Z",
+          "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 [&#8230;]",
+          "image_url": "https://news.crunchbase.com/wp-content/uploads/Halter_US_Cattle4-1024x683.jpg",
+          "why_it_matters": "Startup funding news (raised, funding).",
           "tags": [
             "funding"
           ],
           "category": "funding",
           "source_category": "funding",
-          "score": 0.5524,
+          "score": 0.5681,
           "personal_match": false
         },
         {
-          "id": "item_159b9c9c724d",
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "id": "item_2451a939ecd7",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
           "source": "TechCrunch Startups",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "canonical_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
-          "published_at": "2026-12-14T17:00:00Z",
-          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "canonical_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+          "published_at": "2026-12-15T14:00:00Z",
+          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
           "why_it_matters": "Startup funding news (raises).",
           "tags": [
             "funding",
@@ -1245,29 +1310,11 @@
           ],
           "category": "funding",
           "source_category": "funding",
-          "score": 0.4972,
+          "score": 0.4944,
           "personal_match": false,
           "also_reported_by": [
             "TechCrunch AI"
           ]
-        },
-        {
-          "id": "item_3671c8d05613",
-          "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-          "source": "Crunchbase News",
-          "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-          "canonical_url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027",
-          "published_at": "2026-12-14T12:00:45Z",
-          "summary": "Frontier AI labs and startups working on AI infrastructure and physical AI head into 2027 as strong candidates for fresh venture funding. After a year in which funding to these sectors at least doubled, Crunchbase’s predictive models rate 85% of frontier labs and 65% of aerospace companies in our analysis as likely to raise again. [&#8230;]",
-          "image_url": "https://news.crunchbase.com/wp-content/uploads/Forecast-crystal-ball-ai.jpg",
-          "why_it_matters": "Startup funding news (funding).",
-          "tags": [
-            "funding"
-          ],
-          "category": "funding",
-          "source_category": "funding",
-          "score": 0.4929,
-          "personal_match": false
         },
         {
           "id": "item_5197fd6c4cc8",
@@ -1294,112 +1341,108 @@
       "name": "Top Stories",
       "items": [
         {
-          "id": "item_da16f84e2151",
-          "title": "k2-fsa/OmniVoice",
-          "source": "GitHub Trending (Python)",
-          "url": "https://github.com/k2-fsa/OmniVoice",
-          "canonical_url": "https://github.com/k2-fsa/OmniVoice",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "High-Quality Voice Cloning TTS for 600+ Languages OmniVoice 🌍 &nbsp; &nbsp; &nbsp; &nbsp; OmniVoice is a state-of-the-art massively multilingual zero-shot text-to-speech (TTS) model supporting over 600 languages. Built on a novel diffusion language model-style architecture, it generates high-quality speech with superior inference speed, supporting voice cloning and voice design. Contents : Key Features | Installation | Quick Start | Python API | Command-Line Tools | Training &amp; Evaluation |…",
-          "image_url": "https://opengraph.githubassets.com/0dc3281ec63718a9464f8b3ee0854e0b72582d6ba4d319f299088d425a12ba1b/k2-fsa/OmniVoice",
-          "why_it_matters": "Relevant to Papers & Benchmarks (matches: evaluation, state-of-the-art, training). Likely useful for builders (code, benchmarks, or tooling implications).",
+          "id": "item_c0f75c2f6256",
+          "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+          "source": "arXiv cs.LG",
+          "url": "https://arxiv.org/abs/2612.19087",
+          "canonical_url": "https://arxiv.org/abs/2612.19087",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19087v1 Announce Type: new Abstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch size of about 300 S for a mixture-of-experts model of sparsity S; a context length beyond whi…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: inference, serving, latency).",
+          "tags": [
+            "infra_tooling",
+            "model_releases",
+            "papers_benchmarks"
+          ],
+          "category": "infra_tooling",
+          "source_category": "papers_benchmarks",
+          "score": 0.8065,
+          "personal_match": false
+        },
+        {
+          "id": "item_30bc9b678807",
+          "title": "v8.4.240 - ultralytics 8.4.240 Release saved-video fix for the Platform SDK and recent training speedups (#27767)",
+          "source": "Ultralytics (YOLO)",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240",
+          "canonical_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.240",
+          "published_at": "2026-12-16T01:04:03Z",
+          "summary": "🌟 Summary Ultralytics 8.4.240 fixes saved-video predictions in the Platform SDK and improves training speed, inference reliability, and model compatibility. 📊 Key Changes 🎥 Fixed saving predicted videos outside the inference loop. Frames are now written inline when no inference-loop encoder is available, restoring save=True for Platform SDK cloud predictions. ⚡ Improved training and evaluation performance. Updates speed up box-loss calculations, CUDA target assignment and IoU evaluation, and RT…",
+          "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: inference, CUDA, SDK). Likely useful for builders (code, benchmarks, or tooling implications).",
           "tags": [
             "industry",
             "infra_tooling",
             "model_releases",
             "papers_benchmarks",
-            "projects",
-            "repos",
+            "vlm_multimodal"
+          ],
+          "category": "infra_tooling",
+          "source_category": "vlm_multimodal",
+          "score": 0.7917,
+          "personal_match": false
+        },
+        {
+          "id": "item_f70267656ac7",
+          "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+          "source": "arXiv cs.CL",
+          "url": "https://arxiv.org/abs/2612.19281",
+          "canonical_url": "https://arxiv.org/abs/2612.19281",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19281v1 Announce Type: new Abstract: Red teaming analysis of large language models by developing and trying jailbreak attacks for harvesting unsafe or harmful content has been a rapidly growing research direction in recent years. Many published papers utilize existing collections of forbidden queries and evaluation methods for benchmarking new attacks and provide success rates or similar scores. In this work, we examine the jailbreaking literature, focusing on the evaluation part of…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: paper, arXiv, benchmark). Likely useful for builders (code, benchmarks, or tooling implications).",
+          "tags": [
+            "industry",
+            "infra_tooling",
+            "model_releases",
+            "papers_benchmarks",
             "vlm_multimodal"
           ],
           "category": "papers_benchmarks",
-          "source_category": "projects",
-          "score": 0.76,
+          "source_category": "vlm_multimodal",
+          "score": 0.7915,
           "personal_match": false
         },
         {
-          "id": "item_a16249fcac5d",
-          "title": "shiyu-coder/Kronos",
-          "source": "GitHub Trending (Python)",
-          "url": "https://github.com/shiyu-coder/Kronos",
-          "canonical_url": "https://github.com/shiyu-coder/Kronos",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Kronos: A Foundation Model for the Language of Financial Markets Kronos: A Foundation Model for the Language of Financial Markets Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from over 45 global exchanges . 📰 News 🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026. 🚩 [2025.08.17] We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own t…",
-          "image_url": "https://opengraph.githubassets.com/5cd205f75dfca39acabfb93e0e87e02e0f977c3c9c70e69e61a0517225b94ffb/shiyu-coder/Kronos",
-          "why_it_matters": "Relevant to Model Releases (matches: release, model, foundation model).",
+          "id": "item_a65f38bc1032",
+          "title": "vpinball/vpinball",
+          "source": "GitHub Trending (C++)",
+          "url": "https://github.com/vpinball/vpinball",
+          "canonical_url": "https://github.com/vpinball/vpinball",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "Visual Pinball - An open source pinball table editor and simulator. https://vpinball.github.io/vpinball/ Visual Pinball An open source pinball table editor and simulator. This project was started by Randy Davis, open sourced in 2010 and continued by the Visual Pinball development team. This is the official repository. Features Simulates pinball table physics and renders the table via bgfx (Vulkan, Metal, DirectX 11/12, OpenGL/ES, WebGPU) (legacy DirectX 9 and OpenGL builds are working, but depr…",
+          "image_url": "https://repository-images.githubusercontent.com/65589448/09e26d00-85de-11eb-96c1-07618ed4848c",
+          "why_it_matters": "Relevant to Open-Source Repos (matches: repo, repository, GitHub).",
           "tags": [
-            "model_releases",
-            "projects",
-            "repos"
-          ],
-          "category": "model_releases",
-          "source_category": "projects",
-          "score": 0.7375,
-          "personal_match": false
-        },
-        {
-          "id": "item_4aff7db928cd",
-          "title": "openai/skills",
-          "source": "GitHub Trending (All Languages)",
-          "url": "https://github.com/openai/skills",
-          "canonical_url": "https://github.com/openai/skills",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Skills Catalog for Codex Important This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository . If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions for creating a skill-only plugin. Agent Skills Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere. Codex uses skills to help package capabil…",
-          "image_url": "https://opengraph.githubassets.com/0793b5be08173bec0ab2832de047c80caf5c9871c9d221cd5b1320dca20ed3ab/openai/skills",
-          "why_it_matters": "Relevant to Open-Source Repos (matches: repo, repository, package).",
-          "tags": [
+            "infra_tooling",
             "projects",
             "repos"
           ],
           "category": "repos",
           "source_category": "projects",
-          "score": 0.715,
-          "personal_match": false,
-          "also_reported_by": [
-            "GitHub Trending (Python)"
-          ]
+          "score": 0.775,
+          "personal_match": false
         },
         {
-          "id": "item_d1aa340a6435",
-          "title": "Alishahryar1/free-claude-code",
-          "source": "GitHub Trending (All Languages)",
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "canonical_url": "https://github.com/Alishahryar1/free-claude-code",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features Route any s…",
-          "image_url": "https://opengraph.githubassets.com/f59039ec9136a6fcc9130dd9102e3828200e43ffafdaa9b274576c34b321f8bc/Alishahryar1/free-claude-code",
-          "why_it_matters": "Relevant to Model Releases (matches: model, Claude). Likely useful for builders (code, benchmarks, or tooling implications).",
+          "id": "item_33655dc4af9c",
+          "title": "openxla/xla",
+          "source": "GitHub Trending (C++)",
+          "url": "https://github.com/openxla/xla",
+          "canonical_url": "https://github.com/openxla/xla",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "A machine learning compiler for GPUs, CPUs, and ML accelerators XLA XLA (Accelerated Linear Algebra) is an open-source machine learning (ML) compiler for GPUs, CPUs, and ML accelerators. The XLA compiler takes models from popular ML frameworks such as PyTorch, TensorFlow, and JAX, and optimizes them for high-performance execution across different hardware platforms including GPUs, CPUs, and ML accelerators. openxla.org is the project's website. Get started If you want to use XLA to compile your…",
+          "image_url": "https://opengraph.githubassets.com/76711ee406124a9a7c0de6cb411ba5051ef28ad4cec72ec9a0efda4b0906cd70/openxla/xla",
+          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: GPU, compiler, framework).",
           "tags": [
             "infra_tooling",
             "model_releases",
             "projects",
             "repos"
           ],
-          "category": "model_releases",
+          "category": "infra_tooling",
           "source_category": "projects",
-          "score": 0.7,
-          "personal_match": false,
-          "also_reported_by": [
-            "GitHub Trending (Python)"
-          ]
-        },
-        {
-          "id": "item_d4569617c6a2",
-          "title": "google/or-tools",
-          "source": "GitHub Trending (C++)",
-          "url": "https://github.com/google/or-tools",
-          "canonical_url": "https://github.com/google/or-tools",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Google's Operations Research tools: https://developers.google.com/optimization/ OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. Table of Contents About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and C…",
-          "image_url": "https://opengraph.githubassets.com/7641b1e2673e7371df41164c0db24d32c2af0169ca35450e77fdc839d8d6eb87/google/or-tools",
-          "why_it_matters": "Relevant to Open-Source Repos (matches: open-source, tool). Likely useful for builders (code, benchmarks, or tooling implications).",
-          "tags": [
-            "projects",
-            "repos"
-          ],
-          "category": "repos",
-          "source_category": "projects",
-          "score": 0.7,
+          "score": 0.7375,
           "personal_match": false
         }
       ]
@@ -1409,15 +1452,34 @@
       "name": "Build Today: Project Picks",
       "items": [
         {
-          "id": "item_b3fef23eb75b",
-          "title": "abhinavxd/libredesk",
+          "id": "item_e78f5350b06a",
+          "title": "MAZHARMIK/Interview_DS_Algo",
+          "source": "GitHub Trending (C++)",
+          "url": "https://github.com/MAZHARMIK/Interview_DS_Algo",
+          "canonical_url": "https://github.com/MAZHARMIK/Interview_DS_Algo",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "Super Repository for Coding Interview Preperation https://github.com/MAZHARMIK/Interview_DS_Algo 🦸🏻‍♂️On a mission to make a Super Repository for Interview Prep for everyone. 🏁 One stop Solution. Help me by joining my Youtube Channel for this Repository as well + System Design - Youtube Channel codestorywithMIK Official Facebook Page - codestorywithMIK This repo contains solutions to questions asked in various coding interviews topic wise. Every topic will have sub-topics as well to categorize…",
+          "image_url": "https://opengraph.githubassets.com/505be49a6f53685f6383ae58cd0acb962d7b4157822d8af464f99952fd30729a/MAZHARMIK/Interview_DS_Algo",
+          "why_it_matters": "Relevant to Open-Source Repos (matches: repo, repository, GitHub).",
+          "tags": [
+            "projects",
+            "repos"
+          ],
+          "category": "repos",
+          "source_category": "projects",
+          "score": 0.715,
+          "personal_match": false
+        },
+        {
+          "id": "item_1936484a24f4",
+          "title": "openai/plugins",
           "source": "GitHub Trending (All Languages)",
-          "url": "https://github.com/abhinavxd/libredesk",
-          "canonical_url": "https://github.com/abhinavxd/libredesk",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. https://libredesk.io Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo . Features Inbox and channels Shared inbox: Handle email, live chat, and WhatsApp conversations in one place. Live chat: Add a real-time chat widget to your website. WhatsApp:…",
-          "image_url": "https://repository-images.githubusercontent.com/799527113/d21af0b8-e510-4dc9-becd-5f8ae3cefa4e",
-          "why_it_matters": "Relevant to Open-Source Repos (matches: open source, open-source).",
+          "url": "https://github.com/openai/plugins",
+          "canonical_url": "https://github.com/openai/plugins",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&lt;name&gt;/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separat…",
+          "image_url": "https://opengraph.githubassets.com/d717b61af3ef6e58aeb37e9deb5a2c88e44ed059af57ee3c3e37464b01db38f4/openai/plugins",
+          "why_it_matters": "Relevant to Open-Source Repos (matches: repo, repository).",
           "tags": [
             "infra_tooling",
             "projects",
@@ -1429,43 +1491,25 @@
           "personal_match": false
         },
         {
-          "id": "item_8f625fb68b40",
-          "title": "x64dbg/x64dbg",
-          "source": "GitHub Trending (C++)",
-          "url": "https://github.com/x64dbg/x64dbg",
-          "canonical_url": "https://github.com/x64dbg/x64dbg",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. http://x64dbg.com x64dbg An open-source binary debugger for Windows, aimed at malware analysis and reverse engineering of executables you do not have the source code for. There are many features available and a comprehensive plugin system to add your own. You can find more information on the blog ! Screenshots Installation &amp; Usage Download a snapshot from GitHub or SourceForge and extract…",
-          "image_url": "https://repository-images.githubusercontent.com/33791743/c15e1a27-32cd-4d0b-b01d-ac25268b5f3b",
+          "id": "item_d374e5dcfaab",
+          "title": "beenuar/AiSOC",
+          "source": "GitHub Trending (Python)",
+          "url": "https://github.com/beenuar/AiSOC",
+          "canonical_url": "https://github.com/beenuar/AiSOC",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue. https://beenuar.github.io/AiSOC/ AiSOC An open-source, self-hostable AI Security Operations Center. It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully a…",
+          "image_url": "https://opengraph.githubassets.com/861772c680c5729cf3b673cbba873ebd68c1c54b567412f494ef29db34dc2c1d/beenuar/AiSOC",
           "why_it_matters": "Relevant to Open-Source Repos (matches: GitHub, open-source).",
-          "tags": [
-            "projects",
-            "repos"
-          ],
-          "category": "repos",
-          "source_category": "projects",
-          "score": 0.6775,
-          "personal_match": false
-        },
-        {
-          "id": "item_9eb0b2fa15a1",
-          "title": "AlexsJones/llmfit",
-          "source": "GitHub Trending (All Languages)",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "canonical_url": "https://github.com/AlexsJones/llmfit",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it. Point llmfit at a Kubernetes cluster ( llmfit cluster init --kubernetes ), a Ray…",
-          "image_url": "https://opengraph.githubassets.com/b396efcff9841d1df68380e506da0282797149a8759e8c4a3348bedb8bbdf315/AlexsJones/llmfit",
-          "why_it_matters": "Relevant to Model Releases (matches: launch, model).",
           "tags": [
             "infra_tooling",
             "model_releases",
+            "papers_benchmarks",
             "projects",
             "repos"
           ],
-          "category": "model_releases",
+          "category": "repos",
           "source_category": "projects",
-          "score": 0.655,
+          "score": 0.6775,
           "personal_match": false
         }
       ]
@@ -1475,81 +1519,83 @@
       "name": "Model & Tooling Updates",
       "items": [
         {
-          "id": "item_bd168cda4661",
-          "title": "mw00/project-maya",
-          "source": "GitHub Trending (C++)",
-          "url": "https://github.com/mw00/project-maya",
-          "canonical_url": "https://github.com/mw00/project-maya",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API. https://huggingface.co/peasantsmith English | 日本語 | 简体中文 | Português Project Maya GLM-5.3 (744 B), GLM-5.3-Flash (321 B), DeepSeek-V4.1-Flash-1017 (748 B), MiniMax-M3.1-Flash (…",
-          "image_url": "https://repository-images.githubusercontent.com/1407997858/d82b5a9f-e329-4bab-a06b-29028aae9b09",
-          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: GPU, API).",
+          "id": "item_6b430e344839",
+          "title": "LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation",
+          "source": "arXiv cs.CV",
+          "url": "https://arxiv.org/abs/2612.19132",
+          "canonical_url": "https://arxiv.org/abs/2612.19132",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19132v1 Announce Type: new Abstract: Diffusion-based models have demonstrated strong generative capacity for portrait animation, yet their substantial computational overhead hinders deployment in real-time, interactive avatar systems. We introduce LightningHead, a lightweight, audio-driven portrait animation framework that supports real-time, one-shot, and arbitrarily long talking-head generation on consumer-grade GPUs. Given a single reference image, LightningHead enables full-duple…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: GPU, deployment, framework).",
           "tags": [
             "infra_tooling",
-            "projects"
-          ],
-          "category": "infra_tooling",
-          "source_category": "projects",
-          "score": 0.655,
-          "personal_match": false
-        },
-        {
-          "id": "item_f4d32a03d62a",
-          "title": "b13315: CUDA: split up common.cuh header (#34725)",
-          "source": "llama.cpp",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13315",
-          "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13315",
-          "published_at": "2026-12-14T22:01:48Z",
-          "summary": "Move arch queries, backend context, fastdiv, fp8/fp4 conversions, kernel launch/PDL, math/copy helpers, and warp/block reductions out of common.cuh so translation units only include what they use. Assisted-by: Gemini 4 Hydrogen",
-          "image_url": "https://avatars.githubusercontent.com/u/18492268?s=60&v=4",
-          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: CUDA, kernel).",
-          "tags": [
-            "infra_tooling",
-            "model_releases"
-          ],
-          "category": "infra_tooling",
-          "source_category": "infra_tooling",
-          "score": 0.6448,
-          "personal_match": false
-        },
-        {
-          "id": "item_8374b7b15038",
-          "title": "v0.40.23",
-          "source": "Ollama",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-          "canonical_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-          "published_at": "2026-12-14T20:48:44Z",
-          "summary": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by…",
-          "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-          "why_it_matters": "Relevant to Infra & Inference Tooling (matches: kernel, API).",
-          "tags": [
-            "infra_tooling",
-            "repos"
-          ],
-          "category": "infra_tooling",
-          "source_category": "repos",
-          "score": 0.6434,
-          "personal_match": false
-        },
-        {
-          "id": "item_c67823bff2e2",
-          "title": "baidu/Unlimited-OCR",
-          "source": "GitHub Trending (Python)",
-          "url": "https://github.com/baidu/Unlimited-OCR",
-          "canonical_url": "https://github.com/baidu/Unlimited-OCR",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. Unlimited OCR Works Welcome the Era of One-shot Long-horizon Parsing. Release [2026/12/01] 🚀 We present Unlimited-SVG , a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. [2026/11/16] Unlimited OCR 2 is now officially available on Baidu AI Cloud, with a web entry at TextMind . [2026/11/02] 📄 The paper of Unlimited OCR 2 is now available on arXiv . [2026/10/28] Thanks…",
-          "image_url": "https://opengraph.githubassets.com/c16ccae73766744c9c82ca5a459d3d070a59874af040a7863729a9a74834d570/baidu/Unlimited-OCR",
-          "why_it_matters": "Relevant to Model Releases (matches: release, model).",
-          "tags": [
             "model_releases",
             "papers_benchmarks",
-            "projects",
             "vlm_multimodal"
           ],
+          "category": "infra_tooling",
+          "source_category": "vlm_multimodal",
+          "score": 0.7015,
+          "personal_match": false
+        },
+        {
+          "id": "item_299b6b98a19f",
+          "title": "The Last Mile of Model Safety: Targeted Model Repair",
+          "source": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.19057",
+          "canonical_url": "https://arxiv.org/abs/2612.19057",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what mus…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Model Releases (matches: model, checkpoint, foundation model).",
+          "tags": [
+            "infra_tooling",
+            "model_releases",
+            "papers_benchmarks"
+          ],
           "category": "model_releases",
-          "source_category": "projects",
-          "score": 0.6325,
+          "source_category": "papers_benchmarks",
+          "score": 0.6865,
+          "personal_match": false
+        },
+        {
+          "id": "item_e2195875fa4e",
+          "title": "b13359",
+          "source": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+          "canonical_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+          "published_at": "2026-12-16T04:04:54Z",
+          "summary": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 ( #34435 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82022691 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan…",
+          "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+          "why_it_matters": "Relevant to Model Releases (matches: Claude, Llama).",
+          "tags": [
+            "infra_tooling",
+            "model_releases",
+            "repos"
+          ],
+          "category": "model_releases",
+          "source_category": "infra_tooling",
+          "score": 0.6723,
+          "personal_match": false
+        },
+        {
+          "id": "item_f7139fc05de1",
+          "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+          "source": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.19445",
+          "canonical_url": "https://arxiv.org/abs/2612.19445",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19445v1 Announce Type: new Abstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, tried to improve…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Model Releases (matches: release, GPT, Claude).",
+          "tags": [
+            "model_releases",
+            "papers_benchmarks"
+          ],
+          "category": "model_releases",
+          "source_category": "papers_benchmarks",
+          "score": 0.664,
           "personal_match": false
         }
       ]
@@ -1559,93 +1605,244 @@
       "name": "Robotics & Embodied AI",
       "items": [
         {
-          "id": "item_b14c2b6f4293",
-          "title": "How teams across MIXI build software with Codex",
-          "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "canonical_url": "https://openai.com/business/customer-stories/mixi-codex",
-          "published_at": "2026-12-14T00:00:00Z",
-          "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-          "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&amp;h=900&amp;fit=fill",
-          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: robot).",
+          "id": "item_2ad6ba655eef",
+          "title": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19197",
+          "canonical_url": "https://arxiv.org/abs/2612.19197",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19197v1 Announce Type: new Abstract: Generative visuomotor policies, such as the Action Chunking Transformer (ACT) and Diffusion Policy, are commonly evaluated for autonomous solo manipulation skills, leaving their collaborative capabilities less understood. To assess their collaborative performance, we conducted a within-subjects study (N = 32) in a representative medication-dispensing collaborative kitting task, in which participants collaborated with either a human partner, a robo…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: robot, manipulation, policy). Matches your stack: manipulation.",
           "tags": [
+            "for_you",
             "model_releases",
-            "repos",
+            "papers_benchmarks",
+            "robotics_vla",
+            "vlm_multimodal"
+          ],
+          "category": "robotics_vla",
+          "source_category": "robotics_vla",
+          "score": 0.696,
+          "personal_match": true
+        },
+        {
+          "id": "item_f61af569a450",
+          "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19550",
+          "canonical_url": "https://arxiv.org/abs/2612.19550",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19550v1 Announce Type: new Abstract: Long-horizon, fine-grained manipulation requires a sequence of precise grasps, handovers, and placements. A small error early in the sequence can spoil a later contact. Collecting demonstrations by teleoperation takes time because an operator must guide the robot through each step. Even a successful demonstration records only the grasps and corrections used in that layout. A block that can be placed directly in that layout may need to be set down…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: robot, manipulation, teleoperation). Matches your stack: manipulation.",
+          "tags": [
+            "for_you",
+            "papers_benchmarks",
             "robotics_vla"
           ],
           "category": "robotics_vla",
-          "source_category": "model_releases",
-          "score": 0.5667,
-          "personal_match": false
+          "source_category": "robotics_vla",
+          "score": 0.6735,
+          "personal_match": true
+        },
+        {
+          "id": "item_77daaaae90fc",
+          "title": "Beyond Temporal Compression: Accelerating Visuomotor Policy Execution through Multi-Timescale Coordination",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19693",
+          "canonical_url": "https://arxiv.org/abs/2612.19693",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19693v1 Announce Type: new Abstract: Visuomotor policies learned from expert demonstrations often inherit the slow execution pace of human teleoperation. Temporal downsampling provides a straightforward way to shorten demonstration sequences, but removes intermediate action targets essential for precise manipulation. Instead, retaining both original and downsampled demonstrations provides complementary fine- and coarse-timescale supervision. However, similar observations across the t…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Robotics & Embodied AI (matches: manipulation, policy, teleoperation). Matches your stack: manipulation.",
+          "tags": [
+            "for_you",
+            "papers_benchmarks",
+            "robotics_vla"
+          ],
+          "category": "robotics_vla",
+          "source_category": "robotics_vla",
+          "score": 0.6735,
+          "personal_match": true
         }
       ]
     },
     {
       "id": "vlm_multimodal",
       "name": "VLM & Multimodal",
-      "items": []
+      "items": [
+        {
+          "id": "item_fc9903931c2b",
+          "title": "ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping",
+          "source": "arXiv cs.CV",
+          "url": "https://arxiv.org/abs/2612.19143",
+          "canonical_url": "https://arxiv.org/abs/2612.19143",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19143v1 Announce Type: new Abstract: Advances in video understanding broaden the applications of vision-language models (VLMs), but also expose them to jailbreak attacks through video inputs. Existing multimodal defenses face two challenges in videos. Attackers can hide a harmful request in a brief segment and use the surrounding video context to obscure it, while indiscriminate checks of local segments can lead to unnecessary refusals of legitimate requests. We observe that the visu…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to VLM / VLA / Multimodal (matches: vision-language, multimodal, VLM).",
+          "tags": [
+            "model_releases",
+            "papers_benchmarks",
+            "vlm_multimodal"
+          ],
+          "category": "vlm_multimodal",
+          "source_category": "vlm_multimodal",
+          "score": 0.7015,
+          "personal_match": false
+        },
+        {
+          "id": "item_def067132a13",
+          "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
+          "source": "arXiv cs.CV",
+          "url": "https://arxiv.org/abs/2612.19155",
+          "canonical_url": "https://arxiv.org/abs/2612.19155",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19155v1 Announce Type: new Abstract: Earth observation (EO) archives continue to grow rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for important applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coor…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to VLM / VLA / Multimodal (matches: vision-language, VLM, visual reasoning).",
+          "tags": [
+            "infra_tooling",
+            "model_releases",
+            "papers_benchmarks",
+            "vlm_multimodal"
+          ],
+          "category": "vlm_multimodal",
+          "source_category": "vlm_multimodal",
+          "score": 0.664,
+          "personal_match": false
+        },
+        {
+          "id": "item_8e50084e9415",
+          "title": "SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient",
+          "source": "arXiv cs.CV",
+          "url": "https://arxiv.org/abs/2612.19135",
+          "canonical_url": "https://arxiv.org/abs/2612.19135",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19135v1 Announce Type: new Abstract: Surgical knowledge work is visual and sequential. A surgeon reads anatomy from cross-sectional imaging, endoscopy, angiography and operative video; decides whether and how to operate; recognizes what is in the operative field; and manages the course that follows. Benchmarks for medical language and vision-language models test isolated questions, mostly text or single radiology and pathology images, and do not follow a patient through an operation.…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to VLM / VLA / Multimodal (matches: vision-language, multimodal).",
+          "tags": [
+            "model_releases",
+            "papers_benchmarks",
+            "vlm_multimodal"
+          ],
+          "category": "vlm_multimodal",
+          "source_category": "vlm_multimodal",
+          "score": 0.6265,
+          "personal_match": false
+        }
+      ]
     },
     {
       "id": "papers",
       "name": "Papers & Benchmarks",
       "items": [
         {
-          "id": "item_e533d4668b4b",
-          "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-          "source": "Berkeley AI Research (BAIR)",
-          "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-          "canonical_url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
-          "published_at": "2026-12-13T09:00:00Z",
-          "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favo…",
-          "image_url": "https://bair.berkeley.edu/static/blog/fdfo/card.jpg",
-          "why_it_matters": "Relevant to Papers & Benchmarks (matches: training).",
+          "id": "item_1025547cf7a7",
+          "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+          "source": "arXiv cs.LG",
+          "url": "https://arxiv.org/abs/2612.19202",
+          "canonical_url": "https://arxiv.org/abs/2612.19202",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19202v1 Announce Type: new Abstract: Zero-cost proxies rank untrained networks from a single forward/backward pass. But automatic proxy design has been studied primarily in vision. We introduce SC-ZCP-Bench, a keyword-spotting proxy-evaluation benchmark with 1{,}000 trained DS-CNN- and TC-ResNet-style architectures and three seeds per evaluation architecture. We report what is, to our knowledge, the first test-retest noise ceiling for a speech NAS resource ($\\rho=0.953$ \\ci{0.922}{0.…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, benchmark, evaluation). Likely useful for builders (code, benchmarks, or tooling implications).",
           "tags": [
+            "industry",
+            "papers_benchmarks",
+            "repos",
+            "vlm_multimodal"
+          ],
+          "category": "papers_benchmarks",
+          "source_category": "papers_benchmarks",
+          "score": 0.709,
+          "personal_match": false
+        },
+        {
+          "id": "item_fb4b2ad5bb97",
+          "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "source": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.19234",
+          "canonical_url": "https://arxiv.org/abs/2612.19234",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexpl…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, benchmark, evaluation).",
+          "tags": [
+            "industry",
+            "infra_tooling",
             "model_releases",
             "papers_benchmarks",
             "vlm_multimodal"
           ],
           "category": "papers_benchmarks",
           "source_category": "papers_benchmarks",
-          "score": 0.5152,
+          "score": 0.6865,
           "personal_match": false
         },
         {
-          "id": "item_cf110853a2fa",
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "source": "Hugging Face Blog",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "canonical_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "published_at": "2026-12-10T15:05:52Z",
-          "summary": "",
-          "image_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
-          "why_it_matters": "Relevant to Papers & Benchmarks (matches: training).",
+          "id": "item_017763f14c81",
+          "title": "Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work",
+          "source": "arXiv cs.CL",
+          "url": "https://arxiv.org/abs/2612.19590",
+          "canonical_url": "https://arxiv.org/abs/2612.19590",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19590v1 Announce Type: new Abstract: Predicting remaining human work is essential for planning and resource allocation, yet remains underexplored in AI evaluation. Existing benchmarks primarily assess task execution or prediction accuracy, without distinguishing numerical estimates from task-specific forecasting skill and evidence use. We introduce EFFORT-Bench, a benchmark for information-conditional human-effort forecasting, built from 39,522 legal matters, 2.58 million timecard en…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, benchmark, evaluation).",
           "tags": [
-            "infra_tooling",
-            "papers_benchmarks"
-          ],
-          "category": "papers_benchmarks",
-          "source_category": "infra_tooling",
-          "score": 0.3625,
-          "personal_match": false
-        },
-        {
-          "id": "item_a0f66877a3c1",
-          "title": "v8.4.237 - ultralytics 8.4.237 Honor lower new_track_thresh settings when confirming Ultralytics Tracker IDs (#27709)",
-          "source": "Ultralytics (YOLO)",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237",
-          "canonical_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237",
-          "published_at": "2026-12-13T22:31:18Z",
-          "summary": "🌟 Summary YOLO 8.4.237 improves Ultralytics Tracker’s handling of lower-confidence detections, fixes tracking with empty segmentation masks, and expands Platform export and training guidance. 📊 Key Changes More reliable low-confidence tracking: Ultralytics Tracker now adjusts its track-confirmation threshold to honor lower new_track_thresh settings. In the reported 200-frame test with new_track_thresh: 0.30 , detections scoring 0.30 and 0.45 were returned for 170 and 192 frames, respectively, i…",
-          "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-          "why_it_matters": "Relevant to Papers & Benchmarks (matches: training).",
-          "tags": [
+            "industry",
             "papers_benchmarks",
-            "repos",
             "vlm_multimodal"
           ],
           "category": "papers_benchmarks",
           "source_category": "vlm_multimodal",
-          "score": 0.3425,
+          "score": 0.6865,
+          "personal_match": false
+        },
+        {
+          "id": "item_a948126cb6f9",
+          "title": "Kerf: Paired Evaluation of Early Stopping and Trajectory-Specific Timing in Reasoning Models",
+          "source": "arXiv cs.CL",
+          "url": "https://arxiv.org/abs/2612.19764",
+          "canonical_url": "https://arxiv.org/abs/2612.19764",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19764v1 Announce Type: new Abstract: Kerf forks the decoding state at a detector trigger to measure the effect of early stopping, then exchanges the proposed stops between two traces of the same question to measure the effect of their assignment. On 128 held-out questions, early stopping with DeepSeek-R1-Distill-Qwen-7B turned ten wrong answers into right ones and two right answers into wrong ones, raising the correct count from 68 to 76. Mean policy latency fell from 41.90 seconds u…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: arXiv, evaluation, reasoning).",
+          "tags": [
+            "industry",
+            "infra_tooling",
+            "model_releases",
+            "papers_benchmarks",
+            "robotics_vla",
+            "vlm_multimodal"
+          ],
+          "category": "papers_benchmarks",
+          "source_category": "vlm_multimodal",
+          "score": 0.6865,
+          "personal_match": false
+        },
+        {
+          "id": "item_b506d49fa5d5",
+          "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.19363",
+          "canonical_url": "https://arxiv.org/abs/2612.19363",
+          "published_at": "2026-12-15T05:00:00Z",
+          "summary": "arXiv:2612.19363v1 Announce Type: new Abstract: When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space programming (WSP) offers an alternative. A large language model (LLM) agent reads the weights of the trained network, works out what individual parts of the network do, and then edits a few weights directly, without gradient descent. In this paper, we apply WSP to neural networks in the context of…",
+          "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+          "why_it_matters": "Relevant to Papers & Benchmarks (matches: paper, arXiv, benchmark).",
+          "tags": [
+            "model_releases",
+            "papers_benchmarks",
+            "robotics_vla"
+          ],
+          "category": "papers_benchmarks",
+          "source_category": "robotics_vla",
+          "score": 0.6865,
           "personal_match": false
         }
       ]
@@ -1655,54 +1852,37 @@
       "name": "Repo Watch",
       "items": [
         {
-          "id": "item_92e66bb86122",
-          "title": "Anjok07/ultimatevocalremovergui",
-          "source": "GitHub Trending (Python)",
-          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-          "canonical_url": "https://github.com/Anjok07/ultimatevocalremovergui",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "GUI for a Vocal Remover that uses Deep Neural Networks. Ultimate Vocal Remover 6 About Ultimate Vocal Remover (UVR) separates a song into its parts, such as vocals, instrumental, drums and bass. It uses state-of-the-art AI models and runs entirely on your own computer. It's free and open source. UVR6 is a complete rewrite of UVR5. It has a new interface, a Download Center with models from across the community, new networks, new Audio Tools, and a Finished Results window where you can listen to…",
-          "image_url": "https://opengraph.githubassets.com/a8a8dcdd845bff431fb336913095ece8e938a928a6d0b1e01d062b23c2d55afd/Anjok07/ultimatevocalremovergui",
-          "why_it_matters": "Relevant to Open-Source Repos (matches: open source, tool).",
-          "tags": [
-            "model_releases",
-            "papers_benchmarks",
-            "projects",
-            "repos"
-          ],
-          "category": "repos",
-          "source_category": "projects",
-          "score": 0.655,
-          "personal_match": false
-        },
-        {
-          "id": "item_d2d88c3c084e",
-          "title": "RPCS3/rpcs3",
-          "source": "GitHub Trending (C++)",
-          "url": "https://github.com/RPCS3/rpcs3",
-          "canonical_url": "https://github.com/RPCS3/rpcs3",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "PlayStation 3 emulator and debugger https://rpcs3.net/ RPCS3 The world's first free and open-source PlayStation 3 emulator/debugger, written in C++ for Windows, Linux, macOS and FreeBSD. You can find some basic information on our website . Game info is being populated on the Wiki . For discussion about this emulator, PS3 emulation, and game compatibility reports, please visit our forums and our Discord server . Support the Lead Developers on Patreon Contributing If you want to help the project…",
-          "image_url": "https://repository-images.githubusercontent.com/6520784/1de50c2b-b0a4-4dd9-8f85-f48a51a6fe8c",
+          "id": "item_48e2323d9000",
+          "title": "BitterSecurity/Decepticon",
+          "source": "GitHub Trending (All Languages)",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "canonical_url": "https://github.com/BitterSecurity/Decepticon",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Coming soon: Self-hosted web workspace The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Do…",
+          "image_url": "https://opengraph.githubassets.com/5f649d30ab15eff6f5415689f21b3c3a1f18c011b16ea297e4666ee8087182bc/BitterSecurity/Decepticon",
           "why_it_matters": "Relevant to Open-Source Repos (matches: repo, open-source).",
           "tags": [
+            "model_releases",
             "projects",
             "repos"
           ],
           "category": "repos",
           "source_category": "projects",
           "score": 0.655,
-          "personal_match": false
+          "personal_match": false,
+          "also_reported_by": [
+            "GitHub Trending (Python)"
+          ]
         },
         {
-          "id": "item_84bee816d481",
-          "title": "horizon-rust/horizon",
-          "source": "GitHub Trending (All Languages)",
-          "url": "https://github.com/horizon-rust/horizon",
-          "canonical_url": "https://github.com/horizon-rust/horizon",
-          "published_at": "2026-12-15T06:09:25Z",
-          "summary": "Minecraft 26.3 rewritten in Rust. https://playhorizon.dev Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · Discord *Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers…",
-          "image_url": "https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238",
+          "id": "item_3de13b42e404",
+          "title": "anthropics/claude-plugins-official",
+          "source": "GitHub Trending (Python)",
+          "url": "https://github.com/anthropics/claude-plugins-official",
+          "canonical_url": "https://github.com/anthropics/claude-plugins-official",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "Official, Anthropic-managed directory of high quality Claude Code Plugins. https://code.claude.com/docs/en/plugins Claude Plugins Important This repository only hosts Anthropic's own plugins. .claude-plugin/marketplace.json is not the list of all Claude plugins. Find plugins at claude.ai/plugins and submit yours at claude.ai/directory/manage . Pull requests here are not actively maintained. Anthropic's own plugins for Claude, and the claude-plugins-official marketplace for Claude Code. What is…",
+          "image_url": "https://opengraph.githubassets.com/db643965a67939f2afee5fcba3891c11c5bde5ab07fc5557d69d8c2df8b50296/anthropics/claude-plugins-official",
           "why_it_matters": "Relevant to Open-Source Repos (matches: repo, repository).",
           "tags": [
             "model_releases",
@@ -1711,7 +1891,27 @@
           ],
           "category": "repos",
           "source_category": "projects",
-          "score": 0.6325,
+          "score": 0.655,
+          "personal_match": false
+        },
+        {
+          "id": "item_87faa78ea224",
+          "title": "oraios/serena",
+          "source": "GitHub Trending (Python)",
+          "url": "https://github.com/oraios/serena",
+          "canonical_url": "https://github.com/oraios/serena",
+          "published_at": "2026-12-16T04:07:05Z",
+          "summary": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent https://oraios.github.io/serena The IDE for Your Coding Agent Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that are akin to an IDE's capabilities, operating at the symbol level and exploiting relational structure. It integrates with any client/LLM via the model context protocol ( MCP ). Serena's agent-first tool design involves robust h…",
+          "image_url": "https://opengraph.githubassets.com/232cd52368252edf780d763df01cab8bd8e7c41b01acb728e4f88b0d5704ad68/oraios/serena",
+          "why_it_matters": "Relevant to Open-Source Repos (matches: GitHub, tool).",
+          "tags": [
+            "model_releases",
+            "projects",
+            "repos"
+          ],
+          "category": "repos",
+          "source_category": "projects",
+          "score": 0.655,
           "personal_match": false
         }
       ]
@@ -1721,58 +1921,58 @@
       "name": "Industry Moves",
       "items": [
         {
-          "id": "item_1efe02627213",
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "id": "item_afce8991c68d",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
           "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "canonical_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
-          "published_at": "2026-12-14T20:41:52Z",
-          "summary": "Perplexity's pivot to enterprise AI is working.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-          "why_it_matters": "Relevant to Industry Moves (matches: valuation, raises).",
-          "tags": [
-            "industry"
-          ],
-          "category": "industry",
-          "source_category": "industry",
-          "score": 0.5806,
-          "personal_match": false
-        },
-        {
-          "id": "item_375bba7ee0e5",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-          "canonical_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-          "published_at": "2026-12-15T00:46:47Z",
-          "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-          "image_url": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-          "why_it_matters": "Relevant to Industry Moves (matches: revenue).",
-          "tags": [
-            "industry",
-            "infra_tooling"
-          ],
-          "category": "industry",
-          "source_category": "industry",
-          "score": 0.5788,
-          "personal_match": false
-        },
-        {
-          "id": "item_4c7ba7f7d66a",
-          "title": "Stack Overflow’s boss insists it isn’t dying",
-          "source": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-          "canonical_url": "https://theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-          "published_at": "2026-12-14T15:00:00Z",
-          "summary": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack [&#8230;]",
-          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder-1.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "published_at": "2026-12-15T21:34:10Z",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
           "why_it_matters": "Relevant to Industry Moves (matches: CEO).",
           "tags": [
+            "industry",
+            "model_releases"
+          ],
+          "category": "industry",
+          "source_category": "industry",
+          "score": 0.5299,
+          "personal_match": false
+        },
+        {
+          "id": "item_6e041aacb596",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "canonical_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "published_at": "2026-12-15T23:48:41Z",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+          "why_it_matters": "Tagged under Industry Moves.",
+          "tags": [
             "industry"
           ],
           "category": "industry",
           "source_category": "industry",
-          "score": 0.5158,
+          "score": 0.4774,
+          "personal_match": false
+        },
+        {
+          "id": "item_6efa88f56a07",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "canonical_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+          "published_at": "2026-12-15T20:49:47Z",
+          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+          "why_it_matters": "Tagged under Industry Moves.",
+          "tags": [
+            "industry"
+          ],
+          "category": "industry",
+          "source_category": "industry",
+          "score": 0.4675,
           "personal_match": false
         }
       ]
