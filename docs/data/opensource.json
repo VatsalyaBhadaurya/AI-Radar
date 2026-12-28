@@ -1,62 +1,104 @@
 {
-  "generated_at": "2026-12-27T15:55:32Z",
+  "generated_at": "2026-12-28T19:51:54Z",
   "issues": [
     {
-      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_24742",
+      "id": "issue_s_github_com_nvidia_tensorrt_issues_5046",
       "category": "open_source",
-      "title": "[Bug]: [Multimodal] prepare_multimodal_inputs_embeds in MiniMax-M3 VL omits promised monotonicity/contiguity check on mm_token_indices",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24742",
-      "repo": "NVIDIA/TensorRT-LLM",
-      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "language": "Python",
-      "stars": 15403,
+      "title": "Marking a single IAttention input for debug hangs enqueueV3 on RTX 5070 Ti (TensorRT 11.3.0 and 11.5.0)",
+      "url": "https://github.com/NVIDIA/TensorRT/issues/5046",
+      "repo": "NVIDIA/TensorRT",
+      "repo_url": "https://github.com/NVIDIA/TensorRT",
+      "language": "C++",
+      "stars": 13560,
       "comments": 0,
       "labels": [
-        "bug",
-        "Multimodal"
+        "Module:Runtime"
       ],
-      "summary": "bug, Multimodal",
-      "why_it_matters": "This issue matches your stack (CUDA, multimodal, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.9219,
+      "summary": "Module:Runtime",
+      "why_it_matters": "This issue matches your stack (CUDA, TensorRT, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.9211,
       "personal_match": true,
       "tags": [
-        "Multimodal",
-        "Python",
-        "bug",
-        "curated+domain",
+        "C++",
+        "Module:Runtime",
+        "domain",
         "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24742"
+          "url": "https://github.com/NVIDIA/TensorRT/issues/5046"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM"
+          "url": "https://github.com/NVIDIA/TensorRT"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
+          "url": "https://github.com/NVIDIA/TensorRT/fork"
         }
       ],
-      "found_via": "curated+domain"
+      "found_via": "domain"
     },
     {
-      "id": "issue__github_com_ysharma3501_luxtts_issues_54",
+      "id": "issue_ps_github_com_athrva98_markat_issues_778",
       "category": "open_source",
-      "title": "150x realtime not reproduced with 4-step default on RTX 4090 — what benchmark setup was used?",
-      "url": "https://github.com/ysharma3501/LuxTTS/issues/54",
-      "repo": "ysharma3501/LuxTTS",
-      "repo_url": "https://github.com/ysharma3501/LuxTTS",
+      "title": "MKT-1868: Fast native TensorRT EP .ponnx resolution (backend=trt) with shared timing cache & candidate pruning",
+      "url": "https://github.com/athrva98/markat/issues/778",
+      "repo": "athrva98/markat",
+      "repo_url": "https://github.com/athrva98/markat",
       "language": "Python",
-      "stars": 5913,
+      "stars": 2,
+      "comments": 0,
+      "labels": [
+        "enhancement",
+        "type:ticket",
+        "mkt"
+      ],
+      "summary": "enhancement, type:ticket, mkt",
+      "why_it_matters": "This issue matches your stack (CUDA, TensorRT, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.9211,
+      "personal_match": true,
+      "tags": [
+        "Python",
+        "domain",
+        "enhancement",
+        "mkt",
+        "type:ticket",
+        "for_you"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/athrva98/markat/issues/778"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/athrva98/markat"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/athrva98/markat/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue__github_com_pytorch_tensorrt_issues_5203",
+      "category": "open_source",
+      "title": "grouped_mm_kernel=True: aten._grouped_mm with masked inputs does not build, or gives zeros",
+      "url": "https://github.com/pytorch/TensorRT/issues/5203",
+      "repo": "pytorch/TensorRT",
+      "repo_url": "https://github.com/pytorch/TensorRT",
+      "language": "Python",
+      "stars": 3027,
       "comments": 0,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue matches your stack (CUDA, Whisper, PyTorch); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.9048,
+      "why_it_matters": "This issue matches your stack (CUDA, PyTorch, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.921,
       "personal_match": true,
       "tags": [
         "Python",
@@ -67,108 +109,64 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ysharma3501/LuxTTS/issues/54"
+          "url": "https://github.com/pytorch/TensorRT/issues/5203"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/ysharma3501/LuxTTS"
+          "url": "https://github.com/pytorch/TensorRT"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/ysharma3501/LuxTTS/fork"
+          "url": "https://github.com/pytorch/TensorRT/fork"
         }
       ],
       "found_via": "domain"
     },
     {
-      "id": "issue__github_com_talosatelier_talos_issues_56",
+      "id": "issue_hub_com_adongwanai_follow_rsi_issues_308",
       "category": "open_source",
-      "title": "Try TALOS with an NVIDIA Nemotron model",
-      "url": "https://github.com/talosatelier/talos/issues/56",
-      "repo": "talosatelier/talos",
-      "repo_url": "https://github.com/talosatelier/talos",
-      "language": "Python",
-      "stars": 3,
+      "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+      "url": "https://github.com/adongwanai/follow-rsi/issues/308",
+      "repo": "adongwanai/follow-rsi",
+      "repo_url": "https://github.com/adongwanai/follow-rsi",
+      "language": "HTML",
+      "stars": 84,
       "comments": 0,
       "labels": [
-        "help wanted",
-        "area/engine",
-        "type/task"
+        "candidate"
       ],
-      "summary": "help wanted, area/engine, type/task",
-      "why_it_matters": "This issue matches your stack (TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed). Flagged as contribution-friendly.",
-      "score": 0.8374,
-      "personal_match": false,
+      "summary": "candidate",
+      "why_it_matters": "This issue matches your stack (VLA, vision-language-action, vision-language); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.9045,
+      "personal_match": true,
       "tags": [
-        "Python",
-        "area/engine",
+        "HTML",
+        "candidate",
         "domain",
-        "help wanted",
-        "type/task"
+        "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/talosatelier/talos/issues/56"
+          "url": "https://github.com/adongwanai/follow-rsi/issues/308"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/talosatelier/talos"
+          "url": "https://github.com/adongwanai/follow-rsi"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/talosatelier/talos/fork"
+          "url": "https://github.com/adongwanai/follow-rsi/fork"
         }
       ],
       "found_via": "domain"
     },
     {
-      "id": "issue_thub_com_zichunyu5410_noiseaway_issues_1",
+      "id": "issue_om_sakshamkapoor2911_tim_mgdt_issues_186",
       "category": "open_source",
-      "title": "[Community] Find volunteer contributors and lawful audio datasets for on-device sound recognition",
-      "url": "https://github.com/zichunyu5410/NoiseAway/issues/1",
-      "repo": "zichunyu5410/NoiseAway",
-      "repo_url": "https://github.com/zichunyu5410/NoiseAway",
-      "language": "Python",
-      "stars": 1,
-      "comments": 0,
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "summary": "enhancement, help wanted",
-      "why_it_matters": "This issue matches your stack (on-device); opened today; unclaimed, no comments yet; active repo (recently pushed). Flagged as contribution-friendly.",
-      "score": 0.8365,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "domain",
-        "enhancement",
-        "help wanted"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/zichunyu5410/NoiseAway/issues/1"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/zichunyu5410/NoiseAway"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/zichunyu5410/NoiseAway/fork"
-        }
-      ],
-      "found_via": "domain"
-    },
-    {
-      "id": "issue_om_sakshamkapoor2911_tim_mgdt_issues_185",
-      "category": "open_source",
-      "title": "Daily ArXiv Monitor: 2026-12-27",
-      "url": "https://github.com/SakshamKapoor2911/tim-mgdt/issues/185",
+      "title": "Daily ArXiv Monitor: 2026-12-28",
+      "url": "https://github.com/SakshamKapoor2911/tim-mgdt/issues/186",
       "repo": "SakshamKapoor2911/tim-mgdt",
       "repo_url": "https://github.com/SakshamKapoor2911/tim-mgdt",
       "language": "Python",
@@ -179,7 +177,7 @@
       ],
       "summary": "literature-review",
       "why_it_matters": "This issue matches your stack (multimodal, anomaly detection); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8346,
+      "score": 0.8345,
       "personal_match": true,
       "tags": [
         "Python",
@@ -191,7 +189,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/SakshamKapoor2911/tim-mgdt/issues/185"
+          "url": "https://github.com/SakshamKapoor2911/tim-mgdt/issues/186"
         },
         {
           "label": "Repo",
@@ -205,146 +203,62 @@
       "found_via": "domain"
     },
     {
-      "id": "issue_ps_github_com_inisis_onnxslim_issues_433",
+      "id": "issue_thub_com_libreyolo_libreyolo_issues_1142",
       "category": "open_source",
-      "title": "Welcome to OnnxSlim! How to join the community and make your first contribution",
-      "url": "https://github.com/inisis/OnnxSlim/issues/433",
-      "repo": "inisis/OnnxSlim",
-      "repo_url": "https://github.com/inisis/OnnxSlim",
+      "title": "PP-YOLOE detect is `available` but not validated on executorch and ncnn: parity measured, propose recording it",
+      "url": "https://github.com/LibreYOLO/libreyolo/issues/1142",
+      "repo": "LibreYOLO/libreyolo",
+      "repo_url": "https://github.com/LibreYOLO/libreyolo",
       "language": "Python",
-      "stars": 527,
+      "stars": 1150,
       "comments": 0,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue matches your stack (PyTorch, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8346,
+      "labels": [
+        "triage"
+      ],
+      "summary": "triage",
+      "why_it_matters": "This issue matches your stack (TensorRT, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.8323,
       "personal_match": true,
       "tags": [
         "Python",
         "domain",
+        "triage",
         "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/inisis/OnnxSlim/issues/433"
+          "url": "https://github.com/LibreYOLO/libreyolo/issues/1142"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/inisis/OnnxSlim"
+          "url": "https://github.com/LibreYOLO/libreyolo"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/inisis/OnnxSlim/fork"
+          "url": "https://github.com/LibreYOLO/libreyolo/fork"
         }
       ],
       "found_via": "domain"
     },
     {
-      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_24737",
+      "id": "issue_tps_github_com_yybinaaa_detr1_issues_198",
       "category": "open_source",
-      "title": "[Bug]: [Spec Decode] Missing validation on DFlash/DSpark target_layer_ids (empty/missing lists, duplicates, out-of-range IDs, and checkpoint mismatch)",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24737",
-      "repo": "NVIDIA/TensorRT-LLM",
-      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "language": "Python",
-      "stars": 15403,
-      "comments": 0,
-      "labels": [
-        "bug",
-        "Speculative Decoding"
-      ],
-      "summary": "bug, Speculative Decoding",
-      "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8343,
-      "personal_match": true,
-      "tags": [
-        "Python",
-        "Speculative Decoding",
-        "bug",
-        "curated+domain",
-        "for_you"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24737"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
-        }
-      ],
-      "found_via": "curated+domain"
-    },
-    {
-      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_24736",
-      "category": "open_source",
-      "title": "[Bug]: [OpenAI][Tool Calling] ChatCompletionRequest.check_tool_choice does not verify that a named tool_choice exists in tools, bypassing validation on native forced-call parsers",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24736",
-      "repo": "NVIDIA/TensorRT-LLM",
-      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "language": "Python",
-      "stars": 15403,
-      "comments": 0,
-      "labels": [
-        "bug",
-        "LLM API"
-      ],
-      "summary": "bug, LLM API",
-      "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8343,
-      "personal_match": true,
-      "tags": [
-        "LLM API",
-        "Python",
-        "bug",
-        "curated+domain",
-        "for_you"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/24736"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
-        }
-      ],
-      "found_via": "curated+domain"
-    },
-    {
-      "id": "issue__com_tharun_yatarla02_job_radar_issues_8",
-      "category": "open_source",
-      "title": "Job radar digest 2026-12-27",
-      "url": "https://github.com/tharun-yatarla02/job-radar/issues/8",
-      "repo": "tharun-yatarla02/job-radar",
-      "repo_url": "https://github.com/tharun-yatarla02/job-radar",
+      "title": "[实验跟踪] 焊缝缺陷识别方法有效性验证：蒸馏、复杂工况、INT8 补偿与离线召回指标",
+      "url": "https://github.com/yybinaaa/detr1/issues/198",
+      "repo": "yybinaaa/detr1",
+      "repo_url": "https://github.com/yybinaaa/detr1",
       "language": "Python",
       "stars": 0,
       "comments": 0,
-      "labels": [
-        "digest"
-      ],
-      "summary": "digest",
-      "why_it_matters": "This issue matches your stack (machine learning, AI engineer); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8337,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (PyTorch, TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.8318,
       "personal_match": true,
       "tags": [
         "Python",
-        "digest",
         "domain",
         "for_you"
       ],
@@ -352,18 +266,55 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/tharun-yatarla02/job-radar/issues/8"
+          "url": "https://github.com/yybinaaa/detr1/issues/198"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/tharun-yatarla02/job-radar"
+          "url": "https://github.com/yybinaaa/detr1"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/tharun-yatarla02/job-radar/fork"
+          "url": "https://github.com/yybinaaa/detr1/fork"
         }
       ],
       "found_via": "domain"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78486",
+      "category": "open_source",
+      "title": "[Bug]: Mooncake EP reports healthy after DP4 → DP3 scale-down, then hits a CUDA illegal memory access on vLLM 0.36.0",
+      "url": "https://github.com/vllm-project/vllm/issues/78486",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.8314,
+      "personal_match": true,
+      "tags": [
+        "Python",
+        "curated",
+        "for_you"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78486"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
     },
     {
       "id": "issue_thub_com_huggingface_lerobot_issues_5880",
@@ -373,15 +324,15 @@
       "repo": "huggingface/lerobot",
       "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 29726,
+      "stars": 29767,
       "comments": 0,
       "labels": [
         "policies",
         "CI"
       ],
       "summary": "policies, CI",
-      "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8233,
+      "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened 2d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.8139,
       "personal_match": true,
       "tags": [
         "CI",
@@ -408,90 +359,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_com_thanhtantran_agents_radar_issues_640",
-      "category": "open_source",
-      "title": "🔌 Bản tin hàng ngày AI nhúng 2026-12-27",
-      "url": "https://github.com/thanhtantran/agents-radar/issues/640",
-      "repo": "thanhtantran/agents-radar",
-      "repo_url": "https://github.com/thanhtantran/agents-radar",
-      "language": "TypeScript",
-      "stars": 4,
-      "comments": 0,
-      "labels": [
-        "embedded"
-      ],
-      "summary": "embedded",
-      "why_it_matters": "This issue matches your stack (TensorFlow, PyTorch, ONNX); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.8155,
-      "personal_match": true,
-      "tags": [
-        "TypeScript",
-        "domain",
-        "embedded",
-        "for_you"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/thanhtantran/agents-radar/issues/640"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/thanhtantran/agents-radar"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/thanhtantran/agents-radar/fork"
-        }
-      ],
-      "found_via": "domain"
-    },
-    {
-      "id": "issue_thub_com_huggingface_lerobot_issues_5614",
-      "category": "open_source",
-      "title": "Community Rust + CUDA runtime (AnvilPi05Policy) for running 3.3B pi0.5 in 323ms on 8GB Jetson Orin Nano",
-      "url": "https://github.com/huggingface/lerobot/issues/5614",
-      "repo": "huggingface/lerobot",
-      "repo_url": "https://github.com/huggingface/lerobot",
-      "language": "Python",
-      "stars": 29726,
-      "comments": 2,
-      "labels": [
-        "documentation",
-        "performance",
-        "examples"
-      ],
-      "summary": "documentation, performance, examples",
-      "why_it_matters": "This issue matches your stack (Jetson, Jetson Orin, Jetson Orin Nano); opened 23d ago; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.8116,
-      "personal_match": true,
-      "tags": [
-        "Python",
-        "curated",
-        "documentation",
-        "examples",
-        "performance",
-        "for_you"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/huggingface/lerobot/issues/5614"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/huggingface/lerobot"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/huggingface/lerobot/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23702",
       "category": "open_source",
       "title": "[Feature]: Stop LLaVA-NeXT vision encoding at the selected CLIP hidden state",
@@ -499,14 +366,14 @@
       "repo": "NVIDIA/TensorRT-LLM",
       "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 15403,
+      "stars": 15412,
       "comments": 0,
       "labels": [
         "Multimodal"
       ],
       "summary": "Multimodal",
-      "why_it_matters": "This issue matches your stack (LLaVA, multimodal, TensorRT); opened 17d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.806,
+      "why_it_matters": "This issue matches your stack (LLaVA, multimodal, TensorRT); opened 18d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.8017,
       "personal_match": true,
       "tags": [
         "Multimodal",
@@ -532,38 +399,115 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_hub_com_herbariaa_ai_prod_bench_issues_1",
+      "id": "issue_github_com_treytomes_scout_llm_issues_75",
       "category": "open_source",
-      "title": "Run CUDA and TensorRT benchmarks on an RTX 4090 and commit results JSON",
-      "url": "https://github.com/Herbariaa/ai-prod-bench/issues/1",
-      "repo": "Herbariaa/ai-prod-bench",
-      "repo_url": "https://github.com/Herbariaa/ai-prod-bench",
+      "title": "Research Scout’s grounded RGB perception, multimodal routing and motor outputs",
+      "url": "https://github.com/treytomes/scout-llm/issues/75",
+      "repo": "treytomes/scout-llm",
+      "repo_url": "https://github.com/treytomes/scout-llm",
       "language": "Python",
       "stars": 0,
-      "comments": 2,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.7714,
+      "comments": 1,
+      "labels": [
+        "maintenance",
+        "sdd:draft"
+      ],
+      "summary": "maintenance, sdd:draft",
+      "why_it_matters": "This issue matches your stack (perception, multimodal); opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.7966,
       "personal_match": true,
       "tags": [
         "Python",
         "domain",
+        "maintenance",
+        "sdd:draft",
         "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/Herbariaa/ai-prod-bench/issues/1"
+          "url": "https://github.com/treytomes/scout-llm/issues/75"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/Herbariaa/ai-prod-bench"
+          "url": "https://github.com/treytomes/scout-llm"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/Herbariaa/ai-prod-bench/fork"
+          "url": "https://github.com/treytomes/scout-llm/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_tps_github_com_1catai_1catrt_issues_2386",
+      "category": "open_source",
+      "title": "[Feature]: Publish a versioned, machine-readable task and model contract from 1CatRT",
+      "url": "https://github.com/1CatAI/1CatRT/issues/2386",
+      "repo": "1CatAI/1CatRT",
+      "repo_url": "https://github.com/1CatAI/1CatRT",
+      "language": "Cuda",
+      "stars": 1829,
+      "comments": 0,
+      "labels": [],
+      "summary": "Cuda",
+      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7466,
+      "personal_match": false,
+      "tags": [
+        "Cuda",
+        "domain"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/1CatAI/1CatRT/issues/2386"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/1CatAI/1CatRT"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/1CatAI/1CatRT/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_ithub_com_fusheng_ji_rl_kernel_issues_17",
+      "category": "open_source",
+      "title": "[RFC][MAGI-2][CUDA/ROCm] WS1/WS2 kernel roadmap, train/rollout consistency and Miles + SGLang integration",
+      "url": "https://github.com/fusheng-ji/RL-Kernel/issues/17",
+      "repo": "fusheng-ji/RL-Kernel",
+      "repo_url": "https://github.com/fusheng-ji/RL-Kernel",
+      "language": "Python",
+      "stars": 1,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7464,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "domain"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/fusheng-ji/RL-Kernel/issues/17"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/fusheng-ji/RL-Kernel"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/fusheng-ji/RL-Kernel/fork"
         }
       ],
       "found_via": "domain"
@@ -576,15 +520,15 @@
       "repo": "NVIDIA/TensorRT-LLM",
       "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 15403,
+      "stars": 15412,
       "comments": 1,
       "labels": [
         "new model",
         "Pytorch"
       ],
       "summary": "new model, Pytorch",
-      "why_it_matters": "This issue matches your stack (PyTorch, TensorRT); opened 5d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.7515,
+      "why_it_matters": "This issue matches your stack (PyTorch, TensorRT); opened 6d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.7434,
       "personal_match": true,
       "tags": [
         "Python",
@@ -611,19 +555,158 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_sgl_project_sglang_issues_62197",
+      "id": "issue_thub_com_huggingface_lerobot_issues_5913",
       "category": "open_source",
-      "title": "[Bug] `--triton-attention-num-kv-splits 0` passes validation and causes `0/0` NaN decode outputs or CUDA `device-side assert`",
-      "url": "https://github.com/sgl-project/sglang/issues/62197",
+      "title": "Compose inter-frame KV reuse (#5591) with the unified KV cache (#5592) once both land",
+      "url": "https://github.com/huggingface/lerobot/issues/5913",
+      "repo": "huggingface/lerobot",
+      "repo_url": "https://github.com/huggingface/lerobot",
+      "language": "Python",
+      "stars": 29767,
+      "comments": 0,
+      "labels": [
+        "policies",
+        "tests",
+        "performance",
+        "sensors"
+      ],
+      "summary": "policies, tests, performance, sensors",
+      "why_it_matters": "This issue matches your stack (VLA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7433,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "performance",
+        "policies",
+        "sensors",
+        "tests"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/huggingface/lerobot/issues/5913"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/huggingface/lerobot"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/huggingface/lerobot/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_hopsai_inkling_2_mini_rtx_5090_issues_12",
+      "category": "open_source",
+      "title": "Benchmark Hyperflare (JMNI-Labs/Inkling-2-Mini-FLARE gb202-tp1) as an alternative RTX 5090 engine profile",
+      "url": "https://github.com/ZeroHopsAI/Inkling-2-Mini-RTX-5090/issues/12",
+      "repo": "ZeroHopsAI/Inkling-2-Mini-RTX-5090",
+      "repo_url": "https://github.com/ZeroHopsAI/Inkling-2-Mini-RTX-5090",
+      "language": "Python",
+      "stars": 1,
+      "comments": 0,
+      "labels": [
+        "tier: B",
+        "experiment",
+        "risk: medium",
+        "effort: large"
+      ],
+      "summary": "tier: B, experiment, risk: medium, effort: large",
+      "why_it_matters": "This issue matches your stack (TensorRT); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7431,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "domain",
+        "effort: large",
+        "experiment",
+        "risk: medium",
+        "tier: B"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ZeroHopsAI/Inkling-2-Mini-RTX-5090/issues/12"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ZeroHopsAI/Inkling-2-Mini-RTX-5090"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ZeroHopsAI/Inkling-2-Mini-RTX-5090/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_thub_com_huggingface_lerobot_issues_5906",
+      "category": "open_source",
+      "title": "Inter-frame KV cache reuse for VLA inference (opt-in, bit-exact by default)",
+      "url": "https://github.com/huggingface/lerobot/issues/5906",
+      "repo": "huggingface/lerobot",
+      "repo_url": "https://github.com/huggingface/lerobot",
+      "language": "Python",
+      "stars": 29767,
+      "comments": 0,
+      "labels": [
+        "documentation",
+        "enhancement",
+        "policies",
+        "tests",
+        "performance",
+        "sensors"
+      ],
+      "summary": "documentation, enhancement, policies, tests, performance, sensors",
+      "why_it_matters": "This issue matches your stack (VLA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7417,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "documentation",
+        "enhancement",
+        "performance",
+        "policies",
+        "sensors",
+        "tests"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/huggingface/lerobot/issues/5906"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/huggingface/lerobot"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/huggingface/lerobot/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_sgl_project_sglang_issues_62350",
+      "category": "open_source",
+      "title": "[Proposal] [SAIL/PPU] DeepSeek-V4.1 TP=8 Rank-4 hidden-state amplification & DSPARK TARGET_VERIFY bad tokens (¾ / ½ / ¼)",
+      "url": "https://github.com/sgl-project/sglang/issues/62350",
       "repo": "sgl-project/sglang",
       "repo_url": "https://github.com/sgl-project/sglang",
       "language": "Python",
-      "stars": 40238,
+      "stars": 40273,
       "comments": 0,
       "labels": [],
       "summary": "Python",
       "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.7473,
+      "score": 0.7414,
       "personal_match": false,
       "tags": [
         "Python",
@@ -633,7 +716,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/62197"
+          "url": "https://github.com/sgl-project/sglang/issues/62350"
         },
         {
           "label": "Repo",
@@ -647,81 +730,83 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27448",
+      "id": "issue_lgjr_genai_security_crosswalk_issues_955",
       "category": "open_source",
-      "title": "[Small change] Dictation: Add Czech to Dictation language dropdown & support local STT model paths",
-      "url": "https://github.com/unslothai/unsloth/issues/27448",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
+      "title": "[new-research] arXiv:2612.40649 — QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language",
+      "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/issues/955",
+      "repo": "emmanuelgjr/GenAI-Security-Crosswalk",
+      "repo_url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk",
+      "language": "JavaScript",
+      "stars": 15,
       "comments": 0,
       "labels": [
-        "feature request",
-        "bug"
+        "new-research",
+        "automated-watch"
       ],
-      "summary": "feature request, bug",
-      "why_it_matters": "This issue matches your stack (Whisper); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.747,
-      "personal_match": false,
+      "summary": "new-research, automated-watch",
+      "why_it_matters": "This issue matches your stack (vision-language, multimodal); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7349,
+      "personal_match": true,
       "tags": [
-        "Python",
-        "bug",
-        "curated",
-        "feature request"
+        "JavaScript",
+        "automated-watch",
+        "domain",
+        "new-research",
+        "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27448"
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/issues/955"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/fork"
         }
       ],
-      "found_via": "curated"
+      "found_via": "domain"
     },
     {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36051",
+      "id": "issue_thub_com_shuffleperson_aimahead_issues_7",
       "category": "open_source",
-      "title": "Eval bug: Muse Glimmer 1.5 30B + DFlash-2 drafter kills the server with CUDA illegal memory access on large prompts (74K–190K tokens) — mid-prefill on official Windows builds b13714/b13723 and on local Linux builds, 0/40 faults with the drafter off",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36051",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "title": "RTX 5060 Ti compatibility issue – TensorRT SM 120 unsupported",
+      "url": "https://github.com/ShufflePerson/AimAhead/issues/7",
+      "repo": "ShufflePerson/AimAhead",
+      "repo_url": "https://github.com/ShufflePerson/AimAhead",
       "language": "C++",
-      "stars": 140949,
+      "stars": 35,
       "comments": 0,
       "labels": [],
       "summary": "C++",
-      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.7466,
-      "personal_match": false,
+      "why_it_matters": "This issue matches your stack (CUDA, TensorRT); opened today; unclaimed, no comments yet.",
+      "score": 0.7344,
+      "personal_match": true,
       "tags": [
         "C++",
-        "curated"
+        "domain",
+        "for_you"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36051"
+          "url": "https://github.com/ShufflePerson/AimAhead/issues/7"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
+          "url": "https://github.com/ShufflePerson/AimAhead"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
+          "url": "https://github.com/ShufflePerson/AimAhead/fork"
         }
       ],
-      "found_via": "curated"
+      "found_via": "domain"
     },
     {
       "id": "issue_com_ultralytics_ultralytics_issues_27738",
@@ -731,15 +816,15 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 0,
       "labels": [
         "enhancement",
         "exports"
       ],
       "summary": "enhancement, exports",
-      "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened 13d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.74,
+      "why_it_matters": "This issue matches your stack (CUDA, PyTorch); opened 14d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7342,
       "personal_match": true,
       "tags": [
         "Python",
@@ -766,34 +851,180 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78266",
+      "id": "issue_m_modelchief_comfyui_modeljutsu_issues_1",
       "category": "open_source",
-      "title": "[Bug]: GLM-5.3-Flash on gfx942: the KDA prefill output depends on a Triton autotune pick (num_warps 8 vs 1/2/4), so two engines of one process are not always bit-identical in vLLM's own layers",
-      "url": "https://github.com/vllm-project/vllm/issues/78266",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
+      "title": "[Feature Request] Add Ollama Cloud API support for Prompt Maker to reduce VRAM requirements and improve prompt generation performance",
+      "url": "https://github.com/ModelChief/ComfyUI-ModelJutsu/issues/1",
+      "repo": "ModelChief/ComfyUI-ModelJutsu",
+      "repo_url": "https://github.com/ModelChief/ComfyUI-ModelJutsu",
       "language": "Python",
-      "stars": 99698,
-      "comments": 1,
-      "labels": [
-        "rocm",
-        "glm"
-      ],
-      "summary": "rocm, glm",
-      "why_it_matters": "This issue matches your stack (PyTorch); opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.7112,
+      "stars": 111,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (vision-language); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7331,
       "personal_match": false,
       "tags": [
         "Python",
-        "curated",
-        "glm",
-        "rocm"
+        "domain"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78266"
+          "url": "https://github.com/ModelChief/ComfyUI-ModelJutsu/issues/1"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ModelChief/ComfyUI-ModelJutsu"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ModelChief/ComfyUI-ModelJutsu/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_ps_github_com_athrva98_markat_issues_779",
+      "category": "open_source",
+      "title": "Comprehensive Adversarial Review & Full Remediation of .ponnx Introduction and Subsequent Commits (1026a99..HEAD)",
+      "url": "https://github.com/athrva98/markat/issues/779",
+      "repo": "athrva98/markat",
+      "repo_url": "https://github.com/athrva98/markat",
+      "language": "Python",
+      "stars": 2,
+      "comments": 1,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (ONNX); opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.712,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "domain"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/athrva98/markat/issues/779"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/athrva98/markat"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/athrva98/markat/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_thub_com_sgl_project_sglang_issues_62559",
+      "category": "open_source",
+      "title": "[Bug] glm_loop (GLM-5.4 Day-0): scatter/gather index-out-of-bounds crash under concurrent prefills with attention context-parallel",
+      "url": "https://github.com/sgl-project/sglang/issues/62559",
+      "repo": "sgl-project/sglang",
+      "repo_url": "https://github.com/sgl-project/sglang",
+      "language": "Python",
+      "stars": 40273,
+      "comments": 1,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.7107,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/sgl-project/sglang/issues/62559"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/sgl-project/sglang"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/sgl-project/sglang/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36109",
+      "category": "open_source",
+      "title": "Eval bug: Hexagon HMX gives wrong output for Qwen2.5-Coder-3B Q4_0 (regression since d5bbcd1f3)",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36109",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 1,
+      "labels": [],
+      "summary": "C++",
+      "why_it_matters": "This issue matches your stack (Arduino); opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.7074,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36109"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78401",
+      "category": "open_source",
+      "title": "[Bug]: GLM-5.4 NVFP4 on 4x NVIDIA B200 (TP4): stray tokens and runaway loops in output, script linked",
+      "url": "https://github.com/vllm-project/vllm/issues/78401",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "nvidia",
+        "glm"
+      ],
+      "summary": "bug, nvidia, glm",
+      "why_it_matters": "This issue matches your stack (PyTorch); opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.7068,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "bug",
+        "curated",
+        "glm",
+        "nvidia"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78401"
         },
         {
           "label": "Repo",
@@ -807,6 +1038,46 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23524",
+      "category": "open_source",
+      "title": "[Performance]: Pace idle disaggregated executor loops on KV-transfer progress instead of a 1 ms sleep",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23524",
+      "repo": "NVIDIA/TensorRT-LLM",
+      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "language": "Python",
+      "stars": 15412,
+      "comments": 0,
+      "labels": [
+        "Disaggregated serving"
+      ],
+      "summary": "Disaggregated serving",
+      "why_it_matters": "This issue matches your stack (PyTorch, TensorRT); opened 20d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.7061,
+      "personal_match": true,
+      "tags": [
+        "Disaggregated serving",
+        "Python",
+        "curated",
+        "for_you"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23524"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23923",
       "category": "open_source",
       "title": "[Feature]: NVFP4 KV cache for Qwen4-35B-A3B (QSA) on SM120 / RTX PRO 6000",
@@ -814,15 +1085,15 @@
       "repo": "NVIDIA/TensorRT-LLM",
       "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 15403,
+      "stars": 15412,
       "comments": 1,
       "labels": [
         "Customized kernels",
         "Model optimization"
       ],
       "summary": "Customized kernels, Model optimization",
-      "why_it_matters": "This issue matches your stack (Blackwell, TensorRT); opened 13d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.7024,
+      "why_it_matters": "This issue matches your stack (Blackwell, TensorRT); opened 14d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.697,
       "personal_match": true,
       "tags": [
         "Customized kernels",
@@ -849,209 +1120,19 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_sgl_project_sglang_issues_62188",
+      "id": "issue_om_huggingface_transformers_issues_52463",
       "category": "open_source",
-      "title": "[Bug] NGRAM: server exits with \"Triton Error [CUDA]: out of memory\" the first time 11 requests decode together",
-      "url": "https://github.com/sgl-project/sglang/issues/62188",
-      "repo": "sgl-project/sglang",
-      "repo_url": "https://github.com/sgl-project/sglang",
-      "language": "Python",
-      "stars": 40238,
-      "comments": 2,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.6871,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/62188"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/sgl-project/sglang"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/sgl-project/sglang/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue__com_egrit_ai_egrit_preflight_issues_322",
-      "category": "open_source",
-      "title": "Image package evidence: refuse repeated package identities across status stanzas",
-      "url": "https://github.com/Egrit-AI/egrit-preflight/issues/322",
-      "repo": "Egrit-AI/egrit-preflight",
-      "repo_url": "https://github.com/Egrit-AI/egrit-preflight",
-      "language": "Python",
-      "stars": 3,
-      "comments": 2,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.6832,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "domain"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/Egrit-AI/egrit-preflight/issues/322"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/Egrit-AI/egrit-preflight"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/Egrit-AI/egrit-preflight/fork"
-        }
-      ],
-      "found_via": "domain"
-    },
-    {
-      "id": "issue_thub_com_sgl_project_sglang_issues_61988",
-      "category": "open_source",
-      "title": "[Bug] GLM-5.4 NVFP4, pipeline-parallel on GB300: decode output garbles past ~4K context with decode CUDA graphs (correct with --disable-decode-cuda-graph)",
-      "url": "https://github.com/sgl-project/sglang/issues/61988",
-      "repo": "sgl-project/sglang",
-      "repo_url": "https://github.com/sgl-project/sglang",
-      "language": "Python",
-      "stars": 40238,
-      "comments": 2,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.6815,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/61988"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/sgl-project/sglang"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/sgl-project/sglang/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36037",
-      "category": "open_source",
-      "title": "Eval bug: CUDA: Xid 13 / illegal memory access in launch_fattn<128, 1, 8, __half2, __half2> (f16/f16 KV) on sm_89 with nemotron_h_moe",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36037",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
-      "comments": 3,
-      "labels": [
-        "bug-unconfirmed"
-      ],
-      "summary": "bug-unconfirmed",
-      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 3 comments; active repo (recently pushed).",
-      "score": 0.6673,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "bug-unconfirmed",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36037"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue__com_frontierwork_frontierwork_issues_81",
-      "category": "open_source",
-      "title": "[Proposal] Extend a bimanual MuJoCo demonstration from turning a captive lid to removing and placing a twist-off cap",
-      "url": "https://github.com/frontierwork/frontierwork/issues/81",
-      "repo": "frontierwork/frontierwork",
-      "repo_url": "https://github.com/frontierwork/frontierwork",
-      "language": "Python",
-      "stars": 5,
-      "comments": 3,
-      "labels": [
-        "task-proposal",
-        "track-b",
-        "proposal:revise"
-      ],
-      "summary": "task-proposal, track-b, proposal:revise",
-      "why_it_matters": "This issue matches your stack (manipulation); opened today; unclaimed, 3 comments; active repo (recently pushed).",
-      "score": 0.6673,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "domain",
-        "proposal:revise",
-        "task-proposal",
-        "track-b"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/frontierwork/frontierwork/issues/81"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/frontierwork/frontierwork"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/frontierwork/frontierwork/fork"
-        }
-      ],
-      "found_via": "domain"
-    },
-    {
-      "id": "issue_om_huggingface_transformers_issues_52401",
-      "category": "open_source",
-      "title": "use_kernels=True (default in 5.26.0) causes 0.156 eval-vs-train logit divergence on Intel XPU",
-      "url": "https://github.com/huggingface/transformers/issues/52401",
+      "title": "Trainer hyperparameter search truncates fractional warmup_steps with the default TrainingArguments",
+      "url": "https://github.com/huggingface/transformers/issues/52463",
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
+      "stars": 170463,
       "comments": 2,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue matches your stack (PyTorch); opened 2d ago; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.6614,
+      "why_it_matters": "This issue matches your stack (PyTorch); opened today; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.6855,
       "personal_match": false,
       "tags": [
         "Python",
@@ -1061,7 +1142,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/huggingface/transformers/issues/52401"
+          "url": "https://github.com/huggingface/transformers/issues/52463"
         },
         {
           "label": "Repo",
@@ -1075,53 +1156,414 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_huggingface_lerobot_issues_5729",
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27795",
       "category": "open_source",
-      "title": "[RFC / Cameras & VLA] Native SpatialRTCamera Driver (Up to 1.55M FPS Pure-CUDA & Metal Virtual RGB-D) for Fast-WAM, LingBot-VA & Online Sim",
-      "url": "https://github.com/huggingface/lerobot/issues/5729",
-      "repo": "huggingface/lerobot",
-      "repo_url": "https://github.com/huggingface/lerobot",
+      "title": "[Feature Request] Allow custom OpenAI-compatible providers to opt into prefix-cache-preserving MCP tool discovery",
+      "url": "https://github.com/unslothai/unsloth/issues/27795",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
       "language": "Python",
-      "stars": 29726,
-      "comments": 3,
-      "labels": [
-        "policies",
-        "simulation",
-        "performance",
-        "visualization",
-        "sensors",
-        "training",
-        "evaluation"
-      ],
-      "summary": "policies, simulation, performance, visualization, sensors, training",
-      "why_it_matters": "This issue matches your stack (CUDA, VLA); opened 13d ago; unclaimed, 3 comments; active repo (recently pushed).",
-      "score": 0.6606,
-      "personal_match": true,
+      "stars": 85587,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6598,
+      "personal_match": false,
       "tags": [
         "Python",
-        "curated",
-        "evaluation",
-        "performance",
-        "policies",
-        "sensors",
-        "simulation",
-        "training",
-        "visualization",
-        "for_you"
+        "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/huggingface/lerobot/issues/5729"
+          "url": "https://github.com/unslothai/unsloth/issues/27795"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/huggingface/lerobot"
+          "url": "https://github.com/unslothai/unsloth"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/huggingface/lerobot/fork"
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27792",
+      "category": "open_source",
+      "title": "MCP OAuth sign-in fails silently (window closes instantly) for servers without RFC 7591 dynamic registration - e.g. Home Assistant MCP integration",
+      "url": "https://github.com/unslothai/unsloth/issues/27792",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6596,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27792"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78544",
+      "category": "open_source",
+      "title": "[CI Failure]: CPU-Language Generation and Pooling Model Tests - pooling/test_embedding.py fails on aicf-hf-cicd-01 (incomplete model cache)",
+      "url": "https://github.com/vllm-project/vllm/issues/78544",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 0,
+      "labels": [
+        "ci-failure",
+        "pooling"
+      ],
+      "summary": "ci-failure, pooling",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6593,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "ci-failure",
+        "curated",
+        "pooling"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78544"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36145",
+      "category": "open_source",
+      "title": "Misc. bug: Kaspersky flags llama-server.exe as PDM:Exploit.Win32.Generic.nblk (False Positive)",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36145",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 0,
+      "labels": [
+        "bug-unconfirmed"
+      ],
+      "summary": "bug-unconfirmed",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6592,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "bug-unconfirmed",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36145"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27780",
+      "category": "open_source",
+      "title": "[Feature] Add ability to set character cards as your chosen persona for chat",
+      "url": "https://github.com/unslothai/unsloth/issues/27780",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [
+        "feature request"
+      ],
+      "summary": "feature request",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.659,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "feature request"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27780"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27770",
+      "category": "open_source",
+      "title": "[Feature] Native TOON (Token-Oriented Object Notation) parsing for MCP tool calls in Unsloth Desktop",
+      "url": "https://github.com/unslothai/unsloth/issues/27770",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [
+        "feature request"
+      ],
+      "summary": "feature request",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6587,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "feature request"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27770"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27768",
+      "category": "open_source",
+      "title": "[Feature] Add pause option for GGUF updates in Unsloth Studio",
+      "url": "https://github.com/unslothai/unsloth/issues/27768",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [
+        "feature request"
+      ],
+      "summary": "feature request",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6586,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "feature request"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27768"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_sgl_project_sglang_issues_62533",
+      "category": "open_source",
+      "title": "[NPU] Reduce host-bound bubble",
+      "url": "https://github.com/sgl-project/sglang/issues/62533",
+      "repo": "sgl-project/sglang",
+      "repo_url": "https://github.com/sgl-project/sglang",
+      "language": "Python",
+      "stars": 40273,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6575,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/sgl-project/sglang/issues/62533"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/sgl-project/sglang"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/sgl-project/sglang/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27733",
+      "category": "open_source",
+      "title": "[Feature] Let Studio models search past chats on demand in regular chats and scheduled tasks",
+      "url": "https://github.com/unslothai/unsloth/issues/27733",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6571,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27733"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27721",
+      "category": "open_source",
+      "title": "Community ppc64le/POWER9 AC922 report using Unsloth DeepSeek-V4.1-Flash-1214-UD-IQ1_M",
+      "url": "https://github.com/unslothai/unsloth/issues/27721",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6566,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27721"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/unslothai/unsloth/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_sgl_project_sglang_issues_62420",
+      "category": "open_source",
+      "title": "[Feature] Unify inline MP4 video input support across Chat Completions, Messages and Responses",
+      "url": "https://github.com/sgl-project/sglang/issues/62420",
+      "repo": "sgl-project/sglang",
+      "repo_url": "https://github.com/sgl-project/sglang",
+      "language": "Python",
+      "stars": 40273,
+      "comments": 0,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6553,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/sgl-project/sglang/issues/62420"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/sgl-project/sglang"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/sgl-project/sglang/fork"
         }
       ],
       "found_via": "curated"
@@ -1134,14 +1576,14 @@
       "repo": "huggingface/lerobot",
       "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 29726,
+      "stars": 29767,
       "comments": 0,
       "labels": [
         "documentation"
       ],
       "summary": "documentation",
-      "why_it_matters": "This issue matches your stack (VLA); opened 11d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6602,
+      "why_it_matters": "This issue matches your stack (VLA); opened 12d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.655,
       "personal_match": false,
       "tags": [
         "Python",
@@ -1166,58 +1608,19 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78285",
+      "id": "issue_thub_com_sgl_project_sglang_issues_62398",
       "category": "open_source",
-      "title": "[Feature]: Native support for Jais-ASR (IFM/Jais-ASR)",
-      "url": "https://github.com/vllm-project/vllm/issues/78285",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 0,
-      "labels": [
-        "feature request"
-      ],
-      "summary": "feature request",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6597,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "feature request"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78285"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_sgl_project_sglang_issues_62193",
-      "category": "open_source",
-      "title": "[Bug] [Config] --mem-fraction-static accepts values > 1.0, computing negative slack and inflating the KV cache budget past free GPU memory",
-      "url": "https://github.com/sgl-project/sglang/issues/62193",
+      "title": "[Feature] [RFC] Multi-Future Drafting (MFD) as a speculative-decoding plugin",
+      "url": "https://github.com/sgl-project/sglang/issues/62398",
       "repo": "sgl-project/sglang",
       "repo_url": "https://github.com/sgl-project/sglang",
       "language": "Python",
-      "stars": 40238,
+      "stars": 40273,
       "comments": 0,
       "labels": [],
       "summary": "Python",
       "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6597,
+      "score": 0.655,
       "personal_match": false,
       "tags": [
         "Python",
@@ -1227,7 +1630,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/62193"
+          "url": "https://github.com/sgl-project/sglang/issues/62398"
         },
         {
           "label": "Repo",
@@ -1241,396 +1644,21 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_sgl_project_sglang_issues_62153",
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36101",
       "category": "open_source",
-      "title": "[Feature] Support independent first-token and streaming latency hints in the SGLang waiting queue",
-      "url": "https://github.com/sgl-project/sglang/issues/62153",
-      "repo": "sgl-project/sglang",
-      "repo_url": "https://github.com/sgl-project/sglang",
-      "language": "Python",
-      "stars": 40238,
-      "comments": 0,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6587,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/62153"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/sgl-project/sglang"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/sgl-project/sglang/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27409",
-      "category": "open_source",
-      "title": "[Feature] Studio: pass through llama.cpp prompt_progress JSON chunks on /v1/chat/completions when client sends return_progress: true",
-      "url": "https://github.com/unslothai/unsloth/issues/27409",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
-      "comments": 0,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6581,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27409"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27403",
-      "category": "open_source",
-      "title": "Unsloth Studio is on FlatPark (re #4380) — are you OK with it?",
-      "url": "https://github.com/unslothai/unsloth/issues/27403",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
-      "comments": 0,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.658,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27403"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27399",
-      "category": "open_source",
-      "title": "[Feature] Studio: Add native NanoGPT provider connection with per-model reasoning support",
-      "url": "https://github.com/unslothai/unsloth/issues/27399",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
-      "comments": 0,
-      "labels": [
-        "feature request"
-      ],
-      "summary": "feature request",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6579,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "feature request"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27399"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27381",
-      "category": "open_source",
-      "title": "[Feature] Agent-Venus-35BA3B (Qwen4-35B-A3B finetune)",
-      "url": "https://github.com/unslothai/unsloth/issues/27381",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
-      "comments": 0,
-      "labels": [
-        "feature request"
-      ],
-      "summary": "feature request",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6576,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "feature request"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27381"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_27373",
-      "category": "open_source",
-      "title": "[Feature] NemoChonk-Flash-422B-A24B-Preview: Unsloth UD Dynamic GGUFs and native ternary (T3_2 / U9_2 / U27_1) support in Studio",
-      "url": "https://github.com/unslothai/unsloth/issues/27373",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
-      "language": "Python",
-      "stars": 85422,
-      "comments": 0,
-      "labels": [
-        "feature request"
-      ],
-      "summary": "feature request",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6574,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "feature request"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/27373"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_sgl_project_sglang_issues_62106",
-      "category": "open_source",
-      "title": "[Bug] Non-causal sliding-window attention is ignored in TorchNativeAttnBackend",
-      "url": "https://github.com/sgl-project/sglang/issues/62106",
-      "repo": "sgl-project/sglang",
-      "repo_url": "https://github.com/sgl-project/sglang",
-      "language": "Python",
-      "stars": 40238,
-      "comments": 0,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.657,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/62106"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/sgl-project/sglang"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/sgl-project/sglang/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36029",
-      "category": "open_source",
-      "title": "Feature Request: Support for neuphonic/neutts-mini-1",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36029",
+      "title": "Misc. bug: qwen4exp SYCL - PLE/engram n-gram tables CPU-resident, decode streams them from host RAM (BF16 4.6 tok/s, single 128 GB Max 1550)",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36101",
       "repo": "ggml-org/llama.cpp",
       "repo_url": "https://github.com/ggml-org/llama.cpp",
       "language": "C++",
-      "stars": 140949,
-      "comments": 0,
-      "labels": [
-        "enhancement"
-      ],
-      "summary": "enhancement",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6564,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "curated",
-        "enhancement"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36029"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78186",
-      "category": "open_source",
-      "title": "[Feature]: Per-Request Checkpoint, Restore, and Live Migration Support for vLLM",
-      "url": "https://github.com/vllm-project/vllm/issues/78186",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 0,
-      "labels": [
-        "feature request"
-      ],
-      "summary": "feature request",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6554,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "feature request"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78186"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36020",
-      "category": "open_source",
-      "title": "Feature: expand scalar M-RoPE text positions for embedding rows too",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36020",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
-      "comments": 0,
-      "labels": [],
-      "summary": "C++",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6554,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36020"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36019",
-      "category": "open_source",
-      "title": "Misc. bug: llama-finetune crashes on CPU with OpenELM",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36019",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
+      "stars": 141070,
       "comments": 0,
       "labels": [
         "bug-unconfirmed"
       ],
       "summary": "bug-unconfirmed",
       "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6551,
+      "score": 0.6543,
       "personal_match": false,
       "tags": [
         "C++",
@@ -1641,7 +1669,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36019"
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36101"
         },
         {
           "label": "Repo",
@@ -1655,55 +1683,19 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36007",
+      "id": "issue_thub_com_sgl_project_sglang_issues_62314",
       "category": "open_source",
-      "title": "Misc. bug: Mistral/NemoChonk tokenizer parses literal \"[ARGS]\" in plain text as control token 32 unless --no-parse-special is used",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36007",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
-      "comments": 0,
-      "labels": [],
-      "summary": "C++",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6543,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36007"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_26918",
-      "category": "open_source",
-      "title": "Update unsloth-bin",
-      "url": "https://github.com/unslothai/unsloth/issues/26918",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
+      "title": "[Feature] Allow more than one long prompt in chunked prefill at a time",
+      "url": "https://github.com/sgl-project/sglang/issues/62314",
+      "repo": "sgl-project/sglang",
+      "repo_url": "https://github.com/sgl-project/sglang",
       "language": "Python",
-      "stars": 85422,
+      "stars": 40273,
       "comments": 0,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6474,
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6533,
       "personal_match": false,
       "tags": [
         "Python",
@@ -1713,7 +1705,237 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/26918"
+          "url": "https://github.com/sgl-project/sglang/issues/62314"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/sgl-project/sglang"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/sgl-project/sglang/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_om_huggingface_transformers_issues_52401",
+      "category": "open_source",
+      "title": "use_kernels=True (default in 5.26.0) causes 0.156 eval-vs-train logit divergence on Intel XPU",
+      "url": "https://github.com/huggingface/transformers/issues/52401",
+      "repo": "huggingface/transformers",
+      "repo_url": "https://github.com/huggingface/transformers",
+      "language": "Python",
+      "stars": 170463,
+      "comments": 2,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue matches your stack (PyTorch); opened 3d ago; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.653,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/huggingface/transformers/issues/52401"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/huggingface/transformers"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/huggingface/transformers/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36091",
+      "category": "open_source",
+      "title": "Feature Request: enable CI for the HGGC backend",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36091",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "summary": "enhancement",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6529,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "curated",
+        "enhancement"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36091"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36076",
+      "category": "open_source",
+      "title": "Eval bug: --swa-full with RAM prompt cache silently changes output",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36076",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 0,
+      "labels": [
+        "bug-unconfirmed"
+      ],
+      "summary": "bug-unconfirmed",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6505,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "bug-unconfirmed",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36076"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_lgjr_genai_security_crosswalk_issues_956",
+      "category": "open_source",
+      "title": "[new-research] arXiv:2612.40648 — Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-De",
+      "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/issues/956",
+      "repo": "emmanuelgjr/GenAI-Security-Crosswalk",
+      "repo_url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk",
+      "language": "JavaScript",
+      "stars": 15,
+      "comments": 0,
+      "labels": [
+        "new-research",
+        "automated-watch"
+      ],
+      "summary": "new-research, automated-watch",
+      "why_it_matters": "This issue matches your stack (vision-language); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6473,
+      "personal_match": false,
+      "tags": [
+        "JavaScript",
+        "automated-watch",
+        "domain",
+        "new-research"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/issues/956"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/emmanuelgjr/GenAI-Security-Crosswalk/fork"
+        }
+      ],
+      "found_via": "domain"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36108",
+      "category": "open_source",
+      "title": "Misc. bug: llama-server: two requests that share a prompt prefix can wait for each other forever",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36108",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 0,
+      "labels": [],
+      "summary": "C++",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6445,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36108"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_unslothai_unsloth_issues_27585",
+      "category": "open_source",
+      "title": "[Feature] Batch Update Models",
+      "url": "https://github.com/unslothai/unsloth/issues/27585",
+      "repo": "unslothai/unsloth",
+      "repo_url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 85587,
+      "comments": 0,
+      "labels": [
+        "feature request"
+      ],
+      "summary": "feature request",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6412,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated",
+        "feature request"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/unslothai/unsloth/issues/27585"
         },
         {
           "label": "Repo",
@@ -1727,125 +1949,82 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_evelopingprogress_salarios_es_issues_594",
+      "id": "issue_thub_com_triton_lang_triton_issues_13440",
       "category": "open_source",
-      "title": "Votación: Applied Research Scientist in Robot Learning & Manipulation — Eurecat - Centro Tecnológico",
-      "url": "https://github.com/DevelopingProgress/salarios-es/issues/594",
-      "repo": "DevelopingProgress/salarios-es",
-      "repo_url": "https://github.com/DevelopingProgress/salarios-es",
-      "language": "HTML",
-      "stars": 0,
+      "title": "[Blackwell][CLC] TritonNvidiaGPUToCLCPass fails (\"CLC conversion requires one top-level kernel block\") when kernel calls a @triton.jit helper with an early return",
+      "url": "https://github.com/triton-lang/triton/issues/13440",
+      "repo": "triton-lang/triton",
+      "repo_url": "https://github.com/triton-lang/triton",
+      "language": "MLIR",
+      "stars": 20832,
       "comments": 0,
       "labels": [
-        "votos"
+        "bug"
       ],
-      "summary": "votos",
-      "why_it_matters": "This issue matches your stack (manipulation); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6415,
+      "summary": "bug",
+      "why_it_matters": "This issue matches your stack (Blackwell); opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6307,
       "personal_match": false,
       "tags": [
-        "HTML",
-        "domain",
-        "votos"
+        "MLIR",
+        "bug",
+        "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/DevelopingProgress/salarios-es/issues/594"
+          "url": "https://github.com/triton-lang/triton/issues/13440"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/DevelopingProgress/salarios-es"
+          "url": "https://github.com/triton-lang/triton"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/DevelopingProgress/salarios-es/fork"
+          "url": "https://github.com/triton-lang/triton/fork"
         }
       ],
-      "found_via": "domain"
+      "found_via": "curated"
     },
     {
-      "id": "issue__com_frontierwork_frontierwork_issues_82",
+      "id": "issue_thub_com_triton_lang_triton_issues_13438",
       "category": "open_source",
-      "title": "[Proposal] Extend a Shadow Hand controller for continuous palm-down ball rotation and a stable stop",
-      "url": "https://github.com/frontierwork/frontierwork/issues/82",
-      "repo": "frontierwork/frontierwork",
-      "repo_url": "https://github.com/frontierwork/frontierwork",
-      "language": "Python",
-      "stars": 5,
-      "comments": 6,
-      "labels": [
-        "task-proposal",
-        "track-b",
-        "proposal:revise"
-      ],
-      "summary": "task-proposal, track-b, proposal:revise",
-      "why_it_matters": "This issue matches your stack (manipulation); opened today; unclaimed, 6 comments; active repo (recently pushed).",
-      "score": 0.6403,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "domain",
-        "proposal:revise",
-        "task-proposal",
-        "track-b"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/frontierwork/frontierwork/issues/82"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/frontierwork/frontierwork"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/frontierwork/frontierwork/fork"
-        }
-      ],
-      "found_via": "domain"
-    },
-    {
-      "id": "issue_m_luohongk_embodied_ai_daily_issues_1143",
-      "category": "open_source",
-      "title": "Latest 10 Papers - December 27, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1143",
-      "repo": "luohongk/Embodied-AI-Daily",
-      "repo_url": "https://github.com/luohongk/Embodied-AI-Daily",
-      "language": "HTML",
-      "stars": 531,
+      "title": "sm_100: TritonGPUAutomaticWarpSpecialization / TritonGPUPartitionLoops fails on two conditional input_precision=\"tf32x3\" tl.dot ops",
+      "url": "https://github.com/triton-lang/triton/issues/13438",
+      "repo": "triton-lang/triton",
+      "repo_url": "https://github.com/triton-lang/triton",
+      "language": "MLIR",
+      "stars": 20832,
       "comments": 0,
       "labels": [
-        "documentation"
+        "bug"
       ],
-      "summary": "documentation",
-      "why_it_matters": "This issue matches your stack (embodied); opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.638,
+      "summary": "bug",
+      "why_it_matters": "This issue matches your stack (Blackwell); opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6301,
       "personal_match": false,
       "tags": [
-        "HTML",
-        "documentation",
-        "domain"
+        "MLIR",
+        "bug",
+        "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1143"
+          "url": "https://github.com/triton-lang/triton/issues/13438"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/luohongk/Embodied-AI-Daily"
+          "url": "https://github.com/triton-lang/triton"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/luohongk/Embodied-AI-Daily/fork"
+          "url": "https://github.com/triton-lang/triton/fork"
         }
       ],
-      "found_via": "domain"
+      "found_via": "curated"
     },
     {
       "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23684",
@@ -1855,14 +2034,14 @@
       "repo": "NVIDIA/TensorRT-LLM",
       "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 15403,
+      "stars": 15412,
       "comments": 0,
       "labels": [
         "Speculative Decoding"
       ],
       "summary": "Speculative Decoding",
-      "why_it_matters": "This issue matches your stack (TensorRT); opened 17d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6298,
+      "why_it_matters": "This issue matches your stack (TensorRT); opened 18d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6256,
       "personal_match": false,
       "tags": [
         "Python",
@@ -1887,6 +2066,83 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78489",
+      "category": "open_source",
+      "title": "[Bug]: KV checksum mismatch in the PLE short-conv state for TP2 → TP2 P/D with Qwen3.8-Flash-Next",
+      "url": "https://github.com/vllm-project/vllm/issues/78489",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "qwen"
+      ],
+      "summary": "bug, qwen",
+      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.6214,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "bug",
+        "curated",
+        "qwen"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78489"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78474",
+      "category": "open_source",
+      "title": "[Feature]: [KV Offload] Reuse GPU attention blocks when CPU holds the missing recurrent states",
+      "url": "https://github.com/vllm-project/vllm/issues/78474",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 1,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.621,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78474"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_hub_com_nvidia_tensorrt_llm_issues_24575",
       "category": "open_source",
       "title": "fp8_block_scaling_bmm on Ada (SM89) reads past the end of each row when K is not a multiple of 128",
@@ -1894,14 +2150,14 @@
       "repo": "NVIDIA/TensorRT-LLM",
       "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 15403,
+      "stars": 15412,
       "comments": 3,
       "labels": [
         "Customized kernels"
       ],
       "summary": "Customized kernels",
-      "why_it_matters": "This issue matches your stack (TensorRT); opened 4d ago; unclaimed, 3 comments; active repo (recently pushed).",
-      "score": 0.6284,
+      "why_it_matters": "This issue matches your stack (TensorRT); opened 5d ago; unclaimed, 3 comments; active repo (recently pushed).",
+      "score": 0.6199,
       "personal_match": false,
       "tags": [
         "Customized kernels",
@@ -1926,218 +2182,68 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78237",
+      "id": "issue_lab_diffusion_flow_reading_map_issues_12",
       "category": "open_source",
-      "title": "[Benchmark][KV Events] Add benchmark for KV cache events runtime overhead",
-      "url": "https://github.com/vllm-project/vllm/issues/78237",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 1,
+      "title": "Diffusion / Flow paper candidates · 2026-12-28",
+      "url": "https://github.com/zju-pil-lab/diffusion-flow-reading-map/issues/12",
+      "repo": "zju-pil-lab/diffusion-flow-reading-map",
+      "repo_url": "https://github.com/zju-pil-lab/diffusion-flow-reading-map",
+      "language": "TypeScript",
+      "stars": 0,
+      "comments": 0,
       "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6221,
+      "summary": "TypeScript",
+      "why_it_matters": "This issue matches your stack (world model); opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6184,
       "personal_match": false,
       "tags": [
-        "Python",
-        "curated"
+        "TypeScript",
+        "domain"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78237"
+          "url": "https://github.com/zju-pil-lab/diffusion-flow-reading-map/issues/12"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
+          "url": "https://github.com/zju-pil-lab/diffusion-flow-reading-map"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
+          "url": "https://github.com/zju-pil-lab/diffusion-flow-reading-map/fork"
         }
       ],
-      "found_via": "curated"
+      "found_via": "domain"
     },
     {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78236",
+      "id": "issue_thub_com_sgl_project_sglang_issues_62349",
       "category": "open_source",
-      "title": "[Bugfix][KV Events] Unify event consumer boundary: gap handling, failure isolation, idempotent consumption",
-      "url": "https://github.com/vllm-project/vllm/issues/78236",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 1,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6221,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78236"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36008",
-      "category": "open_source",
-      "title": "Misc. bug: [SYCL] bf16 m=1,k=1 oneDNN alignment",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36008",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
-      "comments": 1,
-      "labels": [
-        "bug-unconfirmed"
-      ],
-      "summary": "bug-unconfirmed",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6192,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "bug-unconfirmed",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36008"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36006",
-      "category": "open_source",
-      "title": "vulkan:  MMVQ being disabled on all ARM vulkan devices and slowed down token generation by 22%",
-      "url": "https://github.com/ggml-org/llama.cpp/issues/36006",
-      "repo": "ggml-org/llama.cpp",
-      "repo_url": "https://github.com/ggml-org/llama.cpp",
-      "language": "C++",
-      "stars": 140949,
-      "comments": 1,
-      "labels": [
-        "bug-unconfirmed"
-      ],
-      "summary": "bug-unconfirmed",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6191,
-      "personal_match": false,
-      "tags": [
-        "C++",
-        "bug-unconfirmed",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ggml-org/llama.cpp/issues/36006"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ggml-org/llama.cpp"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ggml-org/llama.cpp/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_om_huggingface_transformers_issues_52426",
-      "category": "open_source",
-      "title": "Add finer-grained control over remote code execution when trust_remote_code=True",
-      "url": "https://github.com/huggingface/transformers/issues/52426",
-      "repo": "huggingface/transformers",
-      "repo_url": "https://github.com/huggingface/transformers",
-      "language": "Python",
-      "stars": 170408,
-      "comments": 1,
-      "labels": [
-        "Feature request"
-      ],
-      "summary": "Feature request",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6165,
-      "personal_match": false,
-      "tags": [
-        "Feature request",
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/huggingface/transformers/issues/52426"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/huggingface/transformers"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/huggingface/transformers/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_sgl_project_sglang_issues_61904",
-      "category": "open_source",
-      "title": "[Bug] Shared-memory cleanup worker exits and abandons queued removals when feature demotion fails",
-      "url": "https://github.com/sgl-project/sglang/issues/61904",
+      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
+      "url": "https://github.com/sgl-project/sglang/issues/62349",
       "repo": "sgl-project/sglang",
       "repo_url": "https://github.com/sgl-project/sglang",
       "language": "Python",
-      "stars": 40238,
-      "comments": 1,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6159,
+      "stars": 40273,
+      "comments": 0,
+      "labels": [
+        "RFC"
+      ],
+      "summary": "RFC",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.6089,
       "personal_match": false,
       "tags": [
         "Python",
+        "RFC",
         "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/61904"
+          "url": "https://github.com/sgl-project/sglang/issues/62349"
         },
         {
           "label": "Repo",
@@ -2151,84 +2257,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78261",
-      "category": "open_source",
-      "title": "[RFC]: [KV Offload] Run the native OffloadingManager outside EngineCore",
-      "url": "https://github.com/vllm-project/vllm/issues/78261",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 0,
-      "labels": [
-        "RFC"
-      ],
-      "summary": "RFC",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6138,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "RFC",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78261"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78253",
-      "category": "open_source",
-      "title": "[RFC]: Per-request TTFT and TPOT hints for bounded admission in V1",
-      "url": "https://github.com/vllm-project/vllm/issues/78253",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 0,
-      "labels": [
-        "RFC"
-      ],
-      "summary": "RFC",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.6137,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "RFC",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78253"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_om_huggingface_transformers_issues_52410",
       "category": "open_source",
       "title": "NeuCodecModel batched variable-length encode/decode overcounts `audio_codes_mask` by 1.5x and runs unmasked `GroupNorm` in decoder ResNets, destroying interior reconstructed waveforms (SNR drops from +71 dB to -5 dB)",
@@ -2236,12 +2264,12 @@
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
+      "stars": 170463,
       "comments": 1,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6104,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.6014,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2272,12 +2300,12 @@
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
+      "stars": 170463,
       "comments": 1,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6104,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.6014,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2308,12 +2336,12 @@
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
+      "stars": 170463,
       "comments": 1,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6092,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.6003,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2344,12 +2372,12 @@
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
+      "stars": 170463,
       "comments": 1,
       "labels": [],
       "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.6091,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.6002,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2373,6 +2401,42 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_thub_com_sgl_project_sglang_issues_62550",
+      "category": "open_source",
+      "title": "Work in progress: block-cost calibration and estimation for balanced PP",
+      "url": "https://github.com/sgl-project/sglang/issues/62550",
+      "repo": "sgl-project/sglang",
+      "repo_url": "https://github.com/sgl-project/sglang",
+      "language": "Python",
+      "stars": 40273,
+      "comments": 2,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.598,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/sgl-project/sglang/issues/62550"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/sgl-project/sglang"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/sgl-project/sglang/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_thub_com_triton_lang_triton_issues_13398",
       "category": "open_source",
       "title": "[Gluon][Blackwell] Support SMEM placement hints to reduce shared-load wavefronts during tcgen05 MMA",
@@ -2380,12 +2444,12 @@
       "repo": "triton-lang/triton",
       "repo_url": "https://github.com/triton-lang/triton",
       "language": "MLIR",
-      "stars": 20826,
+      "stars": 20832,
       "comments": 0,
       "labels": [],
       "summary": "MLIR",
-      "why_it_matters": "This issue matches your stack (Blackwell); opened 4d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.605,
+      "why_it_matters": "This issue matches your stack (Blackwell); opened 5d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5934,
       "personal_match": false,
       "tags": [
         "MLIR",
@@ -2409,81 +2473,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_triton_lang_triton_issues_13387",
-      "category": "open_source",
-      "title": "[Gluon][Blackwell] Support shared-memory descriptor rematerialization for tcgen05_mma to reduce register pressure",
-      "url": "https://github.com/triton-lang/triton/issues/13387",
-      "repo": "triton-lang/triton",
-      "repo_url": "https://github.com/triton-lang/triton",
-      "language": "MLIR",
-      "stars": 20826,
-      "comments": 0,
-      "labels": [],
-      "summary": "MLIR",
-      "why_it_matters": "This issue matches your stack (Blackwell); opened 5d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5979,
-      "personal_match": false,
-      "tags": [
-        "MLIR",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/triton-lang/triton/issues/13387"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/triton-lang/triton"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/triton-lang/triton/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ithub_com_vllm_project_vllm_issues_78235",
-      "category": "open_source",
-      "title": "[Bugfix][KV Cache][Prefix Caching] Unify prefix-cache non-reusable state boundary across KV load / reset / transfer paths",
-      "url": "https://github.com/vllm-project/vllm/issues/78235",
-      "repo": "vllm-project/vllm",
-      "repo_url": "https://github.com/vllm-project/vllm",
-      "language": "Python",
-      "stars": 99698,
-      "comments": 2,
-      "labels": [
-        "kv-cache-manager"
-      ],
-      "summary": "kv-cache-manager",
-      "why_it_matters": "This issue opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.5972,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "kv-cache-manager"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/vllm-project/vllm/issues/78235"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/vllm-project/vllm"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/vllm-project/vllm/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_com_ultralytics_ultralytics_issues_27755",
       "category": "open_source",
       "title": "Track YOLO26 ONNX inference with embedded NMS (`nms=True`) on the MIGraphX EP",
@@ -2491,15 +2480,15 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 2,
       "labels": [
         "enhancement",
         "exports"
       ],
       "summary": "enhancement, exports",
-      "why_it_matters": "This issue matches your stack (ONNX); opened 12d ago; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.5967,
+      "why_it_matters": "This issue matches your stack (ONNX); opened 13d ago; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.5906,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2525,42 +2514,87 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_com_ultralytics_ultralytics_issues_28018",
+      "id": "issue_thub_com_huggingface_lerobot_issues_5901",
       "category": "open_source",
-      "title": "OBB validation can change a miss to a match after translating both boxes by (+1, +1)",
-      "url": "https://github.com/ultralytics/ultralytics/issues/28018",
-      "repo": "ultralytics/ultralytics",
-      "repo_url": "https://github.com/ultralytics/ultralytics",
+      "title": "Feetech DEGREES ignores software inversion on both position reads and goals",
+      "url": "https://github.com/huggingface/lerobot/issues/5901",
+      "repo": "huggingface/lerobot",
+      "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 64569,
+      "stars": 29767,
       "comments": 2,
       "labels": [
-        "bug",
-        "OBB"
+        "policies",
+        "dependencies",
+        "robots",
+        "teleoperators",
+        "sensors"
       ],
-      "summary": "bug, OBB",
+      "summary": "policies, dependencies, robots, teleoperators, sensors",
       "why_it_matters": "This issue opened today; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.5966,
+      "score": 0.5904,
       "personal_match": false,
       "tags": [
-        "OBB",
         "Python",
-        "bug",
+        "curated",
+        "dependencies",
+        "policies",
+        "robots",
+        "sensors",
+        "teleoperators"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/huggingface/lerobot/issues/5901"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/huggingface/lerobot"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/huggingface/lerobot/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23649",
+      "category": "open_source",
+      "title": "[Feature] VisualGen Cosmos3-Nano-Transfer-Auto: review follow-ups",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23649",
+      "repo": "NVIDIA/TensorRT-LLM",
+      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "language": "Python",
+      "stars": 15412,
+      "comments": 1,
+      "labels": [
+        "VisualGen"
+      ],
+      "summary": "VisualGen",
+      "why_it_matters": "This issue matches your stack (TensorRT); opened 19d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.5886,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "VisualGen",
         "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ultralytics/ultralytics/issues/28018"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23649"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/ultralytics/ultralytics"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/ultralytics/ultralytics/fork"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
         }
       ],
       "found_via": "curated"
@@ -2573,15 +2607,15 @@
       "repo": "huggingface/lerobot",
       "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 29726,
+      "stars": 29767,
       "comments": 0,
       "labels": [
         "policies",
         "examples"
       ],
       "summary": "policies, examples",
-      "why_it_matters": "This issue opened 7d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5944,
+      "why_it_matters": "This issue opened 9d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.588,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2607,21 +2641,24 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ithub_com_unslothai_unsloth_issues_26955",
+      "id": "issue_hub_com_nvidia_tensorrt_llm_issues_23631",
       "category": "open_source",
-      "title": "Studio: show prompt re-processing progress after a cache eviction so users don't cancel healthy turns",
-      "url": "https://github.com/unslothai/unsloth/issues/26955",
-      "repo": "unslothai/unsloth",
-      "repo_url": "https://github.com/unslothai/unsloth",
+      "title": "Track Qwen4 FP8 AgentX benchmark experiments on GB300",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23631",
+      "repo": "NVIDIA/TensorRT-LLM",
+      "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
       "language": "Python",
-      "stars": 85422,
+      "stars": 15412,
       "comments": 1,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.5933,
+      "labels": [
+        "Low Precision"
+      ],
+      "summary": "Low Precision",
+      "why_it_matters": "This issue matches your stack (TensorRT); opened 19d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.5879,
       "personal_match": false,
       "tags": [
+        "Low Precision",
         "Python",
         "curated"
       ],
@@ -2629,15 +2666,15 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/unslothai/unsloth/issues/26955"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/issues/23631"
         },
         {
           "label": "Repo",
-          "url": "https://github.com/unslothai/unsloth"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM"
         },
         {
           "label": "Fork & start a PR",
-          "url": "https://github.com/unslothai/unsloth/fork"
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/fork"
         }
       ],
       "found_via": "curated"
@@ -2650,15 +2687,15 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 0,
       "labels": [
         "bug",
         "exports"
       ],
       "summary": "bug, exports",
-      "why_it_matters": "This issue opened 8d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.59,
+      "why_it_matters": "This issue opened 9d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5828,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2684,21 +2721,24 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_om_huggingface_transformers_issues_52322",
+      "id": "issue_om_huggingface_transformers_issues_52426",
       "category": "open_source",
-      "title": "Add supported reasoning efforts and roles to GenerationConfig",
-      "url": "https://github.com/huggingface/transformers/issues/52322",
+      "title": "Add finer-grained control over remote code execution when trust_remote_code=True",
+      "url": "https://github.com/huggingface/transformers/issues/52426",
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
-      "comments": 1,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened 4d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.5813,
+      "stars": 170463,
+      "comments": 2,
+      "labels": [
+        "Feature request"
+      ],
+      "summary": "Feature request",
+      "why_it_matters": "This issue opened 1d ago; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.5823,
       "personal_match": false,
       "tags": [
+        "Feature request",
         "Python",
         "curated"
       ],
@@ -2706,7 +2746,7 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/huggingface/transformers/issues/52322"
+          "url": "https://github.com/huggingface/transformers/issues/52426"
         },
         {
           "label": "Repo",
@@ -2720,6 +2760,127 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_ps_github_com_ollama_ollama_issues_20989",
+      "category": "open_source",
+      "title": "Ollama cannot select CUDA and ROCm backends together",
+      "url": "https://github.com/ollama/ollama/issues/20989",
+      "repo": "ollama/ollama",
+      "repo_url": "https://github.com/ollama/ollama",
+      "language": "Go",
+      "stars": 191736,
+      "comments": 2,
+      "labels": [
+        "bug"
+      ],
+      "summary": "bug",
+      "why_it_matters": "This issue matches your stack (CUDA); opened today; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.5805,
+      "personal_match": false,
+      "tags": [
+        "Go",
+        "bug",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ollama/ollama/issues/20989"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ollama/ollama/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78526",
+      "category": "open_source",
+      "title": "[RFC]: Muse-Glimmer-1.5-30B (+ DFlash2) on AMD GPUs (MI355X, Radeon AI PRO R9700, RX 7900 XTX, Strix Halo): plan and tracking",
+      "url": "https://github.com/vllm-project/vllm/issues/78526",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 1,
+      "labels": [
+        "rocm",
+        "RFC",
+        "quantization"
+      ],
+      "summary": "rocm, RFC, quantization",
+      "why_it_matters": "This issue opened today; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.5781,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "RFC",
+        "curated",
+        "quantization",
+        "rocm"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78526"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36077",
+      "category": "open_source",
+      "title": "Vulkan backend: device lost wedges the server permanently — /health stays 200, every completion returns 500; needs graceful invalidation or backend re-init",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36077",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 3,
+      "labels": [
+        "bug-unconfirmed"
+      ],
+      "summary": "bug-unconfirmed",
+      "why_it_matters": "This issue opened today; unclaimed, 3 comments; active repo (recently pushed).",
+      "score": 0.5732,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "bug-unconfirmed",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36077"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_thub_com_huggingface_lerobot_issues_5782",
       "category": "open_source",
       "title": "docs/ux: fresh-user macOS friction log (zero-hardware onboarding & quickstart)",
@@ -2727,7 +2888,7 @@
       "repo": "huggingface/lerobot",
       "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 29726,
+      "stars": 29767,
       "comments": 2,
       "labels": [
         "documentation",
@@ -2744,8 +2905,8 @@
         "evaluation"
       ],
       "summary": "documentation, question, policies, dataset, simulation, tests",
-      "why_it_matters": "This issue matches your stack (robotics); opened 8d ago; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.5758,
+      "why_it_matters": "This issue matches your stack (robotics); opened 9d ago; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.5694,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2781,6 +2942,42 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78469",
+      "category": "open_source",
+      "title": "[Bug]: `--enable-lora` with `--offload-group-size` crashes at startup: illegal memory access in `_lora_expand`",
+      "url": "https://github.com/vllm-project/vllm/issues/78469",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 4,
+      "labels": [],
+      "summary": "Python",
+      "why_it_matters": "This issue opened today; unclaimed, 4 comments; active repo (recently pushed).",
+      "score": 0.566,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78469"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_com_ultralytics_ultralytics_issues_27821",
       "category": "open_source",
       "title": "[Feature Request] Add multilingual support to ObjectCounter display labels",
@@ -2788,7 +2985,7 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 5,
       "labels": [
         "enhancement",
@@ -2796,8 +2993,8 @@
         "triage"
       ],
       "summary": "enhancement, solutions, triage",
-      "why_it_matters": "This issue matches your stack (computer vision); opened 10d ago; unclaimed, 5 comments; active repo (recently pushed).",
-      "score": 0.5703,
+      "why_it_matters": "This issue matches your stack (computer vision); opened 11d ago; unclaimed, 5 comments; active repo (recently pushed).",
+      "score": 0.5635,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2824,6 +3021,42 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_thub_com_ggml_org_llama_cpp_issues_36078",
+      "category": "open_source",
+      "title": "Misc. bug: llama-server streaming tool-call diff throws HTTP 500 \"Invalid diff: now finding less tool calls!\" (Previous 1 -> Current 0)",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36078",
+      "repo": "ggml-org/llama.cpp",
+      "repo_url": "https://github.com/ggml-org/llama.cpp",
+      "language": "C++",
+      "stars": 141070,
+      "comments": 4,
+      "labels": [],
+      "summary": "C++",
+      "why_it_matters": "This issue opened today; unclaimed, 4 comments; active repo (recently pushed).",
+      "score": 0.561,
+      "personal_match": false,
+      "tags": [
+        "C++",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ggml-org/llama.cpp/issues/36078"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ggml-org/llama.cpp/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_thub_com_huggingface_lerobot_issues_5733",
       "category": "open_source",
       "title": "Episodes recorded by `lerobot-eval` can't be merged into `lerobot/pusht`",
@@ -2831,7 +3064,7 @@
       "repo": "huggingface/lerobot",
       "repo_url": "https://github.com/huggingface/lerobot",
       "language": "Python",
-      "stars": 29726,
+      "stars": 29767,
       "comments": 0,
       "labels": [
         "dataset",
@@ -2841,8 +3074,8 @@
         "evaluation"
       ],
       "summary": "dataset, performance, configuration, training, evaluation",
-      "why_it_matters": "This issue opened 12d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5645,
+      "why_it_matters": "This issue opened 14d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5598,
       "personal_match": false,
       "tags": [
         "Python",
@@ -2871,68 +3104,29 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_sgl_project_sglang_issues_61960",
+      "id": "issue_ps_github_com_ollama_ollama_issues_21002",
       "category": "open_source",
-      "title": "[Bug] Race in the KDA prefill kernel can cause a deadlock",
-      "url": "https://github.com/sgl-project/sglang/issues/61960",
-      "repo": "sgl-project/sglang",
-      "repo_url": "https://github.com/sgl-project/sglang",
-      "language": "Python",
-      "stars": 40238,
-      "comments": 4,
-      "labels": [],
-      "summary": "Python",
-      "why_it_matters": "This issue opened today; unclaimed, 4 comments; active repo (recently pushed).",
-      "score": 0.563,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/sgl-project/sglang/issues/61960"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/sgl-project/sglang"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/sgl-project/sglang/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20965",
-      "category": "open_source",
-      "title": "[InferHunt] Glimmer drops namespaced tool calls at implicit assistant message boundaries under concurrent use",
-      "url": "https://github.com/ollama/ollama/issues/20965",
+      "title": "[Proposal] Add CONTRIBUTING.zh-CN — fixed $20 in USDT/USDC",
+      "url": "https://github.com/ollama/ollama/issues/21002",
       "repo": "ollama/ollama",
       "repo_url": "https://github.com/ollama/ollama",
       "language": "Go",
-      "stars": 191593,
+      "stars": 191736,
       "comments": 0,
-      "labels": [
-        "bug"
-      ],
-      "summary": "bug",
+      "labels": [],
+      "summary": "Go",
       "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5583,
+      "score": 0.5578,
       "personal_match": false,
       "tags": [
         "Go",
-        "bug",
         "curated"
       ],
       "image_url": null,
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20965"
+          "url": "https://github.com/ollama/ollama/issues/21002"
         },
         {
           "label": "Repo",
@@ -2946,6 +3140,195 @@
       "found_via": "curated"
     },
     {
+      "id": "issue_ps_github_com_ollama_ollama_issues_20999",
+      "category": "open_source",
+      "title": "Support Valo in Ollama Apps and `ollama launch`",
+      "url": "https://github.com/ollama/ollama/issues/20999",
+      "repo": "ollama/ollama",
+      "repo_url": "https://github.com/ollama/ollama",
+      "language": "Go",
+      "stars": 191736,
+      "comments": 0,
+      "labels": [],
+      "summary": "Go",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5572,
+      "personal_match": false,
+      "tags": [
+        "Go",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ollama/ollama/issues/20999"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ollama/ollama/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ps_github_com_ollama_ollama_issues_20998",
+      "category": "open_source",
+      "title": "Add an option to disable border radius (non-rounded UI) — urgent accessibility/UX request",
+      "url": "https://github.com/ollama/ollama/issues/20998",
+      "repo": "ollama/ollama",
+      "repo_url": "https://github.com/ollama/ollama",
+      "language": "Go",
+      "stars": 191736,
+      "comments": 0,
+      "labels": [],
+      "summary": "Go",
+      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5571,
+      "personal_match": false,
+      "tags": [
+        "Go",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ollama/ollama/issues/20998"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ollama/ollama/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ithub_com_vllm_project_vllm_issues_78457",
+      "category": "open_source",
+      "title": "[RFC]: Allocate ReplaySSM rings per request from the shared KV cache pool",
+      "url": "https://github.com/vllm-project/vllm/issues/78457",
+      "repo": "vllm-project/vllm",
+      "repo_url": "https://github.com/vllm-project/vllm",
+      "language": "Python",
+      "stars": 99777,
+      "comments": 2,
+      "labels": [
+        "RFC"
+      ],
+      "summary": "RFC",
+      "why_it_matters": "This issue opened today; unclaimed, 2 comments; active repo (recently pushed).",
+      "score": 0.5508,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "RFC",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/vllm-project/vllm/issues/78457"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/vllm-project/vllm/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_triton_lang_triton_issues_13442",
+      "category": "open_source",
+      "title": "[Hopper][WS] NVGPUWarpSpecialization fails MLIR verification ('ttng.warp_group_dot' result/accumulator type mismatch) when an inner K-loop has >=2 chained tl.dot ops (e.g. loop_unroll_factor=2)",
+      "url": "https://github.com/triton-lang/triton/issues/13442",
+      "repo": "triton-lang/triton",
+      "repo_url": "https://github.com/triton-lang/triton",
+      "language": "MLIR",
+      "stars": 20832,
+      "comments": 0,
+      "labels": [
+        "bug"
+      ],
+      "summary": "bug",
+      "why_it_matters": "This issue opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5434,
+      "personal_match": false,
+      "tags": [
+        "MLIR",
+        "bug",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/triton-lang/triton/issues/13442"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/triton-lang/triton"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/triton-lang/triton/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_thub_com_triton_lang_triton_issues_13441",
+      "category": "open_source",
+      "title": "[Hopper][WS] WSDataPartition aborts with llvm_unreachable(\"Unexpected op\") on dynamic-K inner loop with loop_unroll_factor=2 (sequential scf.for accumulator)",
+      "url": "https://github.com/triton-lang/triton/issues/13441",
+      "repo": "triton-lang/triton",
+      "repo_url": "https://github.com/triton-lang/triton",
+      "language": "MLIR",
+      "stars": 20832,
+      "comments": 0,
+      "labels": [
+        "bug"
+      ],
+      "summary": "bug",
+      "why_it_matters": "This issue opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5433,
+      "personal_match": false,
+      "tags": [
+        "MLIR",
+        "bug",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/triton-lang/triton/issues/13441"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/triton-lang/triton"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/triton-lang/triton/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
       "id": "issue_om_huggingface_transformers_issues_52414",
       "category": "open_source",
       "title": "QuantoQuantizedCache with `nbits=2` and the default `axis_key=0`: keys inflate ~21% and full-precision positions lose most of their attention",
@@ -2953,14 +3336,14 @@
       "repo": "huggingface/transformers",
       "repo_url": "https://github.com/huggingface/transformers",
       "language": "Python",
-      "stars": 170408,
-      "comments": 4,
+      "stars": 170463,
+      "comments": 5,
       "labels": [
         "Feature request"
       ],
       "summary": "Feature request",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 4 comments; active repo (recently pushed).",
-      "score": 0.5566,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 5 comments; active repo (recently pushed).",
+      "score": 0.5388,
       "personal_match": false,
       "tags": [
         "Feature request",
@@ -2985,81 +3368,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_triton_lang_triton_issues_13437",
-      "category": "open_source",
-      "title": "BreakStructPhiNodesPass creates distinct extractvalue instructions for duplicate switch predecessor edges, producing invalid LLVM IR (SIGABRT)",
-      "url": "https://github.com/triton-lang/triton/issues/13437",
-      "repo": "triton-lang/triton",
-      "repo_url": "https://github.com/triton-lang/triton",
-      "language": "MLIR",
-      "stars": 20826,
-      "comments": 0,
-      "labels": [
-        "bug"
-      ],
-      "summary": "bug",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.556,
-      "personal_match": false,
-      "tags": [
-        "MLIR",
-        "bug",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/triton-lang/triton/issues/13437"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/triton-lang/triton"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/triton-lang/triton/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20945",
-      "category": "open_source",
-      "title": "OpenClaw Integration: Vision models report 'does not support images' despite correct capabilities",
-      "url": "https://github.com/ollama/ollama/issues/20945",
-      "repo": "ollama/ollama",
-      "repo_url": "https://github.com/ollama/ollama",
-      "language": "Go",
-      "stars": 191593,
-      "comments": 0,
-      "labels": [],
-      "summary": "Go",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5526,
-      "personal_match": false,
-      "tags": [
-        "Go",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20945"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ollama/ollama"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ollama/ollama/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_thub_com_triton_lang_triton_issues_13430",
       "category": "open_source",
       "title": "[FPSan][AMD][gfx1250] 4-warp make_partitioned_dot_layouts kernels fail the cvtReordersRegisters assertion in reshapeAndBroadcast",
@@ -3067,14 +3375,14 @@
       "repo": "triton-lang/triton",
       "repo_url": "https://github.com/triton-lang/triton",
       "language": "MLIR",
-      "stars": 20826,
+      "stars": 20832,
       "comments": 0,
       "labels": [
         "bug"
       ],
       "summary": "bug",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.552,
+      "why_it_matters": "This issue opened 1d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5385,
       "personal_match": false,
       "tags": [
         "MLIR",
@@ -3106,14 +3414,14 @@
       "repo": "triton-lang/triton",
       "repo_url": "https://github.com/triton-lang/triton",
       "language": "MLIR",
-      "stars": 20826,
+      "stars": 20832,
       "comments": 0,
       "labels": [
         "bug"
       ],
       "summary": "bug",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5474,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5341,
       "personal_match": false,
       "tags": [
         "MLIR",
@@ -3145,14 +3453,14 @@
       "repo": "triton-lang/triton",
       "repo_url": "https://github.com/triton-lang/triton",
       "language": "MLIR",
-      "stars": 20826,
+      "stars": 20832,
       "comments": 0,
       "labels": [
         "bug"
       ],
       "summary": "bug",
-      "why_it_matters": "This issue opened today; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5474,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, no comments yet; active repo (recently pushed).",
+      "score": 0.5341,
       "personal_match": false,
       "tags": [
         "MLIR",
@@ -3177,168 +3485,21 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20911",
+      "id": "issue_ps_github_com_ollama_ollama_issues_20965",
       "category": "open_source",
-      "title": "Feature request: Q4 GGUF build of DeepSeek v4.1 Flash",
-      "url": "https://github.com/ollama/ollama/issues/20911",
+      "title": "[InferHunt] Glimmer drops namespaced tool calls at implicit assistant message boundaries under concurrent use",
+      "url": "https://github.com/ollama/ollama/issues/20965",
       "repo": "ollama/ollama",
       "repo_url": "https://github.com/ollama/ollama",
       "language": "Go",
-      "stars": 191593,
-      "comments": 0,
-      "labels": [],
-      "summary": "Go",
-      "why_it_matters": "This issue opened 2d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5403,
-      "personal_match": false,
-      "tags": [
-        "Go",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20911"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ollama/ollama"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ollama/ollama/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_triton_lang_triton_issues_13388",
-      "category": "open_source",
-      "title": "[Gluon][NVIDIA] Support asynchronous bulk copies from local shared memory to peer CTA shared memory",
-      "url": "https://github.com/triton-lang/triton/issues/13388",
-      "repo": "triton-lang/triton",
-      "repo_url": "https://github.com/triton-lang/triton",
-      "language": "MLIR",
-      "stars": 20826,
-      "comments": 0,
-      "labels": [],
-      "summary": "MLIR",
-      "why_it_matters": "This issue opened 5d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.5106,
-      "personal_match": false,
-      "tags": [
-        "MLIR",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/triton-lang/triton/issues/13388"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/triton-lang/triton"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/triton-lang/triton/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_thub_com_triton_lang_triton_issues_13381",
-      "category": "open_source",
-      "title": "[Hopper][FP8][TMA] 2.33x regression from Triton 3.3.0 to 3.9.0 on non-K-major [K, N] FP8 TMA tl.dot (4x st.shared.v4.b32 -> 64x st.shared.b8 + B stages-1)",
-      "url": "https://github.com/triton-lang/triton/issues/13381",
-      "repo": "triton-lang/triton",
-      "repo_url": "https://github.com/triton-lang/triton",
-      "language": "MLIR",
-      "stars": 20826,
-      "comments": 0,
-      "labels": [
-        "performance"
-      ],
-      "summary": "performance",
-      "why_it_matters": "This issue opened 5d ago; unclaimed, no comments yet; active repo (recently pushed).",
-      "score": 0.509,
-      "personal_match": false,
-      "tags": [
-        "MLIR",
-        "curated",
-        "performance"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/triton-lang/triton/issues/13381"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/triton-lang/triton"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/triton-lang/triton/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20910",
-      "category": "open_source",
-      "title": "Feature request: Q4XS (~26 GB) GGUF build of Qwen4",
-      "url": "https://github.com/ollama/ollama/issues/20910",
-      "repo": "ollama/ollama",
-      "repo_url": "https://github.com/ollama/ollama",
-      "language": "Go",
-      "stars": 191593,
-      "comments": 1,
-      "labels": [],
-      "summary": "Go",
-      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.5051,
-      "personal_match": false,
-      "tags": [
-        "Go",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20910"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ollama/ollama"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ollama/ollama/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20905",
-      "category": "open_source",
-      "title": "Model download fails with 401 on Windows 10",
-      "url": "https://github.com/ollama/ollama/issues/20905",
-      "repo": "ollama/ollama",
-      "repo_url": "https://github.com/ollama/ollama",
-      "language": "Go",
-      "stars": 191593,
+      "stars": 191736,
       "comments": 1,
       "labels": [
         "bug"
       ],
       "summary": "bug",
-      "why_it_matters": "This issue opened 2d ago; unclaimed, 1 comments; active repo (recently pushed).",
-      "score": 0.5031,
+      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.5127,
       "personal_match": false,
       "tags": [
         "Go",
@@ -3349,7 +3510,43 @@
       "links": [
         {
           "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20905"
+          "url": "https://github.com/ollama/ollama/issues/20965"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ollama/ollama/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_ps_github_com_ollama_ollama_issues_20945",
+      "category": "open_source",
+      "title": "OpenClaw Integration: Vision models report 'does not support images' despite correct capabilities",
+      "url": "https://github.com/ollama/ollama/issues/20945",
+      "repo": "ollama/ollama",
+      "repo_url": "https://github.com/ollama/ollama",
+      "language": "Go",
+      "stars": 191736,
+      "comments": 1,
+      "labels": [],
+      "summary": "Go",
+      "why_it_matters": "This issue opened 1d ago; unclaimed, 1 comments; active repo (recently pushed).",
+      "score": 0.5073,
+      "personal_match": false,
+      "tags": [
+        "Go",
+        "curated"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ollama/ollama/issues/20945"
         },
         {
           "label": "Repo",
@@ -3370,15 +3567,15 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
-      "comments": 4,
+      "stars": 64599,
+      "comments": 6,
       "labels": [
         "question",
         "triage"
       ],
       "summary": "question, triage",
-      "why_it_matters": "This issue opened 3d ago; unclaimed, 4 comments; active repo (recently pushed).",
-      "score": 0.4928,
+      "why_it_matters": "This issue opened 4d ago; unclaimed, 6 comments; active repo (recently pushed).",
+      "score": 0.4684,
       "personal_match": false,
       "tags": [
         "Python",
@@ -3404,42 +3601,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_ps_github_com_ollama_ollama_issues_20898",
-      "category": "open_source",
-      "title": "gemma4: a call without braces (`call:python3 script.py args`) fails the request, and clients can't get its text to repair it",
-      "url": "https://github.com/ollama/ollama/issues/20898",
-      "repo": "ollama/ollama",
-      "repo_url": "https://github.com/ollama/ollama",
-      "language": "Go",
-      "stars": 191593,
-      "comments": 2,
-      "labels": [],
-      "summary": "Go",
-      "why_it_matters": "This issue opened 2d ago; unclaimed, 2 comments; active repo (recently pushed).",
-      "score": 0.4771,
-      "personal_match": false,
-      "tags": [
-        "Go",
-        "curated"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/ollama/ollama/issues/20898"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/ollama/ollama"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/ollama/ollama/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_com_ultralytics_ultralytics_issues_27718",
       "category": "open_source",
       "title": "Masks and boxes don't extend to the bottom of the image, even though the 'person' is found",
@@ -3447,7 +3608,7 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 5,
       "labels": [
         "bug",
@@ -3456,8 +3617,8 @@
         "triage"
       ],
       "summary": "bug, segment, detect, triage",
-      "why_it_matters": "This issue opened 13d ago; unclaimed, 5 comments; active repo (recently pushed).",
-      "score": 0.4624,
+      "why_it_matters": "This issue opened 14d ago; unclaimed, 5 comments; active repo (recently pushed).",
+      "score": 0.4568,
       "personal_match": false,
       "tags": [
         "Python",
@@ -3492,12 +3653,12 @@
       "repo": "ollama/ollama",
       "repo_url": "https://github.com/ollama/ollama",
       "language": "Go",
-      "stars": 191593,
+      "stars": 191736,
       "comments": 4,
       "labels": [],
       "summary": "Go",
-      "why_it_matters": "This issue opened today; unclaimed, 4 comments; active repo (recently pushed).",
-      "score": 0.4599,
+      "why_it_matters": "This issue opened 2d ago; unclaimed, 4 comments; active repo (recently pushed).",
+      "score": 0.4499,
       "personal_match": false,
       "tags": [
         "Go",
@@ -3521,47 +3682,6 @@
       "found_via": "curated"
     },
     {
-      "id": "issue_thub_com_huggingface_lerobot_issues_5706",
-      "category": "open_source",
-      "title": "pi05 official implementation and lerobot implementation performance issues",
-      "url": "https://github.com/huggingface/lerobot/issues/5706",
-      "repo": "huggingface/lerobot",
-      "repo_url": "https://github.com/huggingface/lerobot",
-      "language": "Python",
-      "stars": 29726,
-      "comments": 4,
-      "labels": [
-        "performance",
-        "training"
-      ],
-      "summary": "performance, training",
-      "why_it_matters": "This issue opened 16d ago; unclaimed, 4 comments; active repo (recently pushed).",
-      "score": 0.4577,
-      "personal_match": false,
-      "tags": [
-        "Python",
-        "curated",
-        "performance",
-        "training"
-      ],
-      "image_url": null,
-      "links": [
-        {
-          "label": "View issue",
-          "url": "https://github.com/huggingface/lerobot/issues/5706"
-        },
-        {
-          "label": "Repo",
-          "url": "https://github.com/huggingface/lerobot"
-        },
-        {
-          "label": "Fork & start a PR",
-          "url": "https://github.com/huggingface/lerobot/fork"
-        }
-      ],
-      "found_via": "curated"
-    },
-    {
       "id": "issue_ps_github_com_ollama_ollama_issues_20914",
       "category": "open_source",
       "title": "Ollama Eat So Much Data",
@@ -3569,14 +3689,14 @@
       "repo": "ollama/ollama",
       "repo_url": "https://github.com/ollama/ollama",
       "language": "Go",
-      "stars": 191593,
+      "stars": 191736,
       "comments": 5,
       "labels": [
         "bug"
       ],
       "summary": "bug",
-      "why_it_matters": "This issue opened 1d ago; unclaimed, 5 comments; active repo (recently pushed).",
-      "score": 0.4321,
+      "why_it_matters": "This issue opened 3d ago; unclaimed, 5 comments; active repo (recently pushed).",
+      "score": 0.4226,
       "personal_match": false,
       "tags": [
         "Go",
@@ -3608,7 +3728,7 @@
       "repo": "ultralytics/ultralytics",
       "repo_url": "https://github.com/ultralytics/ultralytics",
       "language": "Python",
-      "stars": 64569,
+      "stars": 64599,
       "comments": 3,
       "labels": [
         "question",
@@ -3616,8 +3736,8 @@
         "triage"
       ],
       "summary": "question, detect, triage",
-      "why_it_matters": "This issue opened 18d ago; unclaimed, 3 comments; active repo (recently pushed).",
-      "score": 0.4178,
+      "why_it_matters": "This issue opened 19d ago; unclaimed, 3 comments; active repo (recently pushed).",
+      "score": 0.4133,
       "personal_match": false,
       "tags": [
         "Python",
@@ -3631,6 +3751,53 @@
         {
           "label": "View issue",
           "url": "https://github.com/ultralytics/ultralytics/issues/27637"
+        },
+        {
+          "label": "Repo",
+          "url": "https://github.com/ultralytics/ultralytics"
+        },
+        {
+          "label": "Fork & start a PR",
+          "url": "https://github.com/ultralytics/ultralytics/fork"
+        }
+      ],
+      "found_via": "curated"
+    },
+    {
+      "id": "issue_com_ultralytics_ultralytics_issues_27277",
+      "category": "open_source",
+      "title": "Safari WebGPU rejects LiteRT shaders for YOLO26 segment and depth upsampling",
+      "url": "https://github.com/ultralytics/ultralytics/issues/27277",
+      "repo": "ultralytics/ultralytics",
+      "repo_url": "https://github.com/ultralytics/ultralytics",
+      "language": "Python",
+      "stars": 64599,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "dependencies",
+        "segment",
+        "exports",
+        "triage"
+      ],
+      "summary": "bug, dependencies, segment, exports, triage",
+      "why_it_matters": "This issue opened 39d ago; unclaimed, 3 comments; active repo (recently pushed).",
+      "score": 0.4104,
+      "personal_match": false,
+      "tags": [
+        "Python",
+        "bug",
+        "curated",
+        "dependencies",
+        "exports",
+        "segment",
+        "triage"
+      ],
+      "image_url": null,
+      "links": [
+        {
+          "label": "View issue",
+          "url": "https://github.com/ultralytics/ultralytics/issues/27277"
         },
         {
           "label": "Repo",
